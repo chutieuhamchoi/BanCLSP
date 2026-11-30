@@ -1,6 +1,6 @@
 {
  "cap_nhat": "30/11/2026",
- "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 18 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026. MM theo phiếu chỉ tính nguồn lực VNPT-IT.",
+ "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT.",
  "tong_hop": [
   {
    "sp": "VNPT IOC",
@@ -185,17 +185,17 @@
   {
    "sp": "VNPT AIMS",
    "dv": "NNS",
-   "kl": "Chưa có phiếu",
+   "kl": "Khớp",
    "hm_dk": 2,
-   "hm_p": null,
+   "hm_p": 2,
    "mm_dk": 14.0,
-   "mm_p": null,
+   "mm_p": 14.0,
    "han_dk": "05; 05/2027",
-   "han_p": "–",
+   "han_p": "05; 05/2027",
    "pb_dk": "3.0.0",
-   "pb_p": "–",
-   "pdm": "Võ Quốc Trung (theo DMSP Q3)",
-   "gc": "Chưa nộp phiếu; chuyên quản Thân Xuân Sơn"
+   "pb_p": "3.0.0",
+   "pdm": "Võ Quốc Trung",
+   "gc": "Khớp HM, MM IT (8,5 + 5,5), hạn, phiên bản; phiếu không ghi MM VNPT-AI; chi phí license/API chưa có giá trị; ngày lập để trống"
   },
   {
    "sp": "vnEdu Hss",
@@ -619,11 +619,43 @@
   },
   {
    "sp": "VNPT AIMS",
-   "nd": "Chưa có phiếu",
-   "dk": "2 hạng mục (Chatbot, OCR); 14,0 MM IT; 22,0 MM AI; 05/2027",
-   "p": "Chưa nộp",
+   "nd": "Hạng mục, MM VNPT-IT, thời hạn",
+   "dk": "2 HM: Chatbot 8,5 MM; OCR 5,5 MM; 05/2027; phiên bản 3.0.0",
+   "p": "2 HM: Chatbot 8,5 MM; OCR 5,5 MM; 03–05/2027; VNPT AIMS 3.0.0",
+   "md": "Lưu ý",
+   "dn": "Khớp, không cần sửa"
+  },
+  {
+   "sp": "VNPT AIMS",
+   "nd": "MM VNPT-AI",
+   "dk": "22,0 MM (Chatbot 12,0; OCR 10,0)",
+   "p": "Không ghi; hạ tầng Dev/Test, PoC, Production dùng của VNPT-AI",
+   "md": "Cần làm rõ",
+   "dn": "Xác nhận 22,0 MM AI với VNPT-AI"
+  },
+  {
+   "sp": "VNPT AIMS",
+   "nd": "Chi phí khác",
+   "dk": "Không có",
+   "p": "License SmartBot, lượt API Smart Reader: chưa có giá trị, ban hành kèm chính sách kinh doanh AIMS 3.0",
+   "md": "Cần làm rõ",
+   "dn": "Ghi rõ có phát sinh chi phí trong 2027 hay không"
+  },
+  {
+   "sp": "VNPT AIMS",
+   "nd": "Chỉ tiêu",
+   "dk": "Chatbot ≥50 kịch bản, ≥80%, ≤15 giây, ≥02 địa bàn PoC; OCR ≥02 lĩnh vực, ≥02 địa bàn PoC",
+   "p": "Giữ như đăng ký, thêm: ≥50% cán bộ dùng hằng tuần; OCR trường đúng ≥95%, chuyển xác nhận ≤20%, giảm ≥50% thời gian (đề xuất); có ngưỡng dừng",
+   "md": "Lưu ý",
+   "dn": "Các ngưỡng ghi \"đề xuất\" chốt sau chạy thử 03/2027"
+  },
+  {
+   "sp": "VNPT AIMS",
+   "nd": "Hành chính",
+   "dk": "–",
+   "p": "Ngày lập phiếu để trống",
    "md": "Cần sửa",
-   "dn": "Nhắc chuyên quản Thân Xuân Sơn, PdM Võ Quốc Trung"
+   "dn": "Đơn vị điền ngày lập"
   },
   {
    "sp": "vnEdu Hss",
