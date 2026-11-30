@@ -2163,7 +2163,8 @@
   "mm_ai_th": null,
   "phien_ban": "2.8",
   "moc": [],
-  "id": 90
+  "id": 90,
+  "cq": "Cấn Xuân Quang"
  },
  {
   "nam": 2027,
@@ -2185,7 +2186,8 @@
   "mm_ai_th": null,
   "phien_ban": "4.7",
   "moc": [],
-  "id": 91
+  "id": 91,
+  "cq": "Cấn Xuân Quang"
  },
  {
   "nam": 2027,
@@ -2207,7 +2209,8 @@
   "mm_ai_th": null,
   "phien_ban": "1.5",
   "moc": [],
-  "id": 92
+  "id": 92,
+  "cq": "Cấn Xuân Quang"
  },
  {
   "nam": 2027,
@@ -2229,7 +2232,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 93
+  "id": 93,
+  "cq": "Cấn Xuân Quang"
  },
  {
   "nam": 2027,
@@ -2251,7 +2255,8 @@
   "mm_ai_th": null,
   "phien_ban": "2.2",
   "moc": [],
-  "id": 94
+  "id": 94,
+  "cq": "Cấn Xuân Quang"
  },
  {
   "nam": 2027,
@@ -2273,7 +2278,8 @@
   "mm_ai_th": null,
   "phien_ban": "3.2.0",
   "moc": [],
-  "id": 95
+  "id": 95,
+  "cq": "Phạm Thùy Dung"
  },
  {
   "nam": 2027,
@@ -2295,7 +2301,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 96
+  "id": 96,
+  "cq": "Phạm Thùy Dung"
  },
  {
   "nam": 2027,
@@ -2317,7 +2324,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 97
+  "id": 97,
+  "cq": "Phạm Thùy Dung"
  },
  {
   "nam": 2027,
@@ -2339,7 +2347,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 98
+  "id": 98,
+  "cq": "Phạm Thùy Dung"
  },
  {
   "nam": 2027,
@@ -2361,7 +2370,8 @@
   "mm_ai_th": null,
   "phien_ban": "v1.1",
   "moc": [],
-  "id": 99
+  "id": 99,
+  "cq": "Phạm Thùy Dung"
  },
  {
   "nam": 2027,
@@ -2383,7 +2393,8 @@
   "mm_ai_th": null,
   "phien_ban": "v2.0",
   "moc": [],
-  "id": 100
+  "id": 100,
+  "cq": "Phạm Thùy Dung"
  },
  {
   "nam": 2027,
@@ -2405,7 +2416,8 @@
   "mm_ai_th": null,
   "phien_ban": "1.0",
   "moc": [],
-  "id": 101
+  "id": 101,
+  "cq": "Lê Thị Kim Oanh"
  },
  {
   "nam": 2027,
@@ -2427,7 +2439,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 102
+  "id": 102,
+  "cq": "Lê Thị Kim Oanh"
  },
  {
   "nam": 2027,
@@ -2449,7 +2462,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 103
+  "id": 103,
+  "cq": "Lê Thị Kim Oanh"
  },
  {
   "nam": 2027,
@@ -2471,7 +2485,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 104
+  "id": 104,
+  "cq": "Lê Thị Kim Oanh"
  },
  {
   "nam": 2027,
@@ -2493,7 +2508,8 @@
   "mm_ai_th": null,
   "phien_ban": "2.0",
   "moc": [],
-  "id": 105
+  "id": 105,
+  "cq": "Lê Thị Kim Oanh"
  },
  {
   "nam": 2027,
@@ -2515,7 +2531,8 @@
   "mm_ai_th": null,
   "phien_ban": "2.0",
   "moc": [],
-  "id": 106
+  "id": 106,
+  "cq": "Lê Thị Kim Oanh"
  },
  {
   "nam": 2027,
@@ -2537,7 +2554,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 107
+  "id": 107,
+  "cq": "Lê Thị Kim Oanh"
  },
  {
   "nam": 2027,
@@ -2559,7 +2577,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 108
+  "id": 108,
+  "cq": "Lê Thị Kim Oanh"
  },
  {
   "nam": 2027,
@@ -2581,7 +2600,8 @@
   "mm_ai_th": null,
   "phien_ban": "V3.0",
   "moc": [],
-  "id": 109
+  "id": 109,
+  "cq": "Vũ Thị Dung"
  },
  {
   "nam": 2027,
@@ -2603,7 +2623,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 110
+  "id": 110,
+  "cq": "Vũ Thị Dung"
  },
  {
   "nam": 2027,
@@ -2625,7 +2646,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 111
+  "id": 111,
+  "cq": "Vũ Thị Dung"
  },
  {
   "nam": 2027,
@@ -2647,7 +2669,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 112
+  "id": 112,
+  "cq": "Vũ Thị Dung"
  },
  {
   "nam": 2027,
@@ -2669,7 +2692,8 @@
   "mm_ai_th": null,
   "phien_ban": "2.0",
   "moc": [],
-  "id": 113
+  "id": 113,
+  "cq": "Vũ Thị Dung"
  },
  {
   "nam": 2027,
@@ -2691,7 +2715,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 114
+  "id": 114,
+  "cq": "Vũ Thị Dung"
  },
  {
   "nam": 2027,
@@ -2713,7 +2738,8 @@
   "mm_ai_th": null,
   "phien_ban": "3.0.0",
   "moc": [],
-  "id": 115
+  "id": 115,
+  "cq": "Thân Xuân Sơn"
  },
  {
   "nam": 2027,
@@ -2735,7 +2761,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 116
+  "id": 116,
+  "cq": "Thân Xuân Sơn"
  },
  {
   "nam": 2027,
@@ -2757,7 +2784,8 @@
   "mm_ai_th": null,
   "phien_ban": "1.0.1",
   "moc": [],
-  "id": 117
+  "id": 117,
+  "cq": "Nguyễn Thị Thanh Phương"
  },
  {
   "nam": 2027,
@@ -2779,7 +2807,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 118
+  "id": 118,
+  "cq": "Nguyễn Thị Thanh Phương"
  },
  {
   "nam": 2027,
@@ -2801,7 +2830,8 @@
   "mm_ai_th": null,
   "phien_ban": "SmartIR - 3.x.x",
   "moc": [],
-  "id": 119
+  "id": 119,
+  "cq": "Thân Xuân Sơn"
  },
  {
   "nam": 2027,
@@ -2823,7 +2853,8 @@
   "mm_ai_th": null,
   "phien_ban": "VNPT ĐGCB - 2.x.x",
   "moc": [],
-  "id": 120
+  "id": 120,
+  "cq": "Phạm Thùy Dung"
  },
  {
   "nam": 2027,
@@ -2845,7 +2876,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 121
+  "id": 121,
+  "cq": "Phạm Thùy Dung"
  },
  {
   "nam": 2027,
@@ -2867,7 +2899,8 @@
   "mm_ai_th": null,
   "phien_ban": "iOffice v5",
   "moc": [],
-  "id": 122
+  "id": 122,
+  "cq": "Đỗ Thu Trang"
  },
  {
   "nam": 2027,
@@ -2889,7 +2922,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 123
+  "id": 123,
+  "cq": "Đỗ Thu Trang"
  },
  {
   "nam": 2027,
@@ -2911,7 +2945,8 @@
   "mm_ai_th": null,
   "phien_ban": "",
   "moc": [],
-  "id": 124
+  "id": 124,
+  "cq": "Đỗ Thu Trang"
  },
  {
   "nam": 2027,
@@ -2933,6 +2968,7 @@
   "mm_ai_th": null,
   "phien_ban": "eCabinet 2.0.0",
   "moc": [],
-  "id": 125
+  "id": 125,
+  "cq": "Đỗ Thu Trang"
  }
 ]
