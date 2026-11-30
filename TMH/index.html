@@ -197,11 +197,12 @@ function phieuSection(L){
 }
 function renderNam(nam, sub){
   const n = NAM.find(x=>x.nam===nam), L = HM.filter(i=>i.nam===nam), s = stats(L);
-  const hasSub = nam===2027 && DC;
-  const subNav = hasSub ? `<nav class="subtabs"><a href="#2027" class="${sub!=='doichieu'?'on':''}">Hạng mục đăng ký</a><a href="#2027/doichieu" class="${sub==='doichieu'?'on':''}">Đối chiếu phiếu đăng ký</a></nav>` : '';
+  const hasSub = nam===2027;
+  const subNav = hasSub ? `<nav class="subtabs"><a href="#2027" class="${!sub?'on':''}">Hạng mục đăng ký</a><a href="#2027/donvi" class="${sub==='donvi'?'on':''}">Tổng hợp theo đơn vị</a>${DC?`<a href="#2027/doichieu" class="${sub==='doichieu'?'on':''}">Đối chiếu phiếu đăng ký</a>`:''}</nav>` : '';
   const head = `<div class="yhead"><div><h2>${esc(n.tieu_de)}</h2><div class="small muted">${esc(n.bao_cao)}</div></div>
      <span class="pill ${nam===2027?'s-plan':nam===2026?'s-run':'s-done'}">${esc(n.trang_thai)}</span></div>${subNav}`;
-  if (hasSub && sub==='doichieu'){ $('#v-nam').innerHTML = head + '<div id="dcwrap"></div>'; renderDoiChieu($('#dcwrap')); return; }
+  if (hasSub && sub==='donvi'){ $('#v-nam').innerHTML = head + '<div id="dvwrap"></div>'; renderDonVi($('#dvwrap'), L); return; }
+  if (hasSub && sub==='doichieu' && DC){ $('#v-nam').innerHTML = head + '<div id="dcwrap"></div>'; renderDoiChieu($('#dcwrap')); return; }
   const mm = n.mm;
   const kp = [
     [s.sp,'sản phẩm'],[s.n,'hạng mục'],
@@ -281,6 +282,63 @@ function openItem(id){
 }
 function closeItem(){ $('#drawer').classList.remove('on'); $('#dim').classList.remove('on'); }
 $('#dim').onclick = closeItem; document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeItem(); });
+
+/* ---------- Tổng hợp theo đơn vị (2027) ---------- */
+const DVF = {dv:'', q:''};
+const isNCPB = i => /nâng cấp phiên bản/i.test(i.pham_vi||'');
+function dvSum(G){
+  const k = G.filter(i=>!isNCPB(i));
+  const it = k.reduce((a,i)=>a+(i.mm_it||0),0), ai = k.reduce((a,i)=>a+(i.mm_ai||0),0);
+  return {sp:uniq(G.map(i=>i.sp)).length, n:G.length, it, ai, tong:it+ai, ncpb:G.some(isNCPB)};
+}
+function renderDonVi(el, L){
+  const D = {}; L.forEach(i=>{(D[i.dv]=D[i.dv]||[]).push(i);});
+  const dvs = Object.keys(D).sort((a,b)=>dvSum(D[b]).tong-dvSum(D[a]).tong);
+  const T = dvSum(L), mx = Math.max(...dvs.map(d=>dvSum(D[d]).tong));
+  el.innerHTML = `<div class="kpis">
+     <div class="card kpi"><b>${dvs.length}</b><span>đơn vị</span></div>
+     <div class="card kpi"><b>${T.sp}</b><span>sản phẩm, dịch vụ</span></div>
+     <div class="card kpi"><b>${T.n}</b><span>hạng mục TMH</span></div>
+     <div class="card kpi"><b>${fmt(T.it)}</b><span>MM VNPT-IT</span></div>
+     <div class="card kpi"><b>${fmt(T.ai)}</b><span>MM VNPT AI</span></div>
+     <div class="card kpi"><b>${fmt(T.tong)}</b><span>tổng MM</span></div></div>
+   <div class="card tbl"><table><thead><tr><th>Đơn vị</th><th class="r">SPDV</th><th class="r">Hạng mục</th><th class="r">MM IT</th><th class="r">MM AI</th><th class="r">Tổng MM</th><th style="width:22%">Tỷ trọng</th></tr></thead><tbody>
+   ${dvs.map(d=>{const s=dvSum(D[d]);return `<tr class="dvrow" style="cursor:pointer" onclick="DVF.dv='${esc(d)}';document.getElementById('dvf').value='${esc(d)}';drawDonVi();document.getElementById('dvlist').scrollIntoView({behavior:'smooth'})">
+     <td><b>${esc(d)}</b>${s.ncpb?'*':''}</td><td class="r">${s.sp}</td><td class="r">${s.n}</td><td class="r">${fmt(s.it)}</td><td class="r">${s.ai?fmt(s.ai):'–'}</td><td class="r"><b>${fmt(s.tong)}</b></td>
+     <td><span class="bar" style="display:inline-block;width:70%;height:8px;background:var(--soft);border-radius:4px;overflow:hidden;vertical-align:middle"><i style="display:block;height:100%;width:${Math.round(100*s.tong/mx)}%;background:var(--brand)"></i></span> <span class="small muted">${Math.round(100*s.tong/T.tong)}%</span></td></tr>`;}).join('')}
+   <tr style="font-weight:700;background:var(--brand-soft)"><td>Tổng cộng</td><td class="r">${T.sp}</td><td class="r">${T.n}</td><td class="r">${fmt(T.it)}</td><td class="r">${fmt(T.ai)}</td><td class="r">${fmt(T.tong)}</td><td></td></tr>
+   </tbody></table></div>
+   ${T.ncpb?'<div class="small muted">* Hạng mục đề xuất trong kế hoạch nâng cấp phiên bản (VNPT HKD): tính vào số SPDV, hạng mục nhưng không cộng MM. Bấm vào một đơn vị để xem chi tiết.</div>':''}
+   <div class="filters" style="margin-top:14px"><select id="dvf"><option value="">Đơn vị: tất cả</option>${dvs.map(d=>`<option>${esc(d)}</option>`).join('')}</select>
+     <input type="search" id="dvq" placeholder="Tìm sản phẩm, nội dung… (gõ không dấu được)"><span class="cnt" id="dvcnt"></span></div>
+   <div id="dvlist"></div>`;
+  window._DV = {D, dvs};
+  $('#dvf').value = DVF.dv; $('#dvq').value = DVF.q;
+  $('#dvf').addEventListener('input',e=>{DVF.dv=e.target.value; drawDonVi();});
+  $('#dvq').addEventListener('input',e=>{DVF.q=e.target.value; drawDonVi();});
+  drawDonVi();
+}
+function drawDonVi(){
+  const {D, dvs} = window._DV, q = fold(DVF.q);
+  let n = 0;
+  const html = dvs.filter(d=>!DVF.dv||d===DVF.dv).map(d=>{
+    const G = D[d].filter(i=>!q || fold([i.sp,i.nd,i.mt,i.pdm,i.cq].join(' ')).includes(q));
+    if (!G.length) return '';
+    n += G.length; const s = dvSum(G);
+    const bySp = {}; G.forEach(i=>{(bySp[i.sp]=bySp[i.sp]||[]).push(i);});
+    const sps = Object.keys(bySp).sort((a,b)=>dvSum(bySp[b]).tong-dvSum(bySp[a]).tong||a.localeCompare(b,'vi'));
+    return `<div class="card pad" style="margin-bottom:14px">
+     <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px"><h3 style="margin:0">${esc(d)}</h3>
+     <span class="small muted">${s.sp} SPDV · ${s.n} hạng mục · MM IT ${fmt(s.it)} · AI ${fmt(s.ai)} · <b>Tổng ${fmt(s.tong)} MM</b></span></div>
+     <div class="tbl" style="margin-top:8px"><table class="items"><thead><tr><th style="width:17%">SPDV</th><th style="width:45%">Nội dung TMH</th><th>Phạm vi</th><th class="r">Hạn</th><th class="r">MM IT</th><th class="r">MM AI</th><th class="r">Tổng</th></tr></thead><tbody>
+     ${sps.map(sp=>bySp[sp].map((i,k)=>`<tr onclick="openItem(${i.id})">${k===0?`<td rowspan="${bySp[sp].length}" style="vertical-align:top"><b>${esc(sp)}</b>${i.phien_ban?`<div class="sub">PB ${esc(i.phien_ban)}</div>`:''}</td>`:''}
+       <td><div class="nd">${esc(i.nd)}</div></td><td><span class="chip" title="${esc(i.pham_vi)}">${esc(pvShort(i.pham_vi))}</span></td><td class="r">${esc(i.han)}</td>
+       <td class="r ${isNCPB(i)?'muted':''}">${fmt(i.mm_it)}${isNCPB(i)?'*':''}</td><td class="r ${isNCPB(i)?'muted':''}">${i.mm_ai?fmt(i.mm_ai):'–'}</td><td class="r">${isNCPB(i)?'<span class="muted">–</span>':'<b>'+fmt((i.mm_it||0)+(i.mm_ai||0))+'</b>'}</td></tr>`).join('')).join('')}
+     </tbody></table></div></div>`;
+  }).join('');
+  $('#dvcnt').textContent = `${n} hạng mục`;
+  $('#dvlist').innerHTML = html || '<div class="card empty">Không có hạng mục phù hợp bộ lọc.</div>';
+}
 
 /* ---------- Đối chiếu phiếu 2027 ---------- */
 const DCF = {q:'',dv:'',kl:'',md:'',sp:''};
