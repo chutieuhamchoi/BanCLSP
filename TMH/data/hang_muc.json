@@ -1990,7 +1990,7 @@
   "kq": "",
   "gc": "",
   "pham_vi": "Công ty giao (QĐ 1049)",
-  "mm_it": null,
+  "mm_it": 12.0,
   "mm_it_th": null,
   "mm_ai": null,
   "mm_ai_th": null,
@@ -2016,7 +2016,8 @@
     "kq": "Hoàn thành kiểm thử và tổ chức HDSD: https://kms.vnpt.vn/pages/viewpage.action?pageId=232466325&preview=/232466325/241539343/HDSD_eContractv2_ThongMinhHoa.docx"
    }
   ],
-  "id": 86
+  "id": 86,
+  "mm_nguon": "Phụ lục 01 QĐ 1049/QĐ-VNPT IT-CLSP (02/07/2026)"
  },
  {
   "nam": 2026,
@@ -2032,7 +2033,7 @@
   "kq": "",
   "gc": "",
   "pham_vi": "Công ty giao (QĐ 1049)",
-  "mm_it": null,
+  "mm_it": 12.0,
   "mm_it_th": null,
   "mm_ai": null,
   "mm_ai_th": null,
@@ -2058,7 +2059,8 @@
     "kq": "Hoàn thành kiểm thử và tổ chức HDSD:https://kms.vnpt.vn/pages/viewpage.action?pageId=232466325&preview=/232466325/241539343/HDSD_eContractv2_ThongMinhHoa.docxx"
    }
   ],
-  "id": 87
+  "id": 87,
+  "mm_nguon": "Phụ lục 01 QĐ 1049/QĐ-VNPT IT-CLSP (02/07/2026)"
  },
  {
   "nam": 2026,
@@ -2074,7 +2076,7 @@
   "kq": "",
   "gc": "",
   "pham_vi": "Công ty giao (QĐ 1049)",
-  "mm_it": null,
+  "mm_it": 3.0,
   "mm_it_th": null,
   "mm_ai": null,
   "mm_ai_th": null,
@@ -2100,7 +2102,8 @@
     "kq": "Hoàn thành tính năng \nĐã gửi mail kênh bán để phối hợp triển khai cho KH\nTài liệu: https://tailieu.vnpt.vn/f/3024137"
    }
   ],
-  "id": 88
+  "id": 88,
+  "mm_nguon": "Phụ lục 01 QĐ 1049/QĐ-VNPT IT-CLSP (02/07/2026)"
  },
  {
   "nam": 2026,
@@ -2116,7 +2119,7 @@
   "kq": "",
   "gc": "",
   "pham_vi": "Công ty giao (QĐ 1049)",
-  "mm_it": null,
+  "mm_it": 6.0,
   "mm_it_th": null,
   "mm_ai": null,
   "mm_ai_th": null,
@@ -2142,7 +2145,8 @@
     "kq": "Hoàn thành kiểm thử tính năng đọc lỗi, giải thích lỗi khách hàng gặp phải và hướng dẫn khách hàng cách thức thực hiện để sửa lỗi\nBộ tài liệu HDSD mục V.1.5 https://docs.google.com/document/d/1dXKyuBnUG0Vx-qD4vjMn5H19T49qNV3D/edit#heading=h.lnxbz9"
    }
   ],
-  "id": 89
+  "id": 89,
+  "mm_nguon": "Phụ lục 01 QĐ 1049/QĐ-VNPT IT-CLSP (02/07/2026)"
  },
  {
   "nam": 2027,
