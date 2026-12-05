@@ -222,7 +222,8 @@ function renderNam(nam, sub){
      <div><b class="small">Căn cứ</b><ul class="small">${n.can_cu.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
      <div><b class="small">Điểm chính</b><ul class="small">${n.diem_chinh.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
      ${mm?`<div class="small muted" style="margin-top:6px">MM: ${esc(mm.ghi_chu)}</div>`:''}</div></div></details>
-   ${nam===2027?phieuSection(L):''}
+   ${nam===2027?phieuSection(L):thSummary(L, nam, true)}
+   <h2>Danh sách hạng mục</h2>
    <div class="filters">
      <input type="search" id="fq" placeholder="Tìm nội dung, sản phẩm, đầu mối… (gõ không dấu được)">
      ${opt('fdv','Đơn vị',uniq(L.map(i=>i.dv)))}${opt('fsp','Sản phẩm',uniq(L.map(i=>i.sp)))}
@@ -361,6 +362,10 @@ function thSum(G){
     ai:G.filter(i=>i.loai==='Tính năng AI').length, ux:G.filter(i=>i.loai==='UI/UX').length};
 }
 function renderDonViTH(el, L, nam){
+  el.innerHTML = thSummary(L, nam, false) + thDetailShell(L);
+  thBind(L, nam);
+}
+function thSummary(L, nam, inMain){
   const grp = A => { const D={}; A.forEach(i=>{(D[i.dv]=D[i.dv]||[]).push(i);}); return D; };
   const v = x => x ? fmt(x) : '–';
   const pc = (a,b) => b ? Math.round(100*a/b)+'%' : '–';
@@ -376,7 +381,7 @@ function renderDonViTH(el, L, nam){
       <div class="card kpi"><b>${T.n}</b><span>hạng mục</span></div><div class="card kpi"><b>${T.done}/${T.n}</b><span>hoàn thành</span><div class="bar"><i style="width:${Math.round(100*T.done/(T.n||1))}%"></i></div></div>
       <div class="card kpi"><b>${T.ai} / ${T.ux}</b><span>tính năng AI / UI-UX</span></div><div class="card kpi"><b>${T.coMM?fmt(T.th):'–'}</b><span>MM thực hiện</span></div></div>
      <div class="card tbl"><table><thead><tr><th>Đơn vị</th><th class="r">SPDV</th><th class="r">Hạng mục</th><th class="r">Hoàn thành</th><th class="r">Tính năng AI</th><th class="r">UI/UX</th><th class="r">MM VNPT-IT</th><th class="r">MM VNPT AI</th><th class="r">Tổng MM</th><th>Sản phẩm</th></tr></thead><tbody>
-     ${dvs.map(d=>{const s=thSum(D[d]);return `<tr class="dvrow" style="cursor:pointer" onclick="dvGo('${esc(d)}')"><td><b>${esc(d)}</b></td><td class="r">${s.sp}</td><td class="r">${s.n}</td><td class="r">${s.done}/${s.n}</td><td class="r">${s.ai||'–'}</td><td class="r">${s.ux||'–'}</td>
+     ${dvs.map(d=>{const s=thSum(D[d]);return `<tr class="dvrow" style="cursor:pointer" onclick="${inMain?`THF.dv='${esc(d)}';location.hash='${nam}/donvi'`:`dvGo('${esc(d)}')`}"><td><b>${esc(d)}</b></td><td class="r">${s.sp}</td><td class="r">${s.n}</td><td class="r">${s.done}/${s.n}</td><td class="r">${s.ai||'–'}</td><td class="r">${s.ux||'–'}</td>
        <td class="r">${s.coMM?v(s.itth):'<span class="muted">–</span>'}</td><td class="r">${s.coMM?v(s.aith):'<span class="muted">–</span>'}</td><td class="r">${s.coMM?'<b>'+fmt(s.th)+'</b>':'<span class="muted">–</span>'}</td><td class="small">${uniq(D[d].map(i=>i.sp)).map(esc).join('; ')}</td></tr>`;}).join('')}
      <tr style="font-weight:700;background:var(--brand-soft)"><td>Tổng cộng</td><td class="r">${T.sp}</td><td class="r">${T.n}</td><td class="r">${T.done}/${T.n}</td><td class="r">${T.ai}</td><td class="r">${T.ux}</td><td class="r">${T.coMM?fmt(T.itth):'–'}</td><td class="r">${T.coMM?fmt(T.aith):'–'}</td><td class="r">${T.coMM?fmt(T.th):'–'}</td><td></td></tr>
      </tbody></table></div>
@@ -392,7 +397,7 @@ function renderDonViTH(el, L, nam){
      <h2 style="margin-top:4px">Nhiệm vụ Tập đoàn giao (QĐ 464) <span class="small muted">· đơn vị MM, số liệu đến tháng 10/2026</span></h2>
      <div class="card tbl"><table><thead><tr><th rowspan="2">Đơn vị</th><th class="r" rowspan="2">SPDV</th><th class="r" rowspan="2">Nội dung</th><th class="c" colspan="3">MM VNPT-IT</th><th class="c" colspan="3">MM VNPT AI</th><th class="c" colspan="3">Tổng MM</th><th rowspan="2" style="width:16%">Tỷ lệ thực hiện</th></tr>
        <tr><th class="r">ĐK</th><th class="r">Đã TH</th><th class="r">Còn lại</th><th class="r">ĐK</th><th class="r">Đã TH</th><th class="r">Còn lại</th><th class="r">ĐK</th><th class="r">Đã TH</th><th class="r">Còn lại</th></tr></thead><tbody>
-     ${dvs.map(d=>{const s=thSum(D[d]);return `<tr class="dvrow" style="cursor:pointer" onclick="dvGo('${esc(d)}')"><td><b>${esc(d)}</b></td><td class="r">${s.sp}</td><td class="r">${s.n}</td>
+     ${dvs.map(d=>{const s=thSum(D[d]);return `<tr class="dvrow" style="cursor:pointer" onclick="${inMain?`THF.dv='${esc(d)}';location.hash='${nam}/donvi'`:`dvGo('${esc(d)}')`}"><td><b>${esc(d)}</b></td><td class="r">${s.sp}</td><td class="r">${s.n}</td>
        <td class="r">${s.ncpt&&!s.itdk?`<span class="muted" title="Đã đăng ký trong kế hoạch NCPT">(${fmt(s.ncpt)})*</span>`:v(s.itdk)}</td><td class="r">${s.ncpt&&!s.itth?'<span class="muted">–</span>':v(s.itth)}</td><td class="r">${v(s.itdk-s.itth)}</td>
        <td class="r">${v(s.aidk)}</td><td class="r">${v(s.aith)}</td><td class="r">${v(s.aicl)}</td>
        <td class="r">${v(s.dk)}</td><td class="r"><b>${v(s.th)}</b></td><td class="r">${v(s.cl)}</td><td>${bar(s.th,s.dk)}</td></tr>`;}).join('')}
@@ -408,9 +413,14 @@ function renderDonViTH(el, L, nam){
        </tbody></table></div>`;
     }
   }
-  html += `<div class="filters" style="margin-top:14px"><select id="dvf"><option value="">Đơn vị: tất cả</option>${uniq(L.map(i=>i.dv)).map(d=>`<option>${esc(d)}</option>`).join('')}</select>
+  if (inMain) html = `<h2>Tổng hợp theo đơn vị – khối lượng thực hiện (MM) <span class="small muted">(<a href="#${nam}/donvi">xem chi tiết theo đơn vị</a>)</span></h2>` + html.replace('<div class="kpis">','<div class="kpis" style="display:none">');
+  return html;
+}
+function thDetailShell(L){
+  return `<div class="filters" style="margin-top:14px"><select id="dvf"><option value="">Đơn vị: tất cả</option>${uniq(L.map(i=>i.dv)).map(d=>`<option>${esc(d)}</option>`).join('')}</select>
      <input type="search" id="dvq" placeholder="Tìm sản phẩm, nội dung… (gõ không dấu được)"><span class="cnt" id="dvcnt"></span></div><div id="dvlist"></div>`;
-  el.innerHTML = html;
+}
+function thBind(L, nam){
   window._TH = {L, nam};
   $('#dvf').value = THF.dv; $('#dvq').value = THF.q;
   $('#dvf').addEventListener('input',e=>{THF.dv=e.target.value; drawDonViTH();});
