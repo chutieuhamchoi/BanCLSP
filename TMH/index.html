@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
+<meta http-equiv="Cache-Control" content="no-cache">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quản lý Thông minh hóa SPDV – Ban CLSP VNPT-IT</title>
@@ -533,7 +534,7 @@ function route(){
   else { renderTongQuan(); $('#v-tongquan').classList.add('on'); renderTabs('tongquan'); }
   window.scrollTo(0,0);
 }
-Promise.all([...['data/nam.json','data/hang_muc.json','data/van_ban.json'].map(u=>fetch(u).then(r=>r.json())), fetch('data/phieu.json').then(r=>r.ok?r.json():null).catch(()=>null), fetch('data/doi_chieu_phieu_2027.json').then(r=>r.ok?r.json():null).catch(()=>null)])
+Promise.all([...['data/nam.json','data/hang_muc.json','data/van_ban.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>r.json())), fetch('data/phieu.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null), fetch('data/doi_chieu_phieu_2027.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)])
  .then(([n,h,v,p,d])=>{NAM=n;HM=h;VB=v;PH=p;DC=d;window.addEventListener('hashchange',route);route();})
  .catch(()=>{$('#main').innerHTML='<div class="card empty">Không tải được dữ liệu. Vui lòng tải lại trang.</div>';});
 </script>
