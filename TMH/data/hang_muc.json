@@ -1517,13 +1517,13 @@
    {
     "nd": "POC cho tối thiểu 50.000 học sinh sau 3 tháng hoàn thành tính năng",
     "han": "11/2026",
-    "pct": 0.4,
+    "pct": 1.0,
     "kq": "- Chuẩn bị nội dung thử nghiệm với dữ liệu người dùng thực tế\n - Chuẩn hóa nội dung tư vấn, chuẩn bị tài liệu giới thiệu tính năng\n - Phối hợp với địa bàn DNI để giới thiệu, thử nghiệm tính năng"
    },
    {
     "nd": "Ban hành gói cước mới của app có tích hợp tính năng TMH (có thông báo đến kênh bán)",
     "han": "12/2026",
-    "pct": null,
+    "pct": 0.8,
     "kq": ""
    }
   ],
@@ -1562,7 +1562,7 @@
   "nd": "Ứng dụng AI trong việc tư vấn, hỗ trợ cá nhân hoá học tập môn Tiếng Anh",
   "mt": "- Mô hình AI được tích hợp thành công vào LMS, hỗ trợ cá nhân hoá học tập môn Tiếng Anh\n - Gợi ý được 80% các câu hỏi ôn tập theo cá nhân hoá học tập (có kết quả test trên tối thiểu 100 mẫu)\n - Các tài liệu liên quan (HDSD, PRD, URD) được cập nhập\n - Có văn bản thông báo tính năng tới kênh bán\n - Sau 3 tháng sau khi hoàn thành sản phẩm, đạt POC cho tối thiểu 5.000 học sinh sử dụng",
   "han": "12/2026",
-  "pct": 0.7,
+  "pct": 0.8,
   "tt": "Đang thực hiện",
   "kq": "Xây dụng bài toán và quy định các nội dung cá nhân hóa",
   "gc": "",
@@ -1611,7 +1611,7 @@
   "pct": 1.0,
   "tt": "Hoàn thành",
   "kq": "- Tổng hợp 1000 mẫu bài viết, tức tức cung cấp cho VNPT AI thực hiện đánh giá khả thi\n - Phối hợp với VNPT AI hoàn thiện API hỗ trợ crawl bài viết, tin tức",
-  "gc": "Link UM, PRD, URD, SRS: https://kms.vnpt.vn/pages/viewpage.action?pageId=23186526\nMục \"Crawl dữ liệu\"",
+  "gc": "Link UM, PRD, URD, SRS: https://kms.vnpt.vn/pages/viewpage.action?pageId=23186526\nMục \"Crawl dữ liệu\"\n\nLink báo cáo + mẫu test: https://drive.google.com/drive/folders/1O51PKQQxRW_dCNembY8tWq-6dK7aT-sH?usp=drive_link",
   "pham_vi": "TĐ giao (QĐ 464)",
   "mm_it": 4.0,
   "mm_it_th": 4.0,
@@ -1809,7 +1809,7 @@
    {
     "nd": "- Khả năng dự đoán có ca bệnh trong tháng đạt 70%\n - PoC tính năng cho tối thiểu 2 cơ sở y tế",
     "han": "10/2026",
-    "pct": 1.0,
+    "pct": 0.8,
     "kq": "- Đã hoàn thành model\n- Dự kiến PoC tại 02 TYT ở ĐNI tháng 11/2026 (đang chờ ĐNI gửi Văn bản về IT)\nhttps://kms.vnpt.vn/display/TMH/KHTT2026"
    }
   ],
@@ -1988,7 +1988,7 @@
   "pct": 1.0,
   "tt": "Hoàn thành",
   "kq": "Hoàn thành 3/3 mốc: phân tích nghiệp vụ, thiết kế giao diện (06/2026); phát triển nút AI, tích hợp AI tóm tắt, phân tích, đánh giá hợp đồng (07/2026); kiểm thử và tổ chức HDSD (08/2026).",
-  "gc": "",
+  "gc": "Đã cung cấp tài khoản demo cho VNPT HNI, HCM triển khai thử nghiệm. Đã test hiệu năng và thông báo kết quả. Đang thực hiện test hiệu năng với file hợp đồng dung lượng lớn hơn. Dự kiến triển khai thử nghiệm trong 2 tháng để đánh giá, tối ưu hệ thống và triển khai chính thức từ 2027.",
   "pham_vi": "Công ty giao (QĐ 1049)",
   "mm_it": 12.0,
   "mm_it_th": null,
@@ -2074,7 +2074,7 @@
   "pct": 1.0,
   "tt": "Hoàn thành",
   "kq": "Hoàn thành 3/3 mốc: phân tích, thiết kế (06/2026); tích hợp Speech-to-Text, tạo hóa đơn bằng câu lệnh (07/2026); kiểm thử, đã gửi kênh bán phối hợp triển khai cho khách hàng (08/2026).",
-  "gc": "",
+  "gc": "Đã upcode lên hệ thống product, chức năng đã sẵn sàng để khách hàng sử dụng. Tuy nhiên chưa thông báo rộng rãi cho kênh bán và khách hàng. Dự kiến tháng 11/2026 sẽ thông báo chung cùng các nội dung cập nhật của Tổng cục Thuế.",
   "pham_vi": "Công ty giao (QĐ 1049)",
   "mm_it": 3.0,
   "mm_it_th": null,
