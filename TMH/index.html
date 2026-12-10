@@ -133,6 +133,9 @@ const fmt = v => v == null ? '–' : (Math.round(v*10)/10).toLocaleString('vi-VN
 const uniq = a => [...new Set(a.filter(Boolean))].sort((x,y)=>x.localeCompare(y,'vi'));
 let HM = [], VB = {van_ban:[],dan_chieu:[]}, NAM = [], PH = null, DC = null;
 const phieuOf = sp => PH ? PH.phieu.filter(p=>p.sp===sp) : [];
+const tt2Cls = t => ({'Đạt':'s-done','Yêu cầu hoàn thiện':'s-warn','Chưa cập nhật mẫu v1.2':'p-red','Chưa có phiếu':'s-wait'}[t]||'s-wait');
+const lan2Of = sp => { const P = phieuOf(sp); const x = P.find(p=>p.lan2&&p.lan2.file) || P.find(p=>p.lan2); return x ? x.lan2 : null; };
+const ttLan2 = sp => { const l = lan2Of(sp); return phieuOf(sp).length ? (l?l.tt:'Chưa cập nhật mẫu v1.2') : 'Chưa có phiếu'; };
 
 const ttCls = t => ({'Hoàn thành':'s-done','Đang thực hiện':'s-run','Chưa đến hạn':'s-wait','Chưa ban hành':'s-warn','Đề xuất':'s-plan'}[t] || 's-wait');
 const pvShort = v => v.startsWith('TĐ giao') ? 'TĐ giao' : v.startsWith('Công ty') ? 'Công ty giao' : v.startsWith('Ngoài') ? 'Ngoài 12 ND' : v.startsWith('Đề xuất trong') ? 'Trong KH NCPB' : v;
@@ -187,11 +190,14 @@ function phieuSection(L){
   const nf = new Set(PH.phieu.filter(p=>p.sp).map(p=>p.file)).size;
   const ngoai = PH.phieu.filter(p=>!p.sp);
   const fl = P => P.map(p=>p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.file)}</a>`:esc(p.file)).join('<br>');
-  const rows = sps.map(sp=>{const P=phieuOf(sp); return `<tr><td>${esc(sp)}</td><td>${esc(by[sp].dv)}</td><td class="c">${by[sp].n}</td><td class="c">${P.length||'–'}</td>
-    <td><span class="pill ${P.length?'s-done':'s-warn'}">${P.length?'Có phiếu':'Chưa có phiếu'}</span></td><td class="small">${P.length?fl(P):''}${P.filter(p=>p.gc).map(p=>`<div class="sub" style="color:var(--amber)">${esc(p.gc)}</div>`).join('')}</td></tr>`;}).join('');
-  return `<details class="card pad" open><summary><b>Đối chiếu phiếu đăng ký TMH</b> <span class="small muted">· ${co.length}/${sps.length} sản phẩm có phiếu (${nf} file) · ${sps.length-co.length} chưa có · ${ngoai.length} phiếu ngoài danh sách đăng ký · cập nhật ${esc(PH.cap_nhat)}</span>${DC?' <a class="small" href="#2027/doichieu" onclick="event.stopPropagation()">→ Đối chiếu nội dung phiếu với đăng ký</a>':''}</summary>
-   <div class="small muted" style="margin:6px 0">${esc(PH.ghi_chu)}</div>
-   <div class="tbl"><table><thead><tr><th>Sản phẩm</th><th>Đơn vị</th><th class="c">Số hạng mục</th><th class="c">Số phiếu</th><th>Trạng thái phiếu</th><th>File phiếu</th></tr></thead><tbody>${rows}</tbody></table></div>
+  const rows = sps.map(sp=>{const P=phieuOf(sp), l2=lan2Of(sp), t2=ttLan2(sp); return `<tr><td>${esc(sp)}</td><td>${esc(by[sp].dv)}</td><td class="c">${by[sp].n}</td><td class="c">${P.length||'–'}</td>
+    <td><span class="pill ${P.length?'s-done':'s-warn'}">${P.length?'Có phiếu':'Chưa có phiếu'}</span></td><td class="small">${P.length?fl(P):''}${P.filter(p=>p.gc).map(p=>`<div class="sub" style="color:var(--amber)">${esc(p.gc)}</div>`).join('')}</td>
+    <td><span class="pill ${tt2Cls(t2)}">${esc(t2)}</span>${l2&&l2.mau?`<div class="sub">${esc(l2.mau==='v1.2'?'Theo mẫu v1.2':'Mẫu cũ')}</div>`:''}</td>
+    <td class="small">${l2&&l2.file?`${l2.url?`<a href="${esc(l2.url)}" target="_blank" rel="noopener">${esc(l2.file)}</a>`:esc(l2.file)}<div class="sub">${esc(l2.ngay||'')}</div>`:'<span class="muted">Chưa có bản mới</span>'}${l2&&l2.gc?`<div class="sub" style="color:var(--amber)">${esc(l2.gc)}</div>`:''}</td></tr>`;}).join('');
+  const c2 = k => sps.filter(sp=>ttLan2(sp)===k).length;
+  return `<details class="card pad" open><summary><b>Đối chiếu phiếu đăng ký TMH</b> <span class="small muted">· ${co.length}/${sps.length} sản phẩm có phiếu (${nf} file) · ${sps.length-co.length} chưa có · ${ngoai.length} phiếu ngoài danh sách đăng ký · lần 2 (mẫu v1.2): ${c2('Đạt')} đạt, ${c2('Yêu cầu hoàn thiện')} yêu cầu hoàn thiện, ${c2('Chưa cập nhật mẫu v1.2')} chưa cập nhật mẫu · cập nhật ${esc(PH.cap_nhat)}</span>${DC?' <a class="small" href="#2027/doichieu" onclick="event.stopPropagation()">→ Đối chiếu nội dung phiếu với đăng ký</a>':''}</summary>
+   <div class="small muted" style="margin:6px 0">${esc(PH.ghi_chu)}</div>${PH.mau_v12?`<details class="small" style="margin:0 0 8px"><summary class="muted">Yêu cầu của Mẫu Phiếu v1.2</summary><div style="margin-top:4px">${esc(PH.mau_v12)}</div></details>`:''}
+   <div class="tbl"><table><thead><tr><th>Sản phẩm</th><th>Đơn vị</th><th class="c">Số hạng mục</th><th class="c">Số phiếu</th><th>Trạng thái phiếu lần 1</th><th>File phiếu lần 1</th><th>Trạng thái phiếu lần 2<br><span class="small">(mẫu v1.2)</span></th><th>File phiếu lần 2</th></tr></thead><tbody>${rows}</tbody></table></div>
    ${ngoai.length?`<div class="sec" style="margin-top:10px"><b class="small">Phiếu chưa có trong danh sách đăng ký TMH 2027</b></div>
    <div class="tbl"><table><thead><tr><th>Sản phẩm / nội dung</th><th>Đơn vị</th><th>File phiếu</th></tr></thead><tbody>${ngoai.map(p=>`<tr><td>${esc(p.ten)}</td><td>${esc(p.dv)}</td><td class="small">${fl([p])}</td></tr>`).join('')}</tbody></table></div>`:''}
   </details>`;
@@ -260,7 +266,7 @@ function drawGroups(nam){
     return `<details class="card prod" ${many?'':'open'}><summary>
       <div><span class="nm">${esc(sp)}</span> <span class="chip">${esc(G[0].dv)}</span>
         ${pdm?`<div class="small muted" style="margin-left:16px">PdM: ${esc(pdm)}${cq?' · Chuyên quản: '+esc(cq):''}</div>`:''}</div>
-      <div class="meta">${nam===2027&&PH?(()=>{const P=phieuOf(sp);return P.length?(P[0].url?`<a class="pill s-done" href="${esc(P[0].url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="${esc(P.map(p=>p.file).join(', '))}">Có phiếu</a>`:`<span class="pill s-done" title="${esc(P.map(p=>p.file).join(', '))}">Có phiếu</span>`):'<span class="pill s-warn">Chưa có phiếu</span>';})():''}<span>${G.length} hạng mục</span>${mmTxt?`<span>${mmTxt}</span>`:''}
+      <div class="meta">${nam===2027&&PH?(()=>{const P=phieuOf(sp), l2=lan2Of(sp);if(l2&&l2.url) return `<a class="pill ${tt2Cls(l2.tt)}" href="${esc(l2.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="${esc(l2.file)} · lần 2: ${esc(l2.tt)}">Phiếu lần 2: ${esc(l2.tt)}</a>`;return P.length?(P[0].url?`<a class="pill s-done" href="${esc(P[0].url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="${esc(P.map(p=>p.file).join(', '))}">Có phiếu</a>`:`<span class="pill s-done" title="${esc(P.map(p=>p.file).join(', '))}">Có phiếu</span>`):'<span class="pill s-warn">Chưa có phiếu</span>';})():''}<span>${G.length} hạng mục</span>${mmTxt?`<span>${mmTxt}</span>`:''}
         ${nam!==2027?`<span class="prog"><span class="bar"><i style="width:${Math.round(p*100)}%"></i></span>${Math.round(p*100)}%</span>`:''}</div></summary>
       <div class="tbl"><table class="items"><thead><tr><th style="width:46%">Nội dung</th><th>Loại</th><th>Phạm vi</th><th class="r">Hạn</th><th class="r">MM IT</th><th class="r" title="Đăng ký; TH = đã thực hiện khi không có số đăng ký">MM AI</th><th>Trạng thái</th></tr></thead><tbody>
       ${G.map(i=>`<tr onclick="openItem(${i.id})"><td><div class="nd">${esc(i.nd)}</div>${i.nhom?`<div class="sub">${esc(i.nhom)}</div>`:''}</td>
@@ -453,7 +459,7 @@ function drawDonViTH(){
 }
 
 /* ---------- Đối chiếu phiếu 2027 ---------- */
-const DCF = {q:'',dv:'',kl:'',md:'',sp:''};
+const DCF = {q:'',dv:'',kl:'',md:'',sp:'',lan:'',t2:''};
 const klCls = k => ({'Khớp':'s-done','Lệch nhẹ':'s-warn','Lệch':'p-red','Chưa có phiếu':'s-wait'}[k]||'s-wait');
 const mdCls = k => ({'Cần sửa':'p-red','Cần làm rõ':'s-warn','Lưu ý':'s-wait'}[k]||'s-wait');
 function renderDoiChieu(el){
@@ -466,20 +472,32 @@ function renderDoiChieu(el){
    <div class="filters"><input type="search" id="dq" placeholder="Tìm sản phẩm, nội dung… (gõ không dấu được)">
     <select id="ddv"><option value="">Đơn vị: tất cả</option>${uniq(T.map(t=>t.dv)).map(v=>`<option>${esc(v)}</option>`).join('')}</select>
     <select id="dkl"><option value="">Kết luận: tất cả</option>${['Khớp','Lệch nhẹ','Lệch','Chưa có phiếu'].map(v=>`<option>${v}</option>`).join('')}</select>
+    <select id="dlan"><option value="">Lần đối chiếu: tất cả</option><option value="1">Lần 1 (30/11)</option><option value="2">Lần 2 (10/12, mẫu v1.2)</option></select>
     <select id="dmd"><option value="">Mức độ: tất cả</option>${['Cần sửa','Cần làm rõ','Lưu ý'].map(v=>`<option>${v}</option>`).join('')}</select>
     <span class="cnt" id="dcnt"></span></div>
-   <h2 style="margin-top:4px">Tổng hợp theo sản phẩm <span class="small muted">(bấm vào dòng để xem chi tiết)</span></h2>
+   <h2 style="margin-top:4px">Lần 2 – đánh giá phiếu theo Mẫu v1.2 <span class="small muted">(10/12/2026; đối chiếu link đăng ký gốc, tab TMH)</span></h2>
+   <div class="filters"><select id="dt2"><option value="">Trạng thái lần 2: tất cả</option>${['Đạt','Yêu cầu hoàn thiện','Chưa cập nhật mẫu v1.2'].map(v=>`<option>${v}</option>`).join('')}</select><span class="cnt" id="d2cnt"></span></div>
+   <div class="card tbl"><table><thead><tr><th>Sản phẩm</th><th>Đơn vị</th><th>Phiếu lần 2</th><th>Trạng thái lần 2</th><th class="c">Số HM<br><span class="small">ĐK / phiếu</span></th><th class="r">MM IT<br><span class="small">ĐK / phiếu</span></th><th style="width:26%">Điểm đạt</th><th style="width:30%">Điểm chưa đạt</th></tr></thead><tbody id="d2t"></tbody></table></div>
+   <h2>Lần 1 – tổng hợp theo sản phẩm <span class="small muted">(phiếu đến 30/11/2026; bấm vào dòng để xem chi tiết)</span></h2>
    <div class="card tbl"><table class="items"><thead><tr><th>Sản phẩm</th><th>Đơn vị</th><th>Kết luận</th><th class="c">Số HM<br><span class="small">ĐK / phiếu</span></th><th class="r">MM IT<br><span class="small">ĐK / phiếu</span></th><th>Hạn<br><span class="small">ĐK → phiếu</span></th><th>Phiên bản<br><span class="small">ĐK → phiếu</span></th><th>PdM (theo phiếu)</th><th>Ghi chú chính</th></tr></thead><tbody id="dtt"></tbody></table></div>
    <h2>Chi tiết sai lệch <span id="dsp" class="small"></span></h2>
-   <div class="card tbl"><table><thead><tr><th>Sản phẩm</th><th>Nội dung</th><th style="width:26%">Theo đăng ký</th><th style="width:26%">Theo phiếu</th><th>Mức độ</th><th>Đề nghị</th></tr></thead><tbody id="dct"></tbody></table></div>`;
-  [['dq','q'],['ddv','dv'],['dkl','kl'],['dmd','md']].forEach(([id,k])=>{$('#'+id).value=DCF[k]; $('#'+id).addEventListener('input',e=>{DCF[k]=e.target.value; DCF.sp=''; drawDC();});});
+   <div class="card tbl"><table><thead><tr><th>Sản phẩm</th><th class="c">Lần</th><th>Nội dung</th><th style="width:26%">Theo đăng ký</th><th style="width:26%">Theo phiếu</th><th>Mức độ</th><th>Đề nghị</th></tr></thead><tbody id="dct"></tbody></table></div>`;
+  [['dq','q'],['ddv','dv'],['dkl','kl'],['dmd','md'],['dlan','lan'],['dt2','t2']].forEach(([id,k])=>{$('#'+id).value=DCF[k]; $('#'+id).addEventListener('input',e=>{DCF[k]=e.target.value; DCF.sp=''; drawDC();});});
   drawDC();
 }
 function drawDC(){
   const q = fold(DCF.q), T = DC.tong_hop;
   const T2 = T.filter(t=>(!DCF.dv||t.dv===DCF.dv)&&(!DCF.kl||t.kl===DCF.kl)&&(!q||fold([t.sp,t.gc,t.pdm].join(' ')).includes(q)||DC.chi_tiet.some(c=>c.sp===t.sp&&fold([c.nd,c.dk,c.p,c.dn].join(' ')).includes(q))));
   const sps = new Set(T2.map(t=>t.sp));
-  const C2 = DC.chi_tiet.filter(c=>sps.has(c.sp)&&(!DCF.sp||c.sp===DCF.sp)&&(!DCF.md||c.md===DCF.md)&&(!q||fold([c.sp,c.nd,c.dk,c.p,c.dn].join(' ')).includes(q)||fold(c.sp).includes(q)));
+  const T3 = T.filter(t=>(!DCF.dv||t.dv===DCF.dv)&&(!DCF.t2||(t.l2&&t.l2.tt)===DCF.t2)&&(!q||fold([t.sp,(t.l2&&[...(t.l2.dat||[]),...(t.l2.chua||[])].join(' '))||''].join(' ')).includes(q)));
+  const li = a => a&&a.length ? `<ul style="margin:0;padding-left:16px">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>` : '<span class="muted">–</span>';
+  $('#d2cnt').textContent = `${T3.length} sản phẩm`;
+  $('#d2t').innerHTML = T3.length ? T3.map(t=>{const l=t.l2||{}; return `<tr><td><b>${esc(t.sp)}</b></td><td>${esc(t.dv)}</td>
+    <td class="small">${l.file?(l.url?`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.file)}</a>`:esc(l.file))+`<div class="sub">${esc(l.ngay||'')} · ${esc(l.mau==='v1.2'?'mẫu v1.2':'mẫu cũ')}</div>`:'<span class="muted">Chưa có bản mới</span>'}</td>
+    <td><span class="pill ${tt2Cls(l.tt)}">${esc(l.tt||'')}</span></td>
+    <td class="c">${t.hm_dk} / ${l.hm_p??t.hm_p??'–'}</td><td class="r">${fmt(t.mm_dk)} / ${(()=>{const v=l.mm_p??t.mm_p;return v==null?'–':(v!==t.mm_dk?`<b>${fmt(v)}</b>`:fmt(v));})()}</td>
+    <td class="small">${li(l.dat)}</td><td class="small">${li(l.chua)}</td></tr>`;}).join('') : '<tr><td colspan="8" class="empty">Không có sản phẩm phù hợp.</td></tr>';
+  const C2 = DC.chi_tiet.filter(c=>sps.has(c.sp)&&(!DCF.lan||String(c.lan||1)===DCF.lan)&&(!DCF.sp||c.sp===DCF.sp)&&(!DCF.md||c.md===DCF.md)&&(!q||fold([c.sp,c.nd,c.dk,c.p,c.dn].join(' ')).includes(q)||fold(c.sp).includes(q)));
   $('#dcnt').textContent = `${T2.length} sản phẩm · ${C2.length} điểm`;
   const pair = (a,b) => a===b ? esc(a) : `${esc(a)} → <b>${esc(b)}</b>`;
   $('#dtt').innerHTML = T2.length ? T2.map(t=>`<tr onclick="DCF.sp=DCF.sp==='${esc(t.sp)}'?'':'${esc(t.sp)}';drawDC();document.getElementById('dsp').scrollIntoView({behavior:'smooth'})" style="${DCF.sp===t.sp?'background:var(--brand-soft)':''}">
@@ -487,8 +505,8 @@ function drawDC(){
     <td class="c">${t.hm_dk} / ${t.hm_p??'–'}</td><td class="r">${fmt(t.mm_dk)} / ${t.mm_p==null?'–':(t.mm_p!==t.mm_dk?`<b>${fmt(t.mm_p)}</b>`:fmt(t.mm_p))}</td>
     <td class="small">${pair(t.han_dk,t.han_p)}</td><td class="small">${pair(t.pb_dk,t.pb_p)}</td><td class="small">${esc(t.pdm)}</td><td class="small">${esc(t.gc)}</td></tr>`).join('') : '<tr><td colspan="9" class="empty">Không có sản phẩm phù hợp.</td></tr>';
   $('#dsp').innerHTML = DCF.sp ? `· ${esc(DCF.sp)} <a href="javascript:void 0" onclick="DCF.sp='';drawDC()">(xem tất cả)</a>` : '';
-  $('#dct').innerHTML = C2.length ? C2.map(c=>`<tr><td><b>${esc(c.sp)}</b></td><td>${esc(c.nd)}</td><td class="small">${esc(c.dk)||'<span class="muted">–</span>'}</td><td class="small">${esc(c.p)}</td>
-    <td><span class="pill ${mdCls(c.md)}">${esc(c.md)}</span></td><td class="small">${esc(c.dn)}</td></tr>`).join('') : '<tr><td colspan="6" class="empty">Không có điểm sai lệch phù hợp.</td></tr>';
+  $('#dct').innerHTML = C2.length ? C2.map(c=>`<tr><td><b>${esc(c.sp)}</b></td><td class="c">${c.lan||1}</td><td>${esc(c.nd)}</td><td class="small">${esc(c.dk)||'<span class="muted">–</span>'}</td><td class="small">${esc(c.p)}</td>
+    <td><span class="pill ${mdCls(c.md)}">${esc(c.md)}</span></td><td class="small">${esc(c.dn)}</td></tr>`).join('') : '<tr><td colspan="7" class="empty">Không có điểm sai lệch phù hợp.</td></tr>';
 }
 
 /* ---------- Văn bản ---------- */

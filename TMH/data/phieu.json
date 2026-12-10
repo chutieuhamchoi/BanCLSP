@@ -1,6 +1,6 @@
 {
- "cap_nhat": "30/11/2026",
- "ghi_chu": "Đối chiếu theo tên file phiếu đăng ký trên Google Drive các đơn vị gửi; chưa rà soát nội dung phiếu.",
+ "cap_nhat": "10/12/2026",
+ "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: đánh giá ngày 10/12/2026 theo Mẫu Phiếu đăng ký TMH SPDV 2027 v1.2 (Đạt / Yêu cầu hoàn thiện / Chưa cập nhật mẫu v1.2). Bản mới nhất lấy từ thư mục Drive của từng đơn vị.",
  "thu_muc": {
   "MDS": "https://drive.google.com/drive/folders/1SiXUtW5SpRvDJb_y3NV7pZGyGhztN1lp",
   "SI": "https://drive.google.com/drive/folders/1Fy5Jusv-52k32bHYS_DHvRPQReKaIOZz",
@@ -14,49 +14,93 @@
    "dv": "DGS",
    "file": "Phieu_dang_ky_TMH_VNPT_IOC_2027.docx",
    "url": "https://drive.google.com/file/d/1wTNCHl11cYK5YnGY3pyHZ5Y2pMygG81j/view",
-   "ngay": "17/11/2026"
+   "ngay": "17/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
   },
   {
    "sp": "vnPortal",
    "dv": "DGS",
    "file": "Phieu_dang_ky_TMH_vnPortal_2027.docx",
    "url": "https://drive.google.com/file/d/1ti-Hyf5_jAUh1uuylRE7fxIKb8jrgSPu/view",
-   "ngay": "17/11/2026"
+   "ngay": "17/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
   },
   {
    "sp": "VNPT Data Lakehouse",
    "dv": "DGS",
    "file": "Phieu_dang_ky_TMH_VNPT_Data_Lakehouse_2027.docx",
    "url": "https://drive.google.com/file/d/1FmZQDr7PGxboIYFtPtM4iszlJszwzl5U/view",
-   "ngay": "17/11/2026"
+   "ngay": "17/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
   },
   {
    "sp": "VNPT VSR",
    "dv": "DGS",
    "file": "Phieu_dang_ky_TMH_VNPT_VSR_2027_v1.docx",
    "url": "https://drive.google.com/file/d/1AaDcZ6uNrtm2qntjBdyRwokroNfk6u6b/view",
-   "ngay": "17/11/2026"
+   "ngay": "17/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
   },
   {
    "sp": "VNPT eDiG",
    "dv": "MDS",
    "file": "09_VNPT eDIG_PĐK TMH SPDV 2027.docx",
    "url": "https://drive.google.com/file/d/14sFZAkvMunZ1q1Gt5ZG-8fCCeO2WWEzK/view",
-   "ngay": "13/11/2026"
+   "ngay": "13/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_eDiG_v4.docx",
+    "url": "https://drive.google.com/file/d/1Im51sQ8pIYVn72TMrtzNtKnqqVtj32Qx/view",
+    "ngay": "10/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện"
+   }
   },
   {
    "sp": "VNPT DMIT Platform",
    "dv": "MDS",
    "file": "10_VNPT DMIT Platform_PĐK TMH SPDV 2027.docx",
    "url": "https://drive.google.com/file/d/1tLjABU7sU9tQgectvDDVRcqIOy5e_H0E/view",
-   "ngay": "15/11/2026"
+   "ngay": "15/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_DMIT_Platform_v5.0.docx",
+    "url": "https://drive.google.com/file/d/1JQXD1-FWj4NQTWYqAsTkvBWjSRHViaat/view",
+    "ngay": "10/12/2026",
+    "mau": "v1.2",
+    "tt": "Đạt"
+   }
   },
   {
    "sp": "VNPT Smart Tourism",
    "dv": "MDS",
    "file": "11_VNPT Smart Tourism_PĐK TMH SPDV 2027.docx",
    "url": "https://drive.google.com/file/d/1y4yw8781qcVep2swWonn6oDxNlUFXjDd/view",
-   "ngay": "14/11/2026"
+   "ngay": "14/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "file": "11_VNPT_Smart_Tourism_PĐK_TMH_SPDV_2027_mau_v1.2.docx",
+    "url": "https://drive.google.com/file/d/1WBb8XRCtfG1K4F7oxhxTmAAJr9-hWR7c/view",
+    "ngay": "10/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện"
+   }
   },
   {
    "sp": "VNPT Invoice",
@@ -64,7 +108,16 @@
    "file": "Phieu_dang_ky_TMH_2027_Line_Invoice_14_11.docx",
    "url": "https://drive.google.com/file/d/1_Pxba4KPPRElMsZxyn0_BQykPyf7JHAq/view",
    "ngay": "16/11/2026",
-   "gc": "Phiếu chung Line Hóa đơn điện tử: có 3/4 hạng mục Invoice (hạng mục 1–3) và hạng mục eTicket (hạng mục 4). Chưa có hạng mục \"Tích hợp Chatbot AI trên QTDV để hướng dẫn thao tác cho nhân viên VNPT\" (IT 2,8 MM; AI 12,0 MM)."
+   "gc": "Phiếu chung Line Hóa đơn điện tử: có 3/4 hạng mục Invoice (hạng mục 1–3) và hạng mục eTicket (hạng mục 4). Chưa có hạng mục \"Tích hợp Chatbot AI trên QTDV để hướng dẫn thao tác cho nhân viên VNPT\" (IT 2,8 MM; AI 12,0 MM).",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "file": "Phieu_dang_ky_TMH_2027_Line_Invoice_Hóa đơn.docx",
+    "url": "https://drive.google.com/file/d/1xIQiF7exNu6JUq0X7HzyQ5oKUOewYvfM/view",
+    "ngay": "01/12/2026",
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "gc": "SI tách phiếu riêng cho Invoice (3 hạng mục, 11,1 MM), vẫn thiếu Chatbot AI trên QTDV"
+   }
   },
   {
    "sp": "VNPT eTicket",
@@ -72,49 +125,88 @@
    "file": "Phieu_dang_ky_TMH_2027_Line_Invoice_14_11.docx",
    "url": "https://drive.google.com/file/d/1_Pxba4KPPRElMsZxyn0_BQykPyf7JHAq/view",
    "ngay": "16/11/2026",
-   "gc": "Nằm trong phiếu chung Line Hóa đơn điện tử với VNPT Invoice (hạng mục 4: Đọc biển số xe / CCCD)."
+   "gc": "Nằm trong phiếu chung Line Hóa đơn điện tử với VNPT Invoice (hạng mục 4: Đọc biển số xe / CCCD).",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "file": "Phieu_dang_ky_TMH_2027_Line_Invoice_ETicket.docx",
+    "url": "https://drive.google.com/file/d/11ya-frc7mA2Rrvnt3vLG-vRIXtprWXLG/view",
+    "ngay": "01/12/2026",
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "gc": "SI tách phiếu riêng cho eTicket (1 hạng mục, 3,5 MM)"
+   }
   },
   {
    "sp": "VNPT eContract",
    "dv": "SI",
    "file": "Phieu dang ky TMH eContract 2027 v1.1.docx",
    "url": "https://drive.google.com/file/d/1LniYWvQXXPipPSD0UbdfwKmRt1DPI4tj/view",
-   "ngay": "16/11/2026"
+   "ngay": "16/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
   },
   {
    "sp": "VNPT HKD",
    "dv": "SI",
    "file": "Phieu_dang_ky_TMH_2027_VNPT_HKD_3.0.docx",
    "url": "https://drive.google.com/file/d/14vYAPMwy0OC-xghiSo5ufsjWrVu8PHfh/view",
-   "ngay": "16/11/2026"
+   "ngay": "16/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
   },
   {
    "sp": "VNPT BHXH",
    "dv": "SI",
    "file": "Phieu_dang_ky_TMH_2027_VNPT_BHXH_2.0.docx",
    "url": "https://drive.google.com/file/d/1Cgjo4UyFRC2vLhHAsXykpMXeRUrb0n79/view",
-   "ngay": "16/11/2026"
+   "ngay": "16/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
   },
   {
    "sp": "VNPT ĐGCB",
    "dv": "DAS",
    "file": "Phieu dang ky TMH DGCB 2027 v1.1.docx",
    "url": "https://drive.google.com/file/d/11xqYLA76ZXwQgpYee_6i9uCoWXSYeSsv/view",
-   "ngay": "17/11/2026"
+   "ngay": "17/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
   },
   {
    "sp": "vnEdu Hss",
    "dv": "DES",
    "file": "Phieu_dang_ky_TMH_SPDV_2027_Ho_so_so.docx",
    "url": "https://drive.google.com/file/d/1nuN2a59gmqL8U3DxtRD1ECt63o_PVcaU/view",
-   "ngay": "16/11/2026"
+   "ngay": "16/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
   },
   {
    "sp": "vnEdu LMS",
    "dv": "DES",
    "file": "Phieu_dang_ky_TMH_SPDV_2027_vnEdu_LMS_v1.0.1.docx",
    "url": "https://drive.google.com/file/d/1-GqdJ58JADpLM3SmoxIi-2p1igV5PFei/view",
-   "ngay": "16/11/2026"
+   "ngay": "16/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
   },
   {
    "sp": "VNPT iOffice",
@@ -122,7 +214,12 @@
    "file": "Phieu_dang_ky_TMH_SPDV_2027_-_VNPT_iOffice.docx",
    "url": "",
    "ngay": "26/11/2026",
-   "gc": "Nhận trực tiếp, chưa có trên thư mục Drive chung. Đủ 3/3 hạng mục như kế hoạch."
+   "gc": "Nhận trực tiếp, chưa có trên thư mục Drive chung. Đủ 3/3 hạng mục như kế hoạch.",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
   },
   {
    "sp": "VNPT Smart-IR",
@@ -130,7 +227,12 @@
    "file": "Phieu_dang_ky_TMH_2027_CRM_VNPT_Smart-IR.pdf",
    "url": "",
    "ngay": "26/11/2026",
-   "gc": "Nhận trực tiếp (bản PDF), chưa có trên thư mục Drive chung."
+   "gc": "Nhận trực tiếp (bản PDF), chưa có trên thư mục Drive chung.",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
   },
   {
    "sp": "VNPT AIMS",
@@ -138,7 +240,12 @@
    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_AIMS.docx",
    "url": "https://drive.google.com/file/d/1rXvVIXcp17C6UWgnfW715bWG8zUbBXAO/view",
    "ngay": "30/11/2026",
-   "gc": "Nhận trực tiếp ngày 30/11/2026, đã lưu vào thư mục Drive \"Phiếu đề xuất Đơn vị\". Ngày lập trên phiếu còn để trống."
+   "gc": "Nhận trực tiếp ngày 30/11/2026, đã lưu vào thư mục Drive \"Phiếu đề xuất Đơn vị\". Ngày lập trên phiếu còn để trống.",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
   },
   {
    "sp": null,
@@ -146,7 +253,8 @@
    "dv": "MDS",
    "file": "08_VNPT Smart Urban_PĐK TMH SPDV 2027.docx",
    "url": "https://drive.google.com/file/d/1R2j3BzDC2eprF-Z3aeWuXEWaow6trIcw/view",
-   "ngay": "15/11/2026"
+   "ngay": "15/11/2026",
+   "tt1": "Có phiếu"
   },
   {
    "sp": null,
@@ -154,7 +262,8 @@
    "dv": "MDS",
    "file": "12_VNPT iAlert_PĐK TMH SPDV 2027.docx",
    "url": "https://drive.google.com/file/d/1MH_lP-5NpAZaxGszBxtHlatM-d3c1jap/view",
-   "ngay": "15/11/2026"
+   "ngay": "15/11/2026",
+   "tt1": "Có phiếu"
   },
   {
    "sp": null,
@@ -162,7 +271,8 @@
    "dv": "DAS (theo thư mục)",
    "file": "Phieu_dang_ky_TMH_SPDV_2027_TTHC_Assistant_AI_Sang_loc_ho_so.docx",
    "url": "https://drive.google.com/file/d/17gyaoWInJETtYSl6QDmBFnF6RD_G4HTB/view",
-   "ngay": "17/11/2026"
+   "ngay": "17/11/2026",
+   "tt1": "Có phiếu"
   },
   {
    "sp": null,
@@ -170,13 +280,29 @@
    "dv": "DAS (theo thư mục)",
    "file": "Phieu_dang_ky_TMH_SPDV_2027_TTHC_Assistant_AI_ho_tro_can_bo_tiep.docx",
    "url": "https://drive.google.com/file/d/1l-FtvHlaF1PJDZC9IxP7InpEQTsq9WHp/view",
-   "ngay": "17/11/2026"
+   "ngay": "17/11/2026",
+   "tt1": "Có phiếu"
   },
   {
    "sp": "VNPT eCabinet",
    "dv": "DAS",
    "file": "Phieu_dang_ky_TMH_SPDV_ECABINET_2027_v1.1.docx",
-   "ngay": "30/11/2026"
+   "ngay": "30/11/2026",
+   "tt1": "Có phiếu",
+   "lan2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2"
+   }
+  },
+  {
+   "sp": null,
+   "ten": "VNPT iAlert (bản v1.1)",
+   "dv": "MDS",
+   "file": "VNPT iALert_TMH_SPDV_2027_v1.1_09122026.docx",
+   "url": "https://drive.google.com/file/d/1AaWy-hSOLsvSdYjrr9PEYQgxd60lMXdN/view",
+   "ngay": "10/12/2026",
+   "gc": "Dòng iAlert đã gạch trên sheet đăng ký; ông chủ chốt 10/12 không đưa vào tổng hợp."
   }
- ]
+ ],
+ "mau_v12": "Mẫu v1.2 bắt buộc: 2.1 Hiện trạng ứng dụng AI; 2.2 Sự cần thiết (căn cứ a–e có số liệu, nguồn); 2.3 hạng mục gắn điểm chạm, điểm nghẽn có nguồn (≥5 người dùng, 2 vai trò hoặc ghi \"Giả thuyết\"); 2.4 đối thủ; 2.5 hình thức, cách phát triển mô hình; 3.1 OKR (1 O, 3–5 KR, có KR trải nghiệm và kinh doanh, có công thức, người phụ trách, số đo gốc); 3.2 bàn giao (≥100 mẫu kiểm tra, PoC); 3.3 phương án kinh doanh (chọn 1 trong 4 hình thức, giá gói, doanh thu khớp KR); 4.1 kế hoạch GĐ1–GĐ4 trong 2027; 4.2 MM theo hạng mục và vai trò; 4.3–4.5; chữ ký, ngày."
 }

@@ -1,6 +1,6 @@
 {
- "cap_nhat": "30/11/2026",
- "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT.",
+ "cap_nhat": "10/12/2026",
+ "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch).",
  "tong_hop": [
   {
    "sp": "VNPT IOC",
@@ -15,7 +15,15 @@
    "pb_dk": "2.8",
    "pb_p": "VNPT IOC 2027",
    "pdm": "Nguyễn Thái Sơn",
-   "gc": "Phiếu thêm HM Trợ lý hỏi đáp số liệu (trùng nội dung Data Lakehouse, VSR); MM 9,0 so với 4,0"
+   "gc": "Phiếu thêm HM Trợ lý hỏi đáp số liệu (trùng nội dung Data Lakehouse, VSR); MM 9,0 so với 4,0",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   },
   {
    "sp": "vnPortal",
@@ -30,7 +38,15 @@
    "pb_dk": "4.7",
    "pb_p": "v5",
    "pdm": "Vũ Huy Trung",
-   "gc": "MM, phiên bản và chỉ tiêu kinh doanh khác đăng ký; phần ký chưa điền"
+   "gc": "MM, phiên bản và chỉ tiêu kinh doanh khác đăng ký; phần ký chưa điền",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   },
   {
    "sp": "VNPT Data Lakehouse",
@@ -45,7 +61,15 @@
    "pb_dk": "1.5",
    "pb_p": "1.5",
    "pdm": "Nguyễn Thái Sơn",
-   "gc": "Thêm HM3 AI Agent chuyên ngành (6,0 MM, đến 12/2027)"
+   "gc": "Thêm HM3 AI Agent chuyên ngành (6,0 MM, đến 12/2027)",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   },
   {
    "sp": "VNPT VSR",
@@ -60,7 +84,15 @@
    "pb_dk": "2.2",
    "pb_p": "2.0",
    "pdm": "Nguyễn Thái Sơn",
-   "gc": "Phiên bản 2.0 so với 2.2; dùng VNPT-AI nhưng đăng ký 0 MM AI; thiếu chỉ tiêu kinh doanh"
+   "gc": "Phiên bản 2.0 so với 2.2; dùng VNPT-AI nhưng đăng ký 0 MM AI; thiếu chỉ tiêu kinh doanh",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   },
   {
    "sp": "VNPT eDiG",
@@ -75,7 +107,38 @@
    "pb_dk": "3.2.0",
    "pb_p": "3.2.0",
    "pdm": "Hồ Chí Thanh",
-   "gc": "Tổng MM khớp; phiếu chưa tách đủ 4 hạng mục"
+   "gc": "Tổng MM khớp; phiếu chưa tách đủ 4 hạng mục",
+   "l2": {
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_eDiG_v4.docx",
+    "url": "https://drive.google.com/file/d/1Im51sQ8pIYVn72TMrtzNtKnqqVtj32Qx/view",
+    "ngay": "10/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 4,
+    "mm_p": 36.0,
+    "han_p": "01–09/2027",
+    "pb_p": "3.2.0",
+    "dat": [
+     "Đủ thông tin chung",
+     "2.1 có 3 tính năng AI, mức \"AI trong quy trình\"",
+     "2.2 đủ căn cứ (a)–(e) có văn bản, số liệu",
+     "2.3 có 4 UC với kịch bản đầu vào – xử lý – đầu ra",
+     "3.1 có O và 5 KR đủ 4 nhóm",
+     "3.2 golden set ≥500 trang, PoC ≥10.000 trang",
+     "4.1 có 9 bước trong 01–09/2027",
+     "4.4 chi phí có căn cứ"
+    ],
+    "chua": [
+     "2.1 kết quả TMH năm trước chỉ ghi \"đã báo cáo và được duyệt\", thiếu mức đạt so với ngưỡng",
+     "Lý do chọn thiếu quy mô khách hàng, doanh thu 2026",
+     "2.3 điểm nghẽn chưa ghi nguồn hoặc \"Giả thuyết\"",
+     "KR ghi người phụ trách theo vai trò, chưa có họ tên; KR3 doanh thu còn trong ngoặc; số đo gốc KR1 (~180 giây) khác bảng chi tiết (~120 giây)",
+     "3.3 chưa chọn 1 trong 4 hình thức, thiếu giá gói và thời điểm ban hành",
+     "4.2 chỉ 1 dòng 36 MM, chưa tách theo 4 UC",
+     "4.3 ghi GPU 24/48/80 GB trong khi phương án nói chạy CPU",
+     "Chưa ghi ngày lập phiếu"
+    ]
+   }
   },
   {
    "sp": "VNPT DMIT Platform",
@@ -90,7 +153,32 @@
    "pb_dk": "v1.1",
    "pb_p": "v1.0",
    "pdm": "Nguyễn Trung Nam",
-   "gc": "Phiên bản v1.0 so với v1.1; ngưỡng KPI trong phiếu chưa thống nhất"
+   "gc": "Phiên bản v1.0 so với v1.1; ngưỡng KPI trong phiếu chưa thống nhất",
+   "l2": {
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_DMIT_Platform_v5.0.docx",
+    "url": "https://drive.google.com/file/d/1JQXD1-FWj4NQTWYqAsTkvBWjSRHViaat/view",
+    "ngay": "10/12/2026",
+    "mau": "v1.2",
+    "tt": "Đạt",
+    "hm_p": 4,
+    "mm_p": 7.5,
+    "han_p": "10/2027",
+    "pb_p": "1.0",
+    "dat": [
+     "Đủ các mục theo mẫu, có tóm tắt đầu phiếu",
+     "2.1 có 5 tính năng AI và kết quả NCPT 2025",
+     "2.2 đủ căn cứ (a)–(e), doanh thu 2026 11,32 tỷ đồng",
+     "2.3 4 hạng mục, 7 kịch bản, điểm nghẽn ghi đúng \"Giả thuyết\"",
+     "3.1 có O và 5 KR, người phụ trách ghi họ tên, có ngưỡng dừng",
+     "3.3 hình thức (3), 2 gói có giá, doanh thu khớp KR4",
+     "4.1, 4.2 chia giai đoạn, MM theo hạng mục và vai trò"
+    ],
+    "chua": [
+     "Mã định danh \"G061\" khác định dạng Danh mục SPDV, cần xác nhận",
+     "Số đo gốc KR1, KR2 hẹn đo 12/2026",
+     "Chưa ghi tên người lập và ngày lập phiếu"
+    ]
+   }
   },
   {
    "sp": "VNPT Smart Tourism",
@@ -105,7 +193,34 @@
    "pb_dk": "v2.0",
    "pb_p": "2.0",
    "pdm": "Trần Quốc Nam",
-   "gc": "Kế hoạch kéo đến 08/2027, thêm 3,8 MM; chỉ tiêu và mô hình AI khác đăng ký"
+   "gc": "Kế hoạch kéo đến 08/2027, thêm 3,8 MM; chỉ tiêu và mô hình AI khác đăng ký",
+   "l2": {
+    "file": "11_VNPT_Smart_Tourism_PĐK_TMH_SPDV_2027_mau_v1.2.docx",
+    "url": "https://drive.google.com/file/d/1WBb8XRCtfG1K4F7oxhxTmAAJr9-hWR7c/view",
+    "ngay": "10/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 1,
+    "mm_p": 9.2,
+    "han_p": "04/2027 (việc tiếp theo đến 08/2027)",
+    "pb_p": "2.0",
+    "dat": [
+     "Đủ thông tin chung",
+     "2.1 có 4 tính năng AI, mức \"AI bổ trợ\"",
+     "2.2 đủ căn cứ (a)–(e), doanh thu 2026 8.257 triệu đồng",
+     "2.4 có 5 đối thủ; 2.5 có mô tả mô hình",
+     "3.1 có O và 5 KR, người phụ trách ghi họ tên",
+     "3.2 bộ kiểm tra 150 yêu cầu, PoC Lạng Sơn",
+     "3.3 hình thức (1), doanh thu giữ được khớp KR4"
+    ],
+    "chua": [
+     "2.3 nguồn điểm nghẽn là trao đổi với 3 Sở, chưa đủ 5 người dùng thuộc 2 vai trò, chưa ghi \"Giả thuyết\"",
+     "4.1 thiếu GĐ4 trong bảng, việc 05–08/2027 để ngoài kế hoạch",
+     "4.2 tổng 9,2 MM chưa gồm khoảng 3,8 MM của việc 05–08/2027",
+     "KR4 chưa có số đo gốc",
+     "Chưa ghi ngày lập phiếu"
+    ]
+   }
   },
   {
    "sp": "VNPT Invoice",
@@ -120,7 +235,22 @@
    "pb_dk": "1.0",
    "pb_p": "Không ghi",
    "pdm": "Lê Thanh Quang",
-   "gc": "Thiếu HM Chatbot AI trên QTDV cho nhân viên VNPT (2,8 MM IT, 12 MM AI)"
+   "gc": "Thiếu HM Chatbot AI trên QTDV cho nhân viên VNPT (2,8 MM IT, 12 MM AI)",
+   "l2": {
+    "file": "Phieu_dang_ky_TMH_2027_Line_Invoice_Hóa đơn.docx",
+    "url": "https://drive.google.com/file/d/1xIQiF7exNu6JUq0X7HzyQ5oKUOewYvfM/view",
+    "ngay": "01/12/2026",
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "hm_p": 3,
+    "mm_p": 11.1,
+    "han_p": "03; 06; 06/2027",
+    "pb_p": "Không ghi",
+    "dat": [],
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ]
+   }
   },
   {
    "sp": "VNPT eTicket",
@@ -135,7 +265,22 @@
    "pb_dk": "2.0",
    "pb_p": "Không ghi",
    "pdm": "Lê Thanh Quang",
-   "gc": "Khớp; phiếu chưa ghi số phiên bản"
+   "gc": "Khớp; phiếu chưa ghi số phiên bản",
+   "l2": {
+    "file": "Phieu_dang_ky_TMH_2027_Line_Invoice_ETicket.docx",
+    "url": "https://drive.google.com/file/d/11ya-frc7mA2Rrvnt3vLG-vRIXtprWXLG/view",
+    "ngay": "01/12/2026",
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "hm_p": 1,
+    "mm_p": 3.5,
+    "han_p": "03/2027",
+    "pb_p": "Không ghi",
+    "dat": [],
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ]
+   }
   },
   {
    "sp": "VNPT eContract",
@@ -150,7 +295,15 @@
    "pb_dk": "2.0",
    "pb_p": "2.0",
    "pdm": "Nguyễn Thanh Phong",
-   "gc": "Thêm HM Dashboard AI (3,0 MM); hạn HM2, HM3 sớm hơn đăng ký"
+   "gc": "Thêm HM Dashboard AI (3,0 MM); hạn HM2, HM3 sớm hơn đăng ký",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   },
   {
    "sp": "VNPT HKD (NCPB)",
@@ -165,7 +318,15 @@
    "pb_dk": "V3.0",
    "pb_p": "3.0",
    "pdm": "Trần Mạnh Tuấn",
-   "gc": "Hạn HM1, HM2 là 03/2027, đăng ký 04/2027"
+   "gc": "Hạn HM1, HM2 là 03/2027, đăng ký 04/2027",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   },
   {
    "sp": "VNPT BHXH",
@@ -180,7 +341,15 @@
    "pb_dk": "2.0",
    "pb_p": "2.0",
    "pdm": "Trần Mạnh Tuấn",
-   "gc": "MM 5,6 so với 6,6 (2,8 mỗi HM)"
+   "gc": "MM 5,6 so với 6,6 (2,8 mỗi HM)",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   },
   {
    "sp": "VNPT AIMS",
@@ -195,7 +364,15 @@
    "pb_dk": "3.0.0",
    "pb_p": "3.0.0",
    "pdm": "Võ Quốc Trung",
-   "gc": "Khớp HM, MM IT (8,5 + 5,5), hạn, phiên bản; phiếu không ghi MM VNPT-AI; chi phí license/API chưa có giá trị; ngày lập để trống"
+   "gc": "Khớp HM, MM IT (8,5 + 5,5), hạn, phiên bản; phiếu không ghi MM VNPT-AI; chi phí license/API chưa có giá trị; ngày lập để trống",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   },
   {
    "sp": "vnEdu Hss",
@@ -210,7 +387,15 @@
    "pb_dk": "1.0.1",
    "pb_p": "1.0.1",
    "pdm": "Chu Lê Long",
-   "gc": "Khớp; phần ký chưa điền"
+   "gc": "Khớp; phần ký chưa điền",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   },
   {
    "sp": "vnEdu LMS",
@@ -225,7 +410,15 @@
    "pb_dk": "Chưa có",
    "pb_p": "2.0",
    "pdm": "Nguyễn Thành Nam",
-   "gc": "Phạm vi cấp học khác đăng ký; ngưỡng KPI 80%/90% chưa thống nhất"
+   "gc": "Phạm vi cấp học khác đăng ký; ngưỡng KPI 80%/90% chưa thống nhất",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   },
   {
    "sp": "VNPT Smart-IR",
@@ -240,7 +433,15 @@
    "pb_dk": "3.x.x",
    "pb_p": "3.x.x",
    "pdm": "Nguyễn Ngọc Kiên",
-   "gc": "Hạn 09/2027 so với 06/2027; HM1 không phải AI; file PDF lỗi phông"
+   "gc": "Hạn 09/2027 so với 06/2027; HM1 không phải AI; file PDF lỗi phông",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   },
   {
    "sp": "VNPT ĐGCB",
@@ -255,7 +456,15 @@
    "pb_dk": "2.x.x",
    "pb_p": "2.0",
    "pdm": "Lê Sỹ Hậu",
-   "gc": "HM2 chưa ghi thời gian bắt đầu, hoàn thành"
+   "gc": "HM2 chưa ghi thời gian bắt đầu, hoàn thành",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   },
   {
    "sp": "VNPT iOffice",
@@ -270,7 +479,15 @@
    "pb_dk": "v5",
    "pb_p": "v5",
    "pdm": "Hà Đức Minh",
-   "gc": "Số liệu khớp; còn nhiều mục 'Cần bổ sung'; HM2 cần đối tác ngoài, chưa có chi phí"
+   "gc": "Số liệu khớp; còn nhiều mục 'Cần bổ sung'; HM2 cần đối tác ngoài, chưa có chi phí",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   },
   {
    "sp": "VNPT eCabinet",
@@ -285,7 +502,15 @@
    "pb_dk": "2.0.0",
    "pb_p": "2.0",
    "pdm": "Hà Đức Minh",
-   "gc": "Số liệu khớp; chi phí license TEFLI chưa ghi; phần kế hoạch chép từ iOffice"
+   "gc": "Số liệu khớp; chi phí license TEFLI chưa ghi; phần kế hoạch chép từ iOffice",
+   "l2": {
+    "mau": "Mẫu cũ",
+    "tt": "Chưa cập nhật mẫu v1.2",
+    "chua": [
+     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    ],
+    "dat": []
+   }
   }
  ],
  "chi_tiet": [
@@ -295,7 +520,8 @@
    "dk": "1 hạng mục: kịch bản điều hành AI Agent Y tế, Giáo dục, Cửa khẩu số",
    "p": "2 hạng mục: (1) Trợ lý hỏi đáp số liệu IOC (Text-to-SQL); (2) Bộ kịch bản AI Agent chuyên trách",
    "md": "Cần sửa",
-   "dn": "Bỏ HM1 hoặc đăng ký bổ sung; HM1 trùng nội dung hỏi đáp số liệu của Data Lakehouse, VSR"
+   "dn": "Bỏ HM1 hoặc đăng ký bổ sung; HM1 trùng nội dung hỏi đáp số liệu của Data Lakehouse, VSR",
+   "lan": 1
   },
   {
    "sp": "VNPT IOC",
@@ -303,7 +529,8 @@
    "dk": "4,0 MM",
    "p": "9,0 MM (3,0 + 6,0)",
    "md": "Cần sửa",
-   "dn": "Thống nhất một con số"
+   "dn": "Thống nhất một con số",
+   "lan": 1
   },
   {
    "sp": "VNPT IOC",
@@ -311,7 +538,8 @@
    "dk": "09/2027",
    "p": "HM1 01–06/2027; HM2 06–09/2027",
    "md": "Lưu ý",
-   "dn": "Sửa theo hạng mục đã chốt"
+   "dn": "Sửa theo hạng mục đã chốt",
+   "lan": 1
   },
   {
    "sp": "VNPT IOC",
@@ -319,7 +547,8 @@
    "dk": "2.8",
    "p": "VNPT IOC 2027",
    "md": "Cần sửa",
-   "dn": "Ghi số phiên bản 2.8"
+   "dn": "Ghi số phiên bản 2.8",
+   "lan": 1
   },
   {
    "sp": "VNPT IOC",
@@ -327,7 +556,8 @@
    "dk": "Y tế, Giáo dục, Cửa khẩu số",
    "p": "Có chỗ thêm lĩnh vực Đánh giá cán bộ; số thứ tự kế hoạch nhảy từ 1 sang 3",
    "md": "Lưu ý",
-   "dn": "Thống nhất phạm vi lĩnh vực"
+   "dn": "Thống nhất phạm vi lĩnh vực",
+   "lan": 1
   },
   {
    "sp": "vnPortal",
@@ -335,7 +565,8 @@
    "dk": "1 hạng mục: tích hợp AI vào CMS (tạo, biên tập, khai thác nội dung)",
    "p": "2 hạng mục: trợ lý sản xuất, biên tập nội dung; trợ lý tìm kiếm, khai thác thông tin",
    "md": "Lưu ý",
-   "dn": "Nội dung tương ứng, phiếu tách làm 2"
+   "dn": "Nội dung tương ứng, phiếu tách làm 2",
+   "lan": 1
   },
   {
    "sp": "vnPortal",
@@ -343,7 +574,8 @@
    "dk": "8,5 MM",
    "p": "9,0 MM (4,0 + 5,0)",
    "md": "Cần sửa",
-   "dn": "Thống nhất một con số"
+   "dn": "Thống nhất một con số",
+   "lan": 1
   },
   {
    "sp": "vnPortal",
@@ -351,7 +583,8 @@
    "dk": "10/2027",
    "p": "06/2027 và 09/2027",
    "md": "Lưu ý",
-   "dn": ""
+   "dn": "",
+   "lan": 1
   },
   {
    "sp": "vnPortal",
@@ -359,7 +592,8 @@
    "dk": "4.7",
    "p": "v5",
    "md": "Cần sửa",
-   "dn": "Xác nhận phiên bản áp dụng"
+   "dn": "Xác nhận phiên bản áp dụng",
+   "lan": 1
   },
   {
    "sp": "vnPortal",
@@ -367,7 +601,8 @@
    "dk": "70% KH mới; 70% KH cũ khi gia hạn; doanh thu AI +5%; chất lượng AI 70%",
    "p": "90% KH mới; 80% KH cũ; doanh thu AI +20% (giống phiếu Data Lakehouse)",
    "md": "Cần sửa",
-   "dn": "Đưa về chỉ tiêu đã đăng ký"
+   "dn": "Đưa về chỉ tiêu đã đăng ký",
+   "lan": 1
   },
   {
    "sp": "vnPortal",
@@ -375,7 +610,8 @@
    "dk": "",
    "p": "Chưa điền tên PdM, lãnh đạo ở phần ký; mục CCKT còn chữ mẫu",
    "md": "Cần làm rõ",
-   "dn": "Bổ sung trước khi ký"
+   "dn": "Bổ sung trước khi ký",
+   "lan": 1
   },
   {
    "sp": "VNPT Data Lakehouse",
@@ -383,7 +619,8 @@
    "dk": "2 hạng mục: hỏi đáp số liệu tiếng Việt (06/2027); tự tạo trợ lý AI Agent (09/2027)",
    "p": "3 hạng mục: thêm AI Agent chuyên ngành Chính quyền, Y tế (06–12/2027)",
    "md": "Cần sửa",
-   "dn": "Bỏ HM3 hoặc đăng ký bổ sung"
+   "dn": "Bỏ HM3 hoặc đăng ký bổ sung",
+   "lan": 1
   },
   {
    "sp": "VNPT Data Lakehouse",
@@ -391,7 +628,8 @@
    "dk": "9,0 MM (3,0 + 6,0)",
    "p": "15,0 MM (3,0 + 6,0 + 6,0)",
    "md": "Cần sửa",
-   "dn": "Theo quyết định về HM3"
+   "dn": "Theo quyết định về HM3",
+   "lan": 1
   },
   {
    "sp": "VNPT VSR",
@@ -399,7 +637,8 @@
    "dk": "2.2",
    "p": "2.0",
    "md": "Cần sửa",
-   "dn": "Xác nhận phiên bản áp dụng"
+   "dn": "Xác nhận phiên bản áp dụng",
+   "lan": 1
   },
   {
    "sp": "VNPT VSR",
@@ -407,7 +646,8 @@
    "dk": "MM VNPT AI = 0",
    "p": "Tích hợp LLM/API của VNPT-AI",
    "md": "Cần làm rõ",
-   "dn": "Nếu VNPT-AI tham gia thì cần đăng ký MM AI"
+   "dn": "Nếu VNPT-AI tham gia thì cần đăng ký MM AI",
+   "lan": 1
   },
   {
    "sp": "VNPT VSR",
@@ -415,7 +655,8 @@
    "dk": "70% KH mới; 70% KH cũ; doanh thu AI +15%; chất lượng AI 70%",
    "p": "Chỉ tiêu kinh doanh 'chưa xác định'; không có chỉ tiêu KH mới, KH cũ, doanh thu",
    "md": "Cần sửa",
-   "dn": "Bổ sung theo đăng ký"
+   "dn": "Bổ sung theo đăng ký",
+   "lan": 1
   },
   {
    "sp": "VNPT VSR",
@@ -423,7 +664,8 @@
    "dk": "",
    "p": "Chưa điền tên PdM, lãnh đạo ở phần ký; mục CCKT bỏ trống",
    "md": "Cần làm rõ",
-   "dn": "Bổ sung trước khi ký"
+   "dn": "Bổ sung trước khi ký",
+   "lan": 1
   },
   {
    "sp": "VNPT eDiG",
@@ -431,7 +673,8 @@
    "dk": "4 hạng mục: phân loại văn bản (14 MM, 05/2027); rút trích, chuẩn hóa (12 MM, 08/2027); rà soát dữ liệu (4 MM, 09/2027); API tích hợp (6 MM, 09/2027)",
    "p": "Mục 2.2 chỉ 1 dòng, gộp tên HM rút trích với mô tả HM phân loại; kế hoạch 9 bước không gắn với 4 hạng mục",
    "md": "Cần sửa",
-   "dn": "Tách đủ 4 hạng mục ở mục 2.2, 4.1, 4.2"
+   "dn": "Tách đủ 4 hạng mục ở mục 2.2, 4.1, 4.2",
+   "lan": 1
   },
   {
    "sp": "VNPT eDiG",
@@ -439,7 +682,8 @@
    "dk": "36,0 MM (14 + 12 + 4 + 6)",
    "p": "36,0 MM, không chia theo hạng mục",
    "md": "Lưu ý",
-   "dn": "Chia MM theo 4 hạng mục"
+   "dn": "Chia MM theo 4 hạng mục",
+   "lan": 1
   },
   {
    "sp": "VNPT eDiG",
@@ -447,7 +691,8 @@
    "dk": "",
    "p": "PoC ghi '1 khách năng' (lỗi chữ)",
    "md": "Lưu ý",
-   "dn": ""
+   "dn": "",
+   "lan": 1
   },
   {
    "sp": "VNPT DMIT Platform",
@@ -455,7 +700,8 @@
    "dk": "1 hạng mục: AI ngành Công Thương, 3 hợp phần",
    "p": "3 hạng mục theo 3 hợp phần",
    "md": "Lưu ý",
-   "dn": "Nội dung tương ứng"
+   "dn": "Nội dung tương ứng",
+   "lan": 1
   },
   {
    "sp": "VNPT DMIT Platform",
@@ -463,7 +709,8 @@
    "dk": "v1.1",
    "p": "v1.0",
    "md": "Cần sửa",
-   "dn": "Xác nhận phiên bản áp dụng"
+   "dn": "Xác nhận phiên bản áp dụng",
+   "lan": 1
   },
   {
    "sp": "VNPT DMIT Platform",
@@ -471,7 +718,8 @@
    "dk": "",
    "p": "MAPE HM1 ghi ≤12% ở mục 3.1 nhưng ≤10% ở 3.2, 4.1; trợ lý AI ≥80% ở 3.1 nhưng ≥85% ở 3.2, 4.1",
    "md": "Cần sửa",
-   "dn": "Thống nhất ngưỡng trong phiếu"
+   "dn": "Thống nhất ngưỡng trong phiếu",
+   "lan": 1
   },
   {
    "sp": "VNPT DMIT Platform",
@@ -479,7 +727,8 @@
    "dk": "",
    "p": "Chưa ghi tên người lập phiếu, lãnh đạo",
    "md": "Cần làm rõ",
-   "dn": "Bổ sung trước khi ký"
+   "dn": "Bổ sung trước khi ký",
+   "lan": 1
   },
   {
    "sp": "VNPT Smart Tourism",
@@ -487,7 +736,8 @@
    "dk": "05/2027",
    "p": "GĐ1–3 xong 04/2027; việc tiếp theo (thử nghiệm công khai, App, tiếng Anh, kênh bán) đến 08/2027",
    "md": "Cần làm rõ",
-   "dn": "Xác nhận phạm vi đăng ký chỉ đến 05/2027"
+   "dn": "Xác nhận phạm vi đăng ký chỉ đến 05/2027",
+   "lan": 1
   },
   {
    "sp": "VNPT Smart Tourism",
@@ -495,7 +745,8 @@
    "dk": "9,2 MM",
    "p": "9,2 MM cho GĐ1–3; ghi chú thêm 3,8 MM, cả năm khoảng 13,0 MM",
    "md": "Cần làm rõ",
-   "dn": "3,8 MM thêm chưa có trong đăng ký"
+   "dn": "3,8 MM thêm chưa có trong đăng ký",
+   "lan": 1
   },
   {
    "sp": "VNPT Smart Tourism",
@@ -503,7 +754,8 @@
    "dk": "Ưu tiên LLM trên thị trường (Gemini, ChatGPT, DeepSeek…) hoặc mã nguồn mở; 8,4 MM VNPT AI",
    "p": "VNPT-AI nếu đạt ngưỡng, dự phòng mã nguồn mở; không dùng AI nước ngoài",
    "md": "Cần làm rõ",
-   "dn": "Cập nhật đăng ký theo phiếu; xác nhận 8,4 MM VNPT AI"
+   "dn": "Cập nhật đăng ký theo phiếu; xác nhận 8,4 MM VNPT AI",
+   "lan": 1
   },
   {
    "sp": "VNPT Smart Tourism",
@@ -511,7 +763,8 @@
    "dk": "Gợi ý đúng ≥80%; giảm 50% thời gian lập lịch trình",
    "p": "≥90% lịch trình hợp lệ; tỷ lệ chấp nhận ≥30%; tỷ lệ sử dụng ≥2%",
    "md": "Cần sửa",
-   "dn": "Thống nhất bộ chỉ tiêu"
+   "dn": "Thống nhất bộ chỉ tiêu",
+   "lan": 1
   },
   {
    "sp": "VNPT Invoice",
@@ -519,7 +772,8 @@
    "dk": "4 hạng mục, gồm Chatbot AI trên QTDV hướng dẫn nhân viên VNPT (2,8 MM IT, 12 MM AI, 06/2027)",
    "p": "3 hạng mục, không có Chatbot AI trên QTDV",
    "md": "Cần sửa",
-   "dn": "Bổ sung hạng mục hoặc xác nhận bỏ"
+   "dn": "Bổ sung hạng mục hoặc xác nhận bỏ",
+   "lan": 1
   },
   {
    "sp": "VNPT Invoice",
@@ -527,7 +781,8 @@
    "dk": "13,9 MM",
    "p": "11,1 MM (3,3 + 4,5 + 3,3)",
    "md": "Cần sửa",
-   "dn": "Theo quyết định về hạng mục thiếu"
+   "dn": "Theo quyết định về hạng mục thiếu",
+   "lan": 1
   },
   {
    "sp": "VNPT Invoice",
@@ -535,7 +790,8 @@
    "dk": "12 MM VNPT AI (HM Chatbot QTDV)",
    "p": "Tự xây dựng cả 4 hạng mục, không có đối tác",
    "md": "Cần làm rõ",
-   "dn": ""
+   "dn": "",
+   "lan": 1
   },
   {
    "sp": "VNPT Invoice",
@@ -543,7 +799,8 @@
    "dk": "Invoice 1.0; eTicket 2.0",
    "p": "Không ghi số phiên bản",
    "md": "Cần sửa",
-   "dn": "Ghi số phiên bản"
+   "dn": "Ghi số phiên bản",
+   "lan": 1
   },
   {
    "sp": "VNPT Invoice",
@@ -551,7 +808,8 @@
    "dk": "",
    "p": "Chỉ tiêu eTicket ghi lệch cột ('>70%' ở cột số đo gốc); HM3 ghi 'cần xác nhận'; chưa ghi tên lãnh đạo",
    "md": "Lưu ý",
-   "dn": ""
+   "dn": "",
+   "lan": 1
   },
   {
    "sp": "VNPT eContract",
@@ -559,7 +817,8 @@
    "dk": "3 hạng mục",
    "p": "4 hạng mục: thêm Dashboard AI cảnh báo đáo hạn, biến động nhân sự",
    "md": "Cần sửa",
-   "dn": "Bỏ HM4 hoặc đăng ký bổ sung"
+   "dn": "Bỏ HM4 hoặc đăng ký bổ sung",
+   "lan": 1
   },
   {
    "sp": "VNPT eContract",
@@ -567,7 +826,8 @@
    "dk": "8,7 MM (2,7 + 2,5 + 3,5)",
    "p": "11,7 MM (thêm 3,0)",
    "md": "Cần sửa",
-   "dn": "Theo quyết định về HM4"
+   "dn": "Theo quyết định về HM4",
+   "lan": 1
   },
   {
    "sp": "VNPT eContract",
@@ -575,7 +835,8 @@
    "dk": "HM2 07/2027; HM3 09/2027",
    "p": "HM2 05/2027; HM3 06/2027",
    "md": "Cần sửa",
-   "dn": "Thống nhất thời hạn"
+   "dn": "Thống nhất thời hạn",
+   "lan": 1
   },
   {
    "sp": "VNPT eContract",
@@ -583,7 +844,8 @@
    "dk": "",
    "p": "Thông tin đối tác bỏ trống; chưa ghi tên người lập phiếu, lãnh đạo",
    "md": "Cần làm rõ",
-   "dn": ""
+   "dn": "",
+   "lan": 1
   },
   {
    "sp": "VNPT HKD (NCPB)",
@@ -591,7 +853,8 @@
    "dk": "Chatbot hỗ trợ 04/2027; Kết nối tổng đài 04/2027 (khớp sheet NCPB 01–04/2027)",
    "p": "Cả hai 01–03/2027",
    "md": "Cần sửa",
-   "dn": "Thống nhất thời hạn với sheet NCPB"
+   "dn": "Thống nhất thời hạn với sheet NCPB",
+   "lan": 1
   },
   {
    "sp": "VNPT HKD (NCPB)",
@@ -599,7 +862,8 @@
    "dk": "",
    "p": "Mã định danh SPDV 'cần xác nhận'; chưa ghi tên lãnh đạo",
    "md": "Lưu ý",
-   "dn": ""
+   "dn": "",
+   "lan": 1
   },
   {
    "sp": "VNPT BHXH",
@@ -607,7 +871,8 @@
    "dk": "6,6 MM (3,3 + 3,3)",
    "p": "5,6 MM (2,8 + 2,8)",
    "md": "Cần sửa",
-   "dn": "Khi chốt đã ghi nhận chi tiết nguồn lực chỉ cộng ra 2,8"
+   "dn": "Khi chốt đã ghi nhận chi tiết nguồn lực chỉ cộng ra 2,8",
+   "lan": 1
   },
   {
    "sp": "VNPT BHXH",
@@ -615,7 +880,8 @@
    "dk": "",
    "p": "Mã định danh SPDV 'cần xác nhận'; chưa ghi tên lãnh đạo",
    "md": "Lưu ý",
-   "dn": ""
+   "dn": "",
+   "lan": 1
   },
   {
    "sp": "VNPT AIMS",
@@ -623,7 +889,8 @@
    "dk": "2 HM: Chatbot 8,5 MM; OCR 5,5 MM; 05/2027; phiên bản 3.0.0",
    "p": "2 HM: Chatbot 8,5 MM; OCR 5,5 MM; 03–05/2027; VNPT AIMS 3.0.0",
    "md": "Lưu ý",
-   "dn": "Khớp, không cần sửa"
+   "dn": "Khớp, không cần sửa",
+   "lan": 1
   },
   {
    "sp": "VNPT AIMS",
@@ -631,7 +898,8 @@
    "dk": "22,0 MM (Chatbot 12,0; OCR 10,0)",
    "p": "Không ghi; hạ tầng Dev/Test, PoC, Production dùng của VNPT-AI",
    "md": "Cần làm rõ",
-   "dn": "Xác nhận 22,0 MM AI với VNPT-AI"
+   "dn": "Xác nhận 22,0 MM AI với VNPT-AI",
+   "lan": 1
   },
   {
    "sp": "VNPT AIMS",
@@ -639,7 +907,8 @@
    "dk": "Không có",
    "p": "License SmartBot, lượt API Smart Reader: chưa có giá trị, ban hành kèm chính sách kinh doanh AIMS 3.0",
    "md": "Cần làm rõ",
-   "dn": "Ghi rõ có phát sinh chi phí trong 2027 hay không"
+   "dn": "Ghi rõ có phát sinh chi phí trong 2027 hay không",
+   "lan": 1
   },
   {
    "sp": "VNPT AIMS",
@@ -647,7 +916,8 @@
    "dk": "Chatbot ≥50 kịch bản, ≥80%, ≤15 giây, ≥02 địa bàn PoC; OCR ≥02 lĩnh vực, ≥02 địa bàn PoC",
    "p": "Giữ như đăng ký, thêm: ≥50% cán bộ dùng hằng tuần; OCR trường đúng ≥95%, chuyển xác nhận ≤20%, giảm ≥50% thời gian (đề xuất); có ngưỡng dừng",
    "md": "Lưu ý",
-   "dn": "Các ngưỡng ghi \"đề xuất\" chốt sau chạy thử 03/2027"
+   "dn": "Các ngưỡng ghi \"đề xuất\" chốt sau chạy thử 03/2027",
+   "lan": 1
   },
   {
    "sp": "VNPT AIMS",
@@ -655,7 +925,8 @@
    "dk": "–",
    "p": "Ngày lập phiếu để trống",
    "md": "Cần sửa",
-   "dn": "Đơn vị điền ngày lập"
+   "dn": "Đơn vị điền ngày lập",
+   "lan": 1
   },
   {
    "sp": "vnEdu Hss",
@@ -663,7 +934,8 @@
    "dk": "",
    "p": "Chưa ghi tên người lập phiếu, lãnh đạo; dòng tổng bảng 4.2 ghi lệch cột",
    "md": "Lưu ý",
-   "dn": ""
+   "dn": "",
+   "lan": 1
   },
   {
    "sp": "vnEdu LMS",
@@ -671,7 +943,8 @@
    "dk": "1 hạng mục: cá nhân hóa học tập môn Toán",
    "p": "2 hạng mục: trợ lý tạo bài giảng, câu hỏi; trợ lý giải đáp bài tập",
    "md": "Lưu ý",
-   "dn": "Tương ứng các bước trong mục tiêu đăng ký"
+   "dn": "Tương ứng các bước trong mục tiêu đăng ký",
+   "lan": 1
   },
   {
    "sp": "vnEdu LMS",
@@ -679,7 +952,8 @@
    "dk": "Toán THPT",
    "p": "Toán 3 cấp, ưu tiên Tiểu học, THCS",
    "md": "Cần làm rõ",
-   "dn": "Thống nhất cấp học"
+   "dn": "Thống nhất cấp học",
+   "lan": 1
   },
   {
    "sp": "vnEdu LMS",
@@ -687,7 +961,8 @@
    "dk": "11/2027 (mục tiêu đăng ký ghi PoC 11–12/2027)",
    "p": "PoC đến 12/2027",
    "md": "Lưu ý",
-   "dn": "Có thể sửa hạn đăng ký thành 12/2027"
+   "dn": "Có thể sửa hạn đăng ký thành 12/2027",
+   "lan": 1
   },
   {
    "sp": "vnEdu LMS",
@@ -695,7 +970,8 @@
    "dk": "Chưa có",
    "p": "2.0",
    "md": "Lưu ý",
-   "dn": "Cập nhật vào đăng ký"
+   "dn": "Cập nhật vào đăng ký",
+   "lan": 1
   },
   {
    "sp": "vnEdu LMS",
@@ -703,7 +979,8 @@
    "dk": "",
    "p": "Ngưỡng chất lượng ≥80% ở mục 3.1 nhưng ≥90% ở 3.2, 4.1",
    "md": "Cần sửa",
-   "dn": "Thống nhất ngưỡng trong phiếu"
+   "dn": "Thống nhất ngưỡng trong phiếu",
+   "lan": 1
   },
   {
    "sp": "VNPT Smart-IR",
@@ -711,7 +988,8 @@
    "dk": "1 hạng mục: dashboard, kho dữ liệu kinh doanh SmartIR",
    "p": "2 hạng mục: kho dữ liệu, đối soát, dashboard; AI Revenue Analytics Bot",
    "md": "Lưu ý",
-   "dn": "Nội dung tương ứng mục tiêu đăng ký"
+   "dn": "Nội dung tương ứng mục tiêu đăng ký",
+   "lan": 1
   },
   {
    "sp": "VNPT Smart-IR",
@@ -719,7 +997,8 @@
    "dk": "06/2027",
    "p": "HM1 04/2027; HM2 09/2027",
    "md": "Cần sửa",
-   "dn": "Thống nhất thời hạn"
+   "dn": "Thống nhất thời hạn",
+   "lan": 1
   },
   {
    "sp": "VNPT Smart-IR",
@@ -727,7 +1006,8 @@
    "dk": "7.800.000 đồng",
    "p": "7.785.000 đồng (2 tài khoản Claude × 6 tháng)",
    "md": "Lưu ý",
-   "dn": ""
+   "dn": "",
+   "lan": 1
   },
   {
    "sp": "VNPT Smart-IR",
@@ -735,7 +1015,8 @@
    "dk": "",
    "p": "HM1 là cải tiến nghiệp vụ, không dùng AI; công cụ quản trị nội bộ, không hình thành gói cước",
    "md": "Cần làm rõ",
-   "dn": "Xem có đủ điều kiện TMH SPDV"
+   "dn": "Xem có đủ điều kiện TMH SPDV",
+   "lan": 1
   },
   {
    "sp": "VNPT Smart-IR",
@@ -743,7 +1024,8 @@
    "dk": "",
    "p": "File PDF lỗi phông, trang 1–3 không đọc được; chưa ghi tên lãnh đạo",
    "md": "Cần làm rõ",
-   "dn": "Xin bản Word"
+   "dn": "Xin bản Word",
+   "lan": 1
   },
   {
    "sp": "VNPT ĐGCB",
@@ -751,7 +1033,8 @@
    "dk": "HM2 09/2027 (mục tiêu đăng ký lại ghi GĐ1 04/2027, GĐ2 05/2027)",
    "p": "HM2 không ghi bắt đầu, hoàn thành; GĐ1–2 07–08/2027, GĐ3 ghi 06/2027",
    "md": "Cần sửa",
-   "dn": "Thống nhất mốc HM2 ở cả đăng ký và phiếu"
+   "dn": "Thống nhất mốc HM2 ở cả đăng ký và phiếu",
+   "lan": 1
   },
   {
    "sp": "VNPT ĐGCB",
@@ -759,7 +1042,8 @@
    "dk": "",
    "p": "PoC HM2 ghi '≥ đơn vị' thiếu số; chưa ghi tên người lập phiếu, lãnh đạo",
    "md": "Lưu ý",
-   "dn": ""
+   "dn": "",
+   "lan": 1
   },
   {
    "sp": "VNPT iOffice",
@@ -767,7 +1051,8 @@
    "dk": "HM1 06/2027; HM2, HM3 03/2027",
    "p": "Khớp hạn; HM1, HM2 bắt đầu từ 12/2026",
    "md": "Lưu ý",
-   "dn": ""
+   "dn": "",
+   "lan": 1
   },
   {
    "sp": "VNPT iOffice",
@@ -775,7 +1060,8 @@
    "dk": "Không có chi phí khác",
    "p": "HM2 hợp tác đối tác ngoài (chưa chọn); chi phí bản quyền 'cần bổ sung'",
    "md": "Cần làm rõ",
-   "dn": "Bổ sung chi phí nếu có, cập nhật đăng ký"
+   "dn": "Bổ sung chi phí nếu có, cập nhật đăng ký",
+   "lan": 1
   },
   {
    "sp": "VNPT iOffice",
@@ -783,7 +1069,8 @@
    "dk": "HM3: bổ sung trợ lý bóc tách nhiệm vụ",
    "p": "HM3 'chưa có công thức tính'",
    "md": "Cần sửa",
-   "dn": "Bổ sung chỉ tiêu HM3"
+   "dn": "Bổ sung chỉ tiêu HM3",
+   "lan": 1
   },
   {
    "sp": "VNPT iOffice",
@@ -791,7 +1078,8 @@
    "dk": "",
    "p": "Còn 'Cần bổ sung': doanh thu 2026, hạ tầng PoC/Production, CCKT; MM không chia theo vị trí; chưa ghi tên người lập phiếu, lãnh đạo",
    "md": "Cần sửa",
-   "dn": ""
+   "dn": "",
+   "lan": 1
   },
   {
    "sp": "VNPT eCabinet",
@@ -799,7 +1087,8 @@
    "dk": "Không có chi phí khác",
    "p": "Mua license speech-to-text của TEFLI; chi phí chưa ghi giá trị",
    "md": "Cần làm rõ",
-   "dn": "Bổ sung chi phí nếu có, cập nhật đăng ký"
+   "dn": "Bổ sung chi phí nếu có, cập nhật đăng ký",
+   "lan": 1
   },
   {
    "sp": "VNPT eCabinet",
@@ -807,7 +1096,143 @@
    "dk": "",
    "p": "Kế hoạch ghi 'tích hợp vào iOffice' (chép từ phiếu iOffice); chỉ số chưa có công thức, ngưỡng; chưa ghi tên người lập phiếu, lãnh đạo",
    "md": "Cần sửa",
-   "dn": ""
+   "dn": "",
+   "lan": 1
+  },
+  {
+   "sp": "VNPT eDiG",
+   "nd": "Chi phí khác",
+   "dk": "10.600.000 đồng",
+   "p": "10.398.960 đồng (2 tài khoản Claude × 9 tháng)",
+   "md": "Cần sửa",
+   "dn": "Thống nhất một con số",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eDiG",
+   "nd": "Gói cước",
+   "dk": "Tính năng bổ sung",
+   "p": "Tính phí theo trang qua API, gói on-prem; doanh thu kỳ vọng 3,5 tỷ đồng",
+   "md": "Cần làm rõ",
+   "dn": "Cập nhật cột gói cước trên sheet theo phiếu",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eDiG",
+   "nd": "Chỉ tiêu",
+   "dk": "Bóc tách 90%, khoảng 8 giây/trang",
+   "p": "≥90%, ≤15 giây/trang (≤30 giây gồm xác nhận)",
+   "md": "Cần sửa",
+   "dn": "Thống nhất thời gian xử lý",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eDiG",
+   "nd": "Hạng mục",
+   "dk": "9 dòng theo giai đoạn",
+   "p": "4 UC; mục 4.2 gom 1 dòng 36 MM",
+   "md": "Lưu ý",
+   "dn": "Tách MM theo 4 UC ở cả phiếu và sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT DMIT Platform",
+   "nd": "Hạng mục",
+   "dk": "1 dòng, 3 hợp phần",
+   "p": "4 hạng mục, 7 kịch bản (thêm Hạng mục 4 đọc báo cáo, hồ sơ giấy)",
+   "md": "Cần làm rõ",
+   "dn": "Cập nhật sheet theo phiếu nếu Ban CLSP đồng ý",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT DMIT Platform",
+   "nd": "MM VNPT-IT",
+   "dk": "6,0 MM",
+   "p": "7,5 MM (6,0 cho HM1–3, 1,5 cho HM4)",
+   "md": "Cần làm rõ",
+   "dn": "Đồng bộ sheet nếu Ban CLSP đồng ý",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT DMIT Platform",
+   "nd": "Phiên bản",
+   "dk": "v1.1",
+   "p": "1.0",
+   "md": "Cần sửa",
+   "dn": "Xác nhận phiên bản áp dụng",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT DMIT Platform",
+   "nd": "MM VNPT-AI",
+   "dk": "Trống trên sheet (chốt 20/11: 36,0)",
+   "p": "Không ghi",
+   "md": "Cần làm rõ",
+   "dn": "VNPT-AI và đơn vị xác nhận",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT DMIT Platform",
+   "nd": "Gói cước",
+   "dk": "Cột gói cước chép nội dung CCKT",
+   "p": "Hình thức (3): gói \"Dự báo và Cảnh báo sớm\", \"Trợ lý hỏi đáp\"",
+   "md": "Cần sửa",
+   "dn": "Sửa cột gói cước trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart Tourism",
+   "nd": "Thời hạn",
+   "dk": "01/2027 – 03/2027",
+   "p": "01/2027 – 04/2027; ra thị trường 08/2027",
+   "md": "Cần sửa",
+   "dn": "Đồng bộ thời hạn",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart Tourism",
+   "nd": "Đối tác AI",
+   "dk": "VNPT-AI, đối tác nước ngoài",
+   "p": "VNPT AI; dự phòng mã nguồn mở trên VNPT Cloud; không dùng AI nước ngoài",
+   "md": "Cần sửa",
+   "dn": "Bỏ \"đối tác nước ngoài\" trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart Tourism",
+   "nd": "Chỉ tiêu",
+   "dk": "Gợi ý phù hợp ≥80%; giảm 50% thời gian lập lịch trình",
+   "p": "≥90% lịch trình hợp lệ; hài lòng ≥75%; chấp nhận ≥30%",
+   "md": "Cần sửa",
+   "dn": "Thống nhất theo OKR trong phiếu",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart Tourism",
+   "nd": "Hạ tầng",
+   "dk": "Dùng hạ tầng hiện có",
+   "p": "GPU 1×48 GB cho Dev/Test; nếu tự vận hành mô hình thì Production 2×80 GB; CCKT đề nghị Công ty bố trí GPU",
+   "md": "Cần làm rõ",
+   "dn": "Đồng bộ sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart Tourism",
+   "nd": "MM VNPT-IT",
+   "dk": "9,2 MM",
+   "p": "9,2 MM, thêm khoảng 3,8 MM việc 05–08/2027 ngoài đăng ký",
+   "md": "Cần làm rõ",
+   "dn": "Đăng ký đủ hoặc ghi rõ phần 3,8 MM không thuộc TMH",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart Tourism",
+   "nd": "Gói cước",
+   "dk": "Trống",
+   "p": "Hình thức (1), từ 2028 chuyển add-on",
+   "md": "Lưu ý",
+   "dn": "Điền cột gói cước trên sheet",
+   "lan": 2
   }
  ]
 }
