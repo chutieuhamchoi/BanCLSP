@@ -257,13 +257,19 @@
    "tt1": "Có phiếu"
   },
   {
-   "sp": null,
-   "ten": "VNPT iAlert",
+   "sp": "VNPT iAlert",
    "dv": "MDS",
    "file": "12_VNPT iAlert_PĐK TMH SPDV 2027.docx",
    "url": "https://drive.google.com/file/d/1MH_lP-5NpAZaxGszBxtHlatM-d3c1jap/view",
    "ngay": "15/11/2026",
-   "tt1": "Có phiếu"
+   "tt1": "Có phiếu",
+   "lan2": {
+    "file": "VNPT iALert_TMH_SPDV_2027_v1.1_09122026.docx",
+    "url": "https://drive.google.com/file/d/1AaWy-hSOLsvSdYjrr9PEYQgxd60lMXdN/view",
+    "ngay": "09/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện"
+   }
   },
   {
    "sp": null,
@@ -293,15 +299,6 @@
     "mau": "Mẫu cũ",
     "tt": "Chưa cập nhật mẫu v1.2"
    }
-  },
-  {
-   "sp": null,
-   "ten": "VNPT iAlert (bản v1.1)",
-   "dv": "MDS",
-   "file": "VNPT iALert_TMH_SPDV_2027_v1.1_09122026.docx",
-   "url": "https://drive.google.com/file/d/1AaWy-hSOLsvSdYjrr9PEYQgxd60lMXdN/view",
-   "ngay": "10/12/2026",
-   "gc": "Dòng iAlert đã gạch trên sheet đăng ký; ông chủ chốt 10/12 không đưa vào tổng hợp."
   }
  ],
  "mau_v12": "Mẫu v1.2 bắt buộc: 2.1 Hiện trạng ứng dụng AI; 2.2 Sự cần thiết (căn cứ a–e có số liệu, nguồn); 2.3 hạng mục gắn điểm chạm, điểm nghẽn có nguồn; 2.4 đối thủ; 2.5 hình thức, cách phát triển mô hình; 3.1 OKR (1 O, 3–5 KR, có KR trải nghiệm và kinh doanh, có công thức, người phụ trách, số đo gốc); 3.2 bàn giao (≥100 mẫu kiểm tra, PoC); 3.3 phương án kinh doanh (chọn 1 trong 4 hình thức, giá gói, doanh thu khớp KR); 4.1 kế hoạch GĐ1–GĐ4 trong 2027; 4.2 MM theo hạng mục và vai trò; 4.3–4.5; chữ ký, ngày."

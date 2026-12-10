@@ -35,7 +35,13 @@
    "MM VNPT-IT của VNPT HKD đã đăng ký trong kế hoạch NCPT, không cộng vào tổng TMH",
    "HMIS dự báo dịch bệnh: chưa PoC được vì thiếu hạ tầng"
   ],
-  "mm": {"it_dk": 70.4, "it_th": 62.4, "ai_dk": 191.6, "ai_th": 178.6, "ghi_chu": "Phạm vi Tập đoàn giao, không tính iOffice"}
+  "mm": {
+   "it_dk": 70.4,
+   "it_th": 62.4,
+   "ai_dk": 191.6,
+   "ai_th": 178.6,
+   "ghi_chu": "Phạm vi Tập đoàn giao, không tính iOffice"
+  }
  },
  {
   "nam": 2027,
@@ -48,9 +54,16 @@
   "bao_cao": "Biểu mẫu đề xuất kế hoạch SPDV 2027 FN v1.1 (sheet Đề xuất Thông minh hóa)",
   "diem_chinh": [
    "19 SPDV, 36 hạng mục; 464,8 MM gồm VNPT-IT 227,6 và VNPT AI 237,2",
+   "Bổ sung 10/12/2026: VNPT iAlert (MDS), 1 hạng mục, 5,0 MM VNPT-IT; nâng lên 20 SPDV, 37 hạng mục, VNPT-IT 232,6 MM",
    "4 hạng mục VNPT HKD (38,7 MM) đề xuất trong kế hoạch nâng cấp phiên bản",
    "Chi phí khác 34 triệu đồng (eDiG, vnEdu HSS, vnEdu LMS, Smart-IR)"
   ],
-  "mm": {"it_dk": 227.6, "it_th": null, "ai_dk": 237.2, "ai_th": null, "ghi_chu": "Đề xuất, chưa phê duyệt"}
+  "mm": {
+   "it_dk": 232.6,
+   "it_th": null,
+   "ai_dk": 237.2,
+   "ai_th": null,
+   "ghi_chu": "Đề xuất, chưa phê duyệt"
+  }
  }
 ]

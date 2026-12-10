@@ -2815,5 +2815,28 @@
   "moc": [],
   "id": 125,
   "cq": "Đỗ Thu Trang"
+ },
+ {
+  "nam": 2027,
+  "dv": "MDS",
+  "sp": "VNPT iAlert",
+  "nhom": "",
+  "loai": "Đề xuất",
+  "nd": "AI nhận dạng âm thanh kêu cứu và Camera AI khi thiết bị phát hiện té ngã trên VNPT iAlert",
+  "mt": "- Xác minh nhanh tình huống té ngã có dấu hiệu nguy hiểm, ưu tiên chuyển cảnh báo đến người có trách nhiệm hỗ trợ.\n- Phát hiện tình huống người bị ngã nhưng không thể kêu cứu hoặc không đủ khả năng chủ động yêu cầu trợ giúp.\n- Không bỏ qua sự cố chỉ vì Camera AI không quan sát được người sử dụng.",
+  "han": "09/2027",
+  "pct": null,
+  "tt": "Đề xuất",
+  "kq": "",
+  "gc": "Bổ sung ngày 10/12/2026 theo chỉ đạo Ban CLSP (ngoài bản chốt 20/11). Dòng iAlert trên sheet đăng ký đang bị gạch, cần bỏ gạch để đồng bộ.",
+  "pham_vi": "Giao mới",
+  "mm_it": 5.0,
+  "mm_it_th": null,
+  "mm_ai": 0.0,
+  "mm_ai_th": null,
+  "phien_ban": "v1.1",
+  "moc": [],
+  "id": 126,
+  "cq": ""
  }
 ]

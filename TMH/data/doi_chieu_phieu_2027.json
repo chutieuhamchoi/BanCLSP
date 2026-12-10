@@ -1,6 +1,6 @@
 {
  "cap_nhat": "10/12/2026",
- "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch).",
+ "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026).",
  "tong_hop": [
   {
    "sp": "VNPT IOC",
@@ -509,6 +509,51 @@
      "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
     ],
     "dat": []
+   }
+  },
+  {
+   "sp": "VNPT iAlert",
+   "dv": "MDS",
+   "kl": "Lệch",
+   "hm_dk": 1,
+   "hm_p": 1,
+   "mm_dk": 5.0,
+   "mm_p": 5.0,
+   "han_dk": "09/2027",
+   "han_p": "12/2027",
+   "pb_dk": "v1.1",
+   "pb_p": "v1.1",
+   "pdm": "Nguyễn Đức Phi",
+   "gc": "Bổ sung 10/12/2026. Phiếu đổi phương án so với sheet: từ tự xây dựng Audio AI trên thiết bị biên, không dùng camera, sang tích hợp VNPT-AI/đối tác, thêm Camera AI chạy tập trung; kéo đến 12/2027; bỏ PoC. Dòng trên sheet đang gạch.",
+   "l2": {
+    "file": "VNPT iALert_TMH_SPDV_2027_v1.1_09122026.docx",
+    "url": "https://drive.google.com/file/d/1AaWy-hSOLsvSdYjrr9PEYQgxd60lMXdN/view",
+    "ngay": "09/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 1,
+    "mm_p": 5.0,
+    "han_p": "03/2027–12/2027",
+    "pb_p": "v1.1",
+    "dat": [
+     "Đủ thông tin chung: mã BUS0A3VITVIT027, v1.1, Vệ tinh, Line/PL/PLO, PdM có điện thoại và email, lãnh đạo chỉ đạo có chức vụ",
+     "2.1 ghi đúng \"Chưa có AI\", TMH các năm trước \"Chưa thực hiện\"",
+     "2.2 đủ căn cứ (a)–(e); (a)–(d) có số liệu, nguồn (14,2 triệu người cao tuổi, 400 cơ sở dưỡng lão)",
+     "2.3 1 hạng mục, 3 kịch bản UC1–UC3, có điểm nghẽn, nguồn, đầu vào – xử lý – đầu ra",
+     "2.4 4 nhóm đối thủ, có giá và nguồn; 2.5 ghi rõ phần VNPT-AI/đối tác và phần MDS tự làm",
+     "3.1 có O và 5 KR, có KR Trải nghiệm và Kinh doanh, có công thức, số đo gốc, cơ chế rà soát theo quý",
+     "3.2 ngưỡng chất lượng trên bộ kiểm thử ≥100 mẫu; có URD, PRD/SRS, HDSD",
+     "4.1 đủ GĐ1–GĐ4 trong 2027; 4.2 5,0 MM tách theo vai trò, có tên",
+     "4.3 đủ Dev/Test, Staging, Production; 4.4 6 triệu đồng có căn cứ; 4.5 có nhu cầu CCKT"
+    ],
+    "chua": [
+     "3.1 KR chưa ghi người phụ trách (họ tên)",
+     "3.1 KR3, KR4 là dạng \"hoàn thành\" (kiểm thử, thủ tục gói cước), KR Kinh doanh chưa có chỉ tiêu doanh thu hoặc khách hàng",
+     "3.2 không có PoC (phiếu ghi \"chưa xác định điểm PoC\"), mẫu yêu cầu PoC có số khách hàng, người dùng, địa bàn",
+     "3.3 chưa chọn rõ 1 trong 4 hình thức (ghi \"trọn gói/add-on\"); chưa có tên gói, giá dự kiến; doanh thu kỳ vọng 2027 chưa có (để sang 2028)",
+     "2.2 (e) chưa nêu doanh thu có nguy cơ mất; lý do chọn sản phẩm thiếu quy mô khách hàng, doanh thu 2026",
+     "Chưa ký, chưa ghi ngày lập phiếu"
+    ]
    }
   }
  ],
@@ -1229,6 +1274,78 @@
    "nd": "Gói cước",
    "dk": "Trống",
    "p": "Hình thức (1), từ 2028 chuyển add-on",
+   "md": "Lưu ý",
+   "dn": "Điền cột gói cước trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "Trạng thái dòng trên sheet",
+   "dk": "Đang gạch ngang",
+   "p": "Đơn vị vẫn đăng ký",
+   "md": "Lệch",
+   "dn": "Ban CLSP/đơn vị bỏ gạch dòng iAlert trên sheet TMH",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "Đối tác tích hợp AI",
+   "dk": "Tự xây dựng; VNPT-AI để trống",
+   "p": "VNPT-AI (ưu tiên) hoặc đối tác cho Audio AI, Camera AI",
+   "md": "Lệch",
+   "dn": "Cập nhật cột Đối tác và Phần việc VNPT-AI trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "Phạm vi kỹ thuật",
+   "dk": "Audio AI trên thiết bị biên, không dùng camera, xử lý tại chỗ",
+   "p": "Audio AI + Camera AI + AI Fusion chạy tập trung trên GPU",
+   "md": "Lệch",
+   "dn": "Thống nhất phương án, sửa nội dung trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "Thời gian",
+   "dk": "03/2027 – 09/2027",
+   "p": "03/2027 – 12/2027",
+   "md": "Lệch",
+   "dn": "Thống nhất thời hạn, sửa sheet hoặc phiếu",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "PoC",
+   "dk": "PoC tại hộ gia đình (GĐ4)",
+   "p": "Chưa triển khai PoC thực tế",
+   "md": "Lệch",
+   "dn": "Bổ sung PoC vào phiếu hoặc bỏ trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "MM VNPT-IT theo giai đoạn",
+   "dk": "0,75 / 1,3 / 1,35 / 1,6 = 5,0; tách AI 3,5 MM",
+   "p": "Tổng 5,0; PM 0,4, BA 0,3, Dev 3,8, Test 0,5",
+   "md": "Lệch nhẹ",
+   "dn": "Tổng khớp; thống nhất cách chia vai trò",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "Chi phí khác",
+   "dk": "Trống",
+   "p": "6.000.000 đồng (thiết bị đeo, camera IP)",
+   "md": "Lệch",
+   "dn": "Điền chi phí khác trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "Gói cước",
+   "dk": "Trống",
+   "p": "Gói thiết bị + add-on AI, ban hành Q4/2027",
    "md": "Lưu ý",
    "dn": "Điền cột gói cước trên sheet",
    "lan": 2
