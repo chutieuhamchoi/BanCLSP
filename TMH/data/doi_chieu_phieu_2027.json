@@ -1,6 +1,6 @@
 {
- "cap_nhat": "10/12/2026",
- "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026).",
+ "cap_nhat": "11/12/2026",
+ "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026).",
  "tong_hop": [
   {
    "sp": "VNPT IOC",
@@ -296,12 +296,36 @@
    "pdm": "Nguyễn Thanh Phong",
    "gc": "Thêm HM Dashboard AI (3,0 MM); hạn HM2, HM3 sớm hơn đăng ký",
    "l2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_eContract_LineCA_v1.2_0812_v2.docx",
+    "url": "https://drive.google.com/file/d/1YE7F__n11Uga7xoVMgqkiGdO62TM9dsM/view",
+    "ngay": "11/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 3,
+    "mm_p": 12.0,
+    "han_p": "Ra thị trường 06; 06; 07/2027 (kế hoạch kéo đến 12/2027)",
+    "pb_p": "2.0",
+    "dat": [
+     "Đủ thông tin chung, có mã định danh B023",
+     "Đã bỏ HM Dashboard AI (chuyển NCTX), còn 3 HM đúng đăng ký",
+     "2.2 đủ căn cứ (a)–(e) có văn bản, số liệu (VB 670 VNP, VB 5007, doanh thu 10T/2026 4.411 triệu đồng)",
+     "2.3 có 3 điểm chạm với đầu vào – xử lý – đầu ra; điểm nghẽn ghi nguồn hoặc \"Giả thuyết\" kèm cách đo",
+     "2.4 có 4 đối thủ; 2.5 có phương án phối hợp VNPT AI (mốc API, SLA) và phương án dự phòng",
+     "3.1 có O và 5 KR đủ nhóm, có công thức, người phụ trách ghi họ tên",
+     "3.2 bộ kiểm tra 100 mẫu/HM chấm độc lập, PoC 5–10 DN, ≥500 lượt",
+     "3.3 hình thức (3) Add-on, doanh thu 900 triệu đồng khớp KR4",
+     "4.2 tách MM theo 3 HM, có tên người; 4.5 có đề xuất CCKT 30/70"
     ],
-    "dat": []
+    "chua": [
+     "2.1 ghi \"Kết quả TMH các năm trước: Chưa thực hiện\" trong khi TMH 2026 có 2 HM eContract đã hoàn thành (tóm tắt, phân tích hợp đồng; tạo dữ liệu hợp đồng)",
+     "2.1 eKYC đang PoC, đưa vào 01/2027 nên chưa phải tính năng AI đang có",
+     "3.3 giá dự kiến \"3000 đồng\" không khớp doanh thu 900 triệu đồng / 30 DN (tương đương khoảng 4–5 triệu đồng/DN/tháng); chưa chốt cách tính theo tháng hay theo lượt",
+     "KR5 (2) phát hiện sai thẩm quyền ký ≥70%, đăng ký 100%",
+     "4.2 MM VNPT-IT 12,0 so với đăng ký 8,7 (+3,3); BA, Test, QA để 0",
+     "MM VNPT AI ghi \"do VNPT AI xác định\", đăng ký 51,6 MM",
+     "2.4 giá đối thủ chưa có số cụ thể",
+     "Chưa ghi ngày lập phiếu, lãnh đạo chưa ký"
+    ]
    }
   },
   {
@@ -319,12 +343,37 @@
    "pdm": "Trần Mạnh Tuấn",
    "gc": "Hạn HM1, HM2 là 03/2027, đăng ký 04/2027",
    "l2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    "file": "Phieu_TMH_2027_VNPT_HKD_3.0_mau_v1.2.docx",
+    "url": "https://drive.google.com/file/d/1siaybSkzM6IUCo1UFQGL0Ptj8sXo71UX/view",
+    "ngay": "11/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 4,
+    "mm_p": 14.7,
+    "han_p": "03; 03; 04; 06/2027",
+    "pb_p": "3.0",
+    "dat": [
+     "Đủ thông tin chung",
+     "2.1 có 2 tính năng AI, mức \"AI bổ trợ\"",
+     "2.2 đủ căn cứ (a)–(e); lý do chọn có quy mô 62.000 KH, doanh thu 9T/2026",
+     "2.3 có 4 điểm chạm; điểm nghẽn ghi \"Giả thuyết\" kèm nguồn kiểm chứng",
+     "3.1 có O và 4 KR đủ nhóm, có công thức, người phụ trách ghi họ tên",
+     "3.2 ≥100 mẫu/HM, có ngưỡng dừng; PoC ≥20 hộ tại 2 địa bàn",
+     "3.3 hình thức (1), thời điểm ra thị trường 07/2027",
+     "4.2 MM VNPT-IT 14,7 khớp đăng ký từng HM (thuộc KH NCPB, không cộng vào MM TMH)"
     ],
-    "dat": []
+    "chua": [
+     "2.1 chưa có mức sử dụng thực tế; kết quả TMH ghi \"cần đối soát\" trong khi TMH 2025 (4 HM AI) và 2026 (4 HM Voice2Order, chatbot) đã hoàn thành",
+     "2.2 (e) chưa định lượng doanh thu có nguy cơ mất",
+     "2.4 chưa có giá đối thủ; STT 2 chưa có đối thủ",
+     "2.5 HM3–4 \"SI tự xây dựng và huấn luyện mô hình\" nhưng Dev chỉ 1,0–2,0 MM/HM, GPU \"xác nhận sau đo tải\": cần nêu rõ dùng mô hình nào",
+     "KR1, KR3, KR4 chưa có giá trị số đo gốc; KR3 còn \"đề xuất ≥90%\"",
+     "KR4 STT 2 ≥98% kết nối, đăng ký 100%",
+     "4.1 HM3 Agent TMĐT hoàn thành 04/2027, đăng ký 02/2027; HM1, HM2 03/2027, đăng ký 04/2027",
+     "MM VNPT AI \"cần xác nhận\", đăng ký 24,0 MM (HM1, HM2 mỗi HM 12,0)",
+     "Mã định danh SPDV, họ tên PLO \"cần xác nhận\"; 4.2 chưa có tên nhân sự (pool SI)",
+     "Chưa ghi ngày lập phiếu, lãnh đạo chưa ký"
+    ]
    }
   },
   {
@@ -342,12 +391,35 @@
    "pdm": "Trần Mạnh Tuấn",
    "gc": "MM 5,6 so với 6,6 (2,8 mỗi HM)",
    "l2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    "file": "Phieu_TMH_2027_VNPT_BHXH_2.0_mau_v1.2.docx",
+    "url": "https://drive.google.com/file/d/1MpFO5gdL2-XKaEoJQR-9UfB5EaDMzqIX/view",
+    "ngay": "11/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 2,
+    "mm_p": 6.6,
+    "han_p": "06; 06/2027",
+    "pb_p": "2.0",
+    "dat": [
+     "Đủ thông tin chung",
+     "2.1 ghi rõ chưa có AI",
+     "2.2 có đủ 5 căn cứ; lý do chọn có quy mô 260.000 KH, doanh thu 9T/2026",
+     "2.3 có 2 điểm chạm; điểm nghẽn ghi \"Giả thuyết\" kèm cách kiểm chứng",
+     "3.1 có O và 4 KR đủ nhóm, có công thức, người phụ trách ghi họ tên",
+     "3.2 ≥100 tình huống/HM, có ngưỡng dừng; PoC ≥10 đơn vị tại 2 địa bàn",
+     "3.3 hình thức (1), ra thị trường 07/2027",
+     "4.2 MM VNPT-IT 6,6 khớp đăng ký (lần 1 phiếu ghi 5,6); thời hạn khớp 06/2027"
     ],
-    "dat": []
+    "chua": [
+     "2.2 (a) chưa có số liệu hiện trạng (thời gian lập hồ sơ, tỷ lệ hồ sơ bị trả); (b), (c) chỉ dẫn MISA",
+     "2.4 chỉ có 1 đối thủ (MISA), chưa có giá",
+     "2.5 SI tự xây dựng, huấn luyện mô hình cho 2 HM nhưng Dev chỉ 1,0 MM/HM, GPU \"xác nhận sau đo tải\": cần nêu rõ dùng mô hình nào",
+     "KR1, KR3, KR4 chưa có giá trị số đo gốc; KR2 còn \"đề xuất ≥60%\"",
+     "KR4 STT 2 ≥90% phù hợp, đăng ký 100% nghiệp vụ được đề xuất phù hợp",
+     "Kết quả TMH các năm trước ghi \"cần đối soát\": BHXH chưa có HM TMH 2025–2026, ghi rõ \"Chưa thực hiện\"",
+     "Mã định danh SPDV, họ tên PLO \"cần xác nhận\"; 4.2 chưa có tên nhân sự; có vai trò Mobile 0,5 MM/HM trong khi phạm vi là web 2.0",
+     "Chưa ghi ngày lập phiếu, lãnh đạo chưa ký"
+    ]
    }
   },
   {
@@ -1348,6 +1420,123 @@
    "p": "Gói thiết bị + add-on AI, ban hành Q4/2027",
    "md": "Lưu ý",
    "dn": "Điền cột gói cước trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eContract",
+   "nd": "Hạng mục",
+   "dk": "3 HM (lần 1 phiếu thêm Dashboard AI)",
+   "p": "3 HM; Dashboard AI chuyển sang NCTX (email TT SI 18/11/2026)",
+   "md": "Lưu ý",
+   "dn": "Khớp đăng ký",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eContract",
+   "nd": "MM VNPT-IT",
+   "dk": "8,7 MM (2,7 + 2,5 + 3,5)",
+   "p": "12,0 MM (3,1 + 4,0 + 4,9), khớp KH nguồn lực TT SI",
+   "md": "Cần sửa",
+   "dn": "Thống nhất MM, sửa sheet hoặc phiếu",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eContract",
+   "nd": "MM VNPT-AI",
+   "dk": "51,6 MM (8,4 + 20,0 + 23,2)",
+   "p": "Không ghi, \"do VNPT AI xác định\"",
+   "md": "Cần làm rõ",
+   "dn": "VNPT AI và đơn vị xác nhận",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eContract",
+   "nd": "Thời hạn",
+   "dk": "05; 07; 09/2027",
+   "p": "Ra thị trường 06; 06; 07/2027; GĐ5–GĐ6 đo hiệu quả, mở rộng đến 12/2027",
+   "md": "Cần sửa",
+   "dn": "Thống nhất mốc hoàn thành",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eContract",
+   "nd": "Chỉ tiêu",
+   "dk": "Phát hiện sai thẩm quyền ký 100%",
+   "p": "≥70%",
+   "md": "Cần sửa",
+   "dn": "Thống nhất chỉ tiêu HM2",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eContract",
+   "nd": "Gói cước",
+   "dk": "Add-on AI Generator, ≥30 DN",
+   "p": "Add-on AI eContract, giá dự kiến \"3000 đồng\", doanh thu 900 triệu đồng",
+   "md": "Cần sửa",
+   "dn": "Sửa giá gói cho khớp doanh thu kỳ vọng",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT HKD (NCPB)",
+   "nd": "Thời hạn",
+   "dk": "HM1, HM2 04/2027; HM3 02/2027",
+   "p": "HM1, HM2 03/2027; HM3 04/2027 (mốc đề xuất sau rà soát)",
+   "md": "Cần sửa",
+   "dn": "Thống nhất với sheet NCPB",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT HKD (NCPB)",
+   "nd": "MM VNPT-AI",
+   "dk": "24,0 MM (HM1, HM2 mỗi HM 12,0)",
+   "p": "\"Nhân sự và MM VNPT AI cần xác nhận\"",
+   "md": "Cần làm rõ",
+   "dn": "VNPT AI và đơn vị xác nhận; giữ MM VNPT AI trong TMH",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT HKD (NCPB)",
+   "nd": "Chỉ tiêu",
+   "dk": "HM2: 100% yêu cầu được kết nối tổng đài viên",
+   "p": "≥98% được tiếp nhận",
+   "md": "Cần sửa",
+   "dn": "Thống nhất chỉ tiêu HM2",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT HKD (NCPB)",
+   "nd": "MM VNPT-IT",
+   "dk": "14,7 MM",
+   "p": "14,7 MM, khớp từng HM",
+   "md": "Lưu ý",
+   "dn": "Thuộc KH NCPB, không cộng MM VNPT-IT vào TMH",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT BHXH",
+   "nd": "MM VNPT-IT",
+   "dk": "6,6 MM (3,3 + 3,3)",
+   "p": "6,6 MM (3,3 + 3,3)",
+   "md": "Lưu ý",
+   "dn": "Đã khớp (lần 1 phiếu ghi 5,6)",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT BHXH",
+   "nd": "Chỉ tiêu",
+   "dk": "HM2: 100% nghiệp vụ được đề xuất phù hợp",
+   "p": "≥90% phù hợp, ≥90% bao phủ",
+   "md": "Cần sửa",
+   "dn": "Thống nhất chỉ tiêu HM2",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT BHXH",
+   "nd": "Đối tác AI",
+   "dk": "Tự xây dựng, MM VNPT AI 0",
+   "p": "SI tự xây dựng, huấn luyện mô hình; Dev 1,0 MM/HM",
+   "md": "Cần làm rõ",
+   "dn": "Nêu rõ mô hình sử dụng và nguồn lực",
    "lan": 2
   }
  ]

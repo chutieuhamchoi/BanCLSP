@@ -1,5 +1,5 @@
 {
- "cap_nhat": "10/12/2026",
+ "cap_nhat": "11/12/2026",
  "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: đánh giá ngày 10/12/2026 theo Mẫu Phiếu đăng ký TMH SPDV 2027 v1.2 (Đạt / Yêu cầu hoàn thiện / Chưa cập nhật mẫu v1.2). Bản mới nhất lấy từ thư mục Drive của từng đơn vị.",
  "thu_muc": {
   "MDS": "https://drive.google.com/drive/folders/1SiXUtW5SpRvDJb_y3NV7pZGyGhztN1lp",
@@ -144,8 +144,11 @@
    "ngay": "16/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2"
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_eContract_LineCA_v1.2_0812_v2.docx",
+    "url": "https://drive.google.com/file/d/1YE7F__n11Uga7xoVMgqkiGdO62TM9dsM/view",
+    "ngay": "11/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện"
    }
   },
   {
@@ -156,8 +159,11 @@
    "ngay": "16/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2"
+    "file": "Phieu_TMH_2027_VNPT_HKD_3.0_mau_v1.2.docx",
+    "url": "https://drive.google.com/file/d/1siaybSkzM6IUCo1UFQGL0Ptj8sXo71UX/view",
+    "ngay": "11/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện"
    }
   },
   {
@@ -168,8 +174,11 @@
    "ngay": "16/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2"
+    "file": "Phieu_TMH_2027_VNPT_BHXH_2.0_mau_v1.2.docx",
+    "url": "https://drive.google.com/file/d/1MpFO5gdL2-XKaEoJQR-9UfB5EaDMzqIX/view",
+    "ngay": "11/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện"
    }
   },
   {
