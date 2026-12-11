@@ -1,6 +1,6 @@
 {
  "cap_nhat": "11/12/2026",
- "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026).",
+ "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026).",
  "tong_hop": [
   {
    "sp": "VNPT IOC",
@@ -625,6 +625,101 @@
      "3.3 chưa chọn rõ 1 trong 4 hình thức (ghi \"trọn gói/add-on\"); chưa có tên gói, giá dự kiến; doanh thu kỳ vọng 2027 chưa có (để sang 2028)",
      "2.2 (e) chưa nêu doanh thu có nguy cơ mất; lý do chọn sản phẩm thiếu quy mô khách hàng, doanh thu 2026",
      "Chưa ký, chưa ghi ngày lập phiếu"
+    ]
+   }
+  },
+  {
+   "sp": "VNPT Check",
+   "dv": "NNS",
+   "kl": "Ngoài đăng ký",
+   "hm_dk": 0,
+   "hm_p": null,
+   "mm_dk": 0.0,
+   "mm_p": null,
+   "han_dk": "–",
+   "han_p": "08; 10/2027",
+   "pb_dk": "–",
+   "pb_p": "2.0.0",
+   "pdm": "Võ Quốc Trung",
+   "gc": "Phiếu mới 10/12/2026, chưa có trong đăng ký chốt 20/11: 2 HM, 18,7 MM VNPT-IT",
+   "l2": {
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_Check_261210_v6.docx",
+    "url": "https://drive.google.com/file/d/1V9aYrtBKLJBo_MgEOmH0yX7v9zc6bFhl/view",
+    "ngay": "10/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 2,
+    "mm_p": 18.7,
+    "han_p": "08; 10/2027",
+    "pb_p": "2.0.0",
+    "dat": [
+     "Có O và 5 KR đủ 4 nhóm, có công thức",
+     "2.2 đủ căn cứ (a)–(e), dẫn văn bản cụ thể (NĐ 372/2026, Luật AI, NĐ 37/2026, CV 5563)",
+     "2.3 có 2 điểm chạm với đầu vào – xử lý – đầu ra; điểm nghẽn ghi \"Giả thuyết\" kèm cách kiểm chứng",
+     "2.4 có 3 đối thủ (iCheck, VinaCheck, Viettel vMark)",
+     "2.5 tự xây dựng trên mô hình mã nguồn mở, có phương án dự phòng VNPT SmartBot",
+     "3.2 bộ 200 câu hỏi, 300 tình huống gán nhãn; PoC ≥2 địa bàn/HM",
+     "4.1 đủ GĐ1–GĐ4 trong 04–10/2027",
+     "4.2 tách MM theo HM và vai trò, có tên người; 4.3 có cấu hình chi tiết 3 môi trường"
+    ],
+    "chua": [
+     "Sản phẩm chưa có trong danh sách đăng ký TMH 2027 chốt 20/11/2026: cần Ban CLSP quyết định có bổ sung hay không",
+     "Mã định danh SPDV và tên Line còn trống; còn nhiều đoạn bôi vàng chưa chốt",
+     "Lý do chọn thiếu quy mô khách hàng, doanh thu 2026; (a) chưa có số yêu cầu hỗ trợ (đo 03/2027)",
+     "2.4 chưa có giá bán của đối thủ",
+     "3.3 gói \"Chống giả thông minh\" chưa có giá; KR3 chưa có doanh thu mục tiêu",
+     "KR1, KR2, KR4, KR5 chưa có số đo gốc (tính năng mới)",
+     "4.2 có 3,2 MM nhân sự sẽ tuyển mới (BA, QA) ghi tên tạm \"Nguyễn Văn A/B\"",
+     "4.3 cần GPU A100 80 GB và A30 24 GB cho Production nhưng 4.4 ghi không phát sinh chi phí: cần xác nhận nguồn GPU",
+     "Chưa ghi ngày lập phiếu, lãnh đạo chưa ký"
+    ]
+   }
+  },
+  {
+   "sp": "VNPT Green",
+   "dv": "NNS",
+   "kl": "Ngoài đăng ký",
+   "hm_dk": 0,
+   "hm_p": null,
+   "mm_dk": 0.0,
+   "mm_p": null,
+   "han_dk": "–",
+   "han_p": "06; 09; 12/2027",
+   "pb_dk": "–",
+   "pb_p": "2.0.0",
+   "pdm": "Võ Quốc Trung",
+   "gc": "Phiếu mới 10/12/2026, chưa có trong đăng ký chốt 20/11: 7 HM, 88,0 MM VNPT-IT",
+   "l2": {
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_Green_261210.docx",
+    "url": "https://drive.google.com/file/d/118XmAJXQHBACqnmHs0Ug4X2Rv_o54W0L/view",
+    "ngay": "10/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 7,
+    "mm_p": 88.0,
+    "han_p": "06; 09; 12/2027 (3 đợt)",
+    "pb_p": "2.0.0",
+    "dat": [
+     "2.2 đủ căn cứ (a)–(e), có số liệu thị trường và văn bản",
+     "2.3 có 7 điểm chạm với đầu vào – xử lý – đầu ra",
+     "2.4 có 4 đối thủ, có giá NextFarm",
+     "2.5 nêu 3 nhóm lõi dùng chung, có phương án dự phòng VNPT-AI",
+     "3.1 có O và 7 KR có công thức",
+     "3.2 bộ kiểm thử 100–200 mẫu/HM; PoC ≥2 HTX/HM",
+     "4.1 đủ GĐ1–GĐ4 cho từng HM, chia 3 đợt trong 2027",
+     "4.2 tách MM theo 7 HM và vai trò (tổng 88,0)"
+    ],
+    "chua": [
+     "Sản phẩm chưa có trong danh sách đăng ký TMH 2027 chốt 20/11/2026: cần Ban CLSP quyết định có bổ sung hay không",
+     "Quy mô lớn: 7 HM, 88,0 MM VNPT-IT (gấp nhiều lần SP khác); đề nghị chọn HM ưu tiên",
+     "Mã định danh SPDV và tên Line còn trống; còn nhiều đoạn bôi vàng chưa chốt",
+     "(a) số khách hàng hiện hữu \"cần bổ sung\"; lý do chọn thiếu doanh thu 2026",
+     "2.3 điểm nghẽn chưa ghi \"Giả thuyết\" hoặc nguồn cụ thể",
+     "KR2 xếp nhóm \"Sử dụng\" nhưng đo thời gian; chưa có KR đo mức sử dụng thực tế",
+     "3.3 chưa có giá gói add-on; KR3 chưa có doanh thu add-on",
+     "Đợt 3 (GreenDoctor, GreenAudit, GreenCert) PoC 12/2027, không kịp kiểm định trước khi ra thị trường trong năm",
+     "4.2 chưa có tên nhân sự; 4.3 RAM, CPU, ổ cứng và GPU Production còn \"cần bổ sung\", GPU dùng chung cụm AIMS 3.0",
+     "Chưa ghi ngày lập phiếu, lãnh đạo chưa ký"
     ]
    }
   }
@@ -1537,6 +1632,42 @@
    "p": "SI tự xây dựng, huấn luyện mô hình; Dev 1,0 MM/HM",
    "md": "Cần làm rõ",
    "dn": "Nêu rõ mô hình sử dụng và nguồn lực",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Check",
+   "nd": "Danh sách đăng ký",
+   "dk": "Không có",
+   "p": "2 HM: Trợ lý AI CSKH 24/7 (9,8 MM), Chống giả mạo thông minh (8,9 MM)",
+   "md": "Cần làm rõ",
+   "dn": "Ban CLSP quyết định bổ sung vào sheet TMH hoặc không",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Check",
+   "nd": "Hạ tầng",
+   "dk": "–",
+   "p": "GPU A100 80 GB (Dev/Test), A100 80 GB + A30 24 GB (Production)",
+   "md": "Cần làm rõ",
+   "dn": "Xác nhận nguồn GPU",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Green",
+   "nd": "Danh sách đăng ký",
+   "dk": "Không có",
+   "p": "7 HM, 88,0 MM VNPT-IT",
+   "md": "Cần làm rõ",
+   "dn": "Ban CLSP quyết định bổ sung, đề nghị chọn HM ưu tiên",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Green",
+   "nd": "Thời hạn",
+   "dk": "–",
+   "p": "Đợt 3 hoàn thành PoC 12/2027",
+   "md": "Cần sửa",
+   "dn": "Lùi về trước để kịp kiểm định, ra thị trường trong 2027",
    "lan": 2
   }
  ]
