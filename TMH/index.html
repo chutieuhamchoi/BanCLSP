@@ -462,7 +462,7 @@ function drawDonViTH(){
 /* ---------- Đối chiếu phiếu 2027 ---------- */
 const DCF = {q:'',dv:'',kl:'',md:'',sp:'',lan:'',t2:'',nop:''};
 const NOP = ['Đã nộp phiếu lần 2','Đã nộp phiếu lần 1','Chưa nộp phiếu'];
-const nopOf = t => (t.l2&&t.l2.file) ? NOP[0] : (t.kl==='Chưa có phiếu' ? NOP[2] : NOP[1]);
+const nopOf = t => (t.l2&&t.l2.file&&t.l2.mau==='v1.2') ? NOP[0] : (t.kl==='Chưa có phiếu' ? NOP[2] : NOP[1]);
 const klCls = k => ({'Khớp':'s-done','Lệch nhẹ':'s-warn','Lệch':'p-red','Chưa có phiếu':'s-wait'}[k]||'s-wait');
 const mdCls = k => ({'Cần sửa':'p-red','Cần làm rõ':'s-warn','Lưu ý':'s-wait'}[k]||'s-wait');
 function renderDoiChieu(el){
@@ -475,7 +475,7 @@ function renderDoiChieu(el){
    <div class="filters"><input type="search" id="dq" placeholder="Tìm sản phẩm, nội dung… (gõ không dấu được)">
     <select id="ddv"><option value="">Đơn vị: tất cả</option>${uniq(T.map(t=>t.dv)).map(v=>`<option>${esc(v)}</option>`).join('')}</select>
     <select id="dkl"><option value="">Kết luận: tất cả</option>${['Khớp','Lệch nhẹ','Lệch','Chưa có phiếu'].map(v=>`<option>${v}</option>`).join('')}</select>
-    <select id="dnop" title="Lần 1: phiếu gửi đến 30/11/2026, chưa gửi bản mới. Lần 2: đã gửi bản phiếu mới sau 30/11/2026"><option value="">Nộp phiếu: tất cả</option>${NOP.map(v=>[v,T.filter(t=>nopOf(t)===v).length]).filter(([v,n])=>n||v!==NOP[2]).map(([v,n])=>`<option value="${v}">${v}${v===NOP[1]?' (chưa nộp lần 2)':''} · ${n}</option>`).join('')}</select>
+    <select id="dnop" title="Lần 1: phiếu gửi đến 30/11/2026, chưa gửi bản mới. Lần 2: đã gửi phiếu mới theo mẫu v1.2"><option value="">Nộp phiếu: tất cả</option>${NOP.map(v=>[v,T.filter(t=>nopOf(t)===v).length]).filter(([v,n])=>n||v!==NOP[2]).map(([v,n])=>`<option value="${v}">${v}${v===NOP[1]?' (chưa nộp lần 2)':''} · ${n}</option>`).join('')}</select>
     <select id="dlan"><option value="">Lần đối chiếu: tất cả</option><option value="1">Lần 1 (30/11)</option><option value="2">Lần 2 (10/12, mẫu v1.2)</option></select>
     <select id="dmd"><option value="">Mức độ: tất cả</option>${['Cần sửa','Cần làm rõ','Lưu ý'].map(v=>`<option>${v}</option>`).join('')}</select>
     <span class="cnt" id="dcnt"></span></div>
