@@ -128,14 +128,20 @@
     chips.forEach(function(c){ c.classList.toggle("on", !!st && c.dataset.s===st); });
     fc.textContent="Đang hiển thị "+n+"/"+rows.length+" việc";
     fe.style.display=n?"none":"block";
-    var q=new URLSearchParams(); if(m) q.set("thang",m); if(st) q.set("tt",st);
+    var q=new URLSearchParams(); q.set("thang",m||"all"); if(st) q.set("tt",st);
     try{ history.replaceState(null,"",q.toString()?"?"+q.toString():location.pathname); }catch(e){}
   }
   fm.onchange=apply; fs.onchange=apply;
   document.getElementById("fr").onclick=function(){ fm.value=""; fs.value=""; apply(); };
   chips.forEach(function(c){ c.onclick=function(){ fs.value=(fs.value===c.dataset.s)?"":c.dataset.s; apply(); }; });
   var p=new URLSearchParams(location.search);
-  if(p.get("thang")) fm.value=p.get("thang"); if(p.get("tt")) fs.value=p.get("tt");
+  var d=new Date(), cur=("0"+(d.getMonth()+1)).slice(-2)+"/"+d.getFullYear();
+  if(![].some.call(fm.options,function(o){return o.value===cur;})){
+    var o=document.createElement("option"); o.value=cur; o.textContent="Tháng "+(d.getMonth()+1)+"/"+d.getFullYear(); fm.appendChild(o);
+  }
+  var t=p.get("thang");
+  fm.value = t==="all" ? "" : (t || cur);
+  if(p.get("tt")) fs.value=p.get("tt");
   apply();
 })();
 </script>
