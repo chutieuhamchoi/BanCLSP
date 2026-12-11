@@ -1811,8 +1811,8 @@
    {
     "nd": "- Khả năng dự đoán có ca bệnh trong tháng đạt 70%\n - PoC tính năng cho tối thiểu 2 cơ sở y tế",
     "han": "10/2026",
-    "pct": 0.8,
-    "kq": "- Đã hoàn thành model\n- Dự kiến PoC tại 02 TYT ở ĐNI tháng 11/2026 (đang chờ ĐNI gửi Văn bản về IT)\nhttps://kms.vnpt.vn/display/TMH/KHTT2026"
+    "pct": 1.0,
+    "kq": "- Đã hoàn thành model\n- PoC tại 02 TYT ở ĐNI (Phụ lục 01 T11/2026: 100%)\nhttps://kms.vnpt.vn/display/TMH/KHTT2026"
    }
   ],
   "id": 78
