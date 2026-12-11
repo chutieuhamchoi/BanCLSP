@@ -21,23 +21,24 @@
  {
   "nam": 2026,
   "trang_thai": "Đang thực hiện",
-  "tieu_de": "Tiến độ TMH năm 2026 (số liệu đến 08/12/2026)",
+  "tieu_de": "Tiến độ TMH năm 2026 (số liệu đến tháng 11/2026)",
   "can_cu": [
    "QĐ 464/QĐ-VNPT-CLSP (29/04/2026) – Tập đoàn giao kế hoạch cho VNPT-IT và VNPT AI",
    "QĐ 675/QĐ-VNPT IT-CLSP-NS (07/05/2026) – Công ty giao",
    "QĐ 1049/QĐ-VNPT IT-CLSP (02/07/2026) – giao bổ sung lần 1 (eContract, Hóa đơn điện tử)",
    "TBKL 3299/VNPT-CLSP-TL (23/04/2026) – kết luận của Lãnh đạo Tập đoàn"
   ],
-  "bao_cao": "Báo cáo tiến độ và nguồn lực tháng 10/2026 (eOffice 810952/VBKS); tiến độ cập nhật theo sheet Tiến độ TMH ngày 08/12/2026",
+  "bao_cao": "Báo cáo tiến độ và nguồn lực tháng 11/2026 (Phụ lục 01, bản TĐ); tiến độ cập nhật theo sheet Tiến độ TMH ngày 08/12/2026",
   "diem_chinh": [
    "Tập đoàn giao 6 sản phẩm, 12 nội dung; Công ty giao thêm eContract, Hóa đơn điện tử",
    "VNPT iOffice là sản phẩm của VNPT AI, không đưa vào số liệu chính thức TMH 2026",
    "MM VNPT-IT của VNPT HKD đã đăng ký trong kế hoạch NCPT, không cộng vào tổng TMH",
-   "HMIS dự báo dịch bệnh: chưa PoC được vì thiếu hạ tầng"
+   "HMIS dự báo dịch bệnh: chưa PoC được vì thiếu hạ tầng",
+   "T11/2026: MM VNPT-IT đã thực hiện 67,4/70,4 (vnEdu Connect 17/18, vnEdu LMS 10/12); vnPortal đã PoC tại Cổng TTĐT Nghệ An, Lâm Đồng"
   ],
   "mm": {
    "it_dk": 70.4,
-   "it_th": 62.4,
+   "it_th": 67.4,
    "ai_dk": 191.6,
    "ai_th": 178.6,
    "ghi_chu": "Phạm vi Tập đoàn giao, không tính iOffice"

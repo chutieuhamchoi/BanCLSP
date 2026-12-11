@@ -1508,7 +1508,7 @@
   "gc": "",
   "pham_vi": "TĐ giao (QĐ 464)",
   "mm_it": 18.0,
-  "mm_it_th": 15.0,
+  "mm_it_th": 17.0,
   "mm_ai": null,
   "mm_ai_th": null,
   "pdm": "Chu Lê Long",
@@ -1568,7 +1568,7 @@
   "gc": "",
   "pham_vi": "TĐ giao (QĐ 464)",
   "mm_it": 12.0,
-  "mm_it_th": 7.0,
+  "mm_it_th": 10.0,
   "mm_ai": 33.6,
   "mm_ai_th": 30.6,
   "pdm": "Nguyễn Thành Nam",
@@ -1623,8 +1623,9 @@
    {
     "nd": "- >= 02 khách hàng POC",
     "han": "12/2026",
-    "pct": null,
-    "kq": ""
+    "pct": 1.0,
+    "kq": "Đã hoàn thành PoC cho Cổng TTĐT Nghệ An, Lâm Đồng (báo cáo T11/2026)",
+    "tt": "Hoàn thành"
    }
   ],
   "id": 71
