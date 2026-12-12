@@ -554,12 +554,32 @@
    "pdm": "Lê Sỹ Hậu",
    "gc": "HM2 chưa ghi thời gian bắt đầu, hoàn thành",
    "l2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_DGCB_v2.1.docx",
+    "url": "",
+    "ngay": "12/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 2,
+    "mm_p": 8.5,
+    "han_p": "BT1 02–06/2027; BT2 06–10/2027",
+    "pb_p": "2.0",
+    "dat": [
+     "Đủ thông tin chung, có mã GOVAB1VITVIT059",
+     "2.1 ghi đúng \"Chưa có AI\", TMH các năm trước \"Chưa thực hiện\"",
+     "2.2 có đủ 5 căn cứ (a)–(e), dẫn NĐ 335/2025, Luật AI 134/2025",
+     "2.3 2 bài toán gắn điểm chạm, có số liệu điểm nghẽn, mức sẵn sàng dữ liệu",
+     "2.5 tự xây dựng, có mô tả cách làm (kho văn bản, LLM + RAG, hạ tầng GPU đơn vị)",
+     "3.2 ngưỡng trên 100 câu hỏi/100 đối tượng; PoC Bộ VHTTDL, UBND Cà Mau",
+     "4.2 8,5 MM (4,5 + 4,0) khớp đăng ký, có tên người; 4.3 có Dev/Test, PoC"
     ],
-    "dat": []
+    "chua": [
+     "2.2 cột Nguồn, thời điểm số liệu để trống ở (a)–(d)",
+     "3.1 có 7 KR (mẫu 3–5); KR1, KR2, KR5 chưa có công thức; số đo gốc chưa ghi ngày đo; KR3 công thức chia sai mẫu số",
+     "3.3 chọn hình thức (3) nhưng Thông tin gói cước ghi \"Không\" (thiếu tên gói, cách tính, giá)",
+     "3.3 doanh thu 10 tỷ đồng là giá trị hợp đồng của 2 khách hàng, chưa tách phần do AI mang lại",
+     "2.4 chỉ có 1 đối thủ (FPT); (b) nêu MISA, Viettel nhưng bảng chưa có",
+     "Chưa ký, chưa ghi ngày lập phiếu"
+    ]
    }
   },
   {
@@ -577,12 +597,35 @@
    "pdm": "Hà Đức Minh",
    "gc": "Số liệu khớp; còn nhiều mục 'Cần bổ sung'; HM2 cần đối tác ngoài, chưa có chi phí",
    "l2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_iOffice_v2.1.docx",
+    "url": "",
+    "ngay": "12/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 3,
+    "mm_p": 21.0,
+    "han_p": "12/2026–06/2027 (PoC mở rộng đến 12/2027)",
+    "pb_p": "v6",
+    "dat": [
+     "Đủ thông tin chung, lãnh đạo chỉ đạo có chức vụ",
+     "2.1 liệt kê 10 tính năng AI đã có (TMH 2026), mức \"AI bổ trợ\"",
+     "2.2 đủ căn cứ (a)–(e); 23/34 tỉnh, doanh thu đến 11/2026 98,7 tỷ đồng",
+     "2.3 3 bài toán có điểm chạm, điểm nghẽn, nguồn; 2.4 4 đối thủ",
+     "3.1 có O và 5 KR đủ 4 nhóm, có ngưỡng dừng <30% sau 3 tháng",
+     "3.2 bộ kiểm tra ≥100 mẫu từng bài toán; PoC An Giang, VNPT-IT, Cà Mau",
+     "3.3 hình thức (3), cách tính theo sản lượng, ban hành 07/2027",
+     "4.2 21,0 MM (10 + 6 + 5) khớp đăng ký, có tên người; 4.4 có giá trị, căn cứ"
     ],
-    "dat": []
+    "chua": [
+     "2.1 \"Kết quả TMH các năm trước\" ghi \"Chưa thực hiện\" trong khi 10 tính năng là kết quả TMH 2026; chưa nêu mức đạt so với ngưỡng",
+     "2.1 mức sử dụng ghi \"Chưa được sử dụng rộng rãi\", chưa có số đo",
+     "3.1 các KR chưa ghi người phụ trách; KR4 chưa có công thức, số đo gốc",
+     "3.2 ngưỡng ≥70% (BT1, BT2) lệch với 4.1 ghi ≥90%; PoC chưa ghi số người dùng",
+     "3.3 chưa có giá dự kiến cụ thể",
+     "4.1 bắt đầu 12/2026 (ngoài năm 2027); 4.3 thiếu môi trường Production",
+     "2.5 BT1 ghi vừa tự xây dựng vừa hợp tác \"Công ty AI\", chưa rõ tên đối tác",
+     "Chưa ký, chưa ghi ngày lập phiếu"
+    ]
    }
   },
   {
@@ -600,12 +643,32 @@
    "pdm": "Hà Đức Minh",
    "gc": "Số liệu khớp; chi phí license TEFLI chưa ghi; phần kế hoạch chép từ iOffice",
    "l2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    "file": "Phieu_dang_ky_TMH_SPDV_ECABINET_2027_v2.1.docx",
+    "url": "",
+    "ngay": "10/12/2026",
+    "mau": "v1.2",
+    "tt": "Đạt",
+    "hm_p": 1,
+    "mm_p": 3.0,
+    "han_p": "01–06/2027",
+    "pb_p": "2.0",
+    "dat": [
+     "Đủ thông tin chung, lãnh đạo chỉ đạo có chức vụ; có chữ ký, ngày lập 10/12/2026",
+     "2.1 có 3 tính năng AI đang có (Speech to text 200 giờ/30 đơn vị năm 2026), mức \"AI bổ trợ\"",
+     "2.2 đủ căn cứ (a)–(e); (e) nêu cơ hội 16.000 triệu đồng tại VP UBND TP.HCM; 540 cơ quan, doanh thu 2026 4.008,6 triệu đồng",
+     "2.3 1 bài toán, điểm nghẽn ghi đúng \"Giả thuyết\", có nguồn đề xuất VNPT HCM",
+     "2.5 hợp tác TEFLI, có phương án Cloud/On-premise, quyền dữ liệu, SLA, điều kiện chống phụ thuộc",
+     "3.1 có O và 5 KR đủ 4 nhóm, có công thức, người phụ trách, cơ chế rà soát quý",
+     "3.2 bộ kiểm thử ≥100 mẫu; PoC VP UBND TP.HCM (5 lãnh đạo, 5 thư ký, ≥20 cuộc họp); có DPIA, ATTT",
+     "3.3 hình thức (3), có tên gói, giá 150–250 triệu đồng/năm, doanh thu 2027 300 triệu đồng khớp KR3, ra thị trường 07/2027",
+     "4.1 đủ GĐ1–GĐ4 (01–06/2027); 4.2 3,0 MM theo vai trò, có tên"
     ],
-    "dat": []
+    "chua": [
+     "Mã định danh ghi \"VNPT eCabinet\", chưa phải mã theo Danh mục (chưa có thì ghi \"Chưa có\")",
+     "4.3 Production chưa có cấu hình (chờ TEFLI, chốt GĐ1)",
+     "4.4 bản quyền On-premise TEFLI chưa có giá",
+     "KR1 số đo gốc 50 phút còn là ước tính, đo chuẩn trong 01/2027"
+    ]
    }
   },
   {
@@ -1748,6 +1811,123 @@
    "p": "Lý do chọn (v7.2): chuyển dữ liệu 1.0 sang 2.0; mục 2.2 (e), 2.3 HM1: khách hàng khởi tạo lại",
    "md": "Cần sửa",
    "dn": "Thống nhất một phương án trong toàn phiếu",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eCabinet",
+   "nd": "Đối tác tích hợp AI",
+   "dk": "Tự xây dựng (phần việc ghi hợp tác đối tác ngoài)",
+   "p": "Mua hoặc hợp tác: TEFLI (license/thuê dịch vụ)",
+   "md": "Lệch",
+   "dn": "Sửa cột Đối tác tích hợp AI trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eCabinet",
+   "nd": "Chi phí khác",
+   "dk": "Trống",
+   "p": "66.000.000 đồng thuê Cloud TEFLI 6 tháng; license On-premise chưa có giá",
+   "md": "Lệch",
+   "dn": "Điền chi phí khác trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eCabinet",
+   "nd": "Hạ tầng",
+   "dk": "Dùng hạ tầng hiện có",
+   "p": "Dev/PoC dùng hạ tầng hiện có; Production On-premise, cấu hình chốt GĐ1",
+   "md": "Lưu ý",
+   "dn": "Bổ sung hạ tầng Production trên sheet khi chốt",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eCabinet",
+   "nd": "Lợi ích, gói cước",
+   "dk": "Bổ sung tiện ích cho khách hàng",
+   "p": "Add-on AI, doanh thu 2027 300 triệu đồng",
+   "md": "Lưu ý",
+   "dn": "Cập nhật lợi ích, gói cước trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT ĐGCB",
+   "nd": "Thời gian",
+   "dk": "BT1 04–06/2027; BT2 07–09/2027",
+   "p": "BT1 02–06/2027; BT2 06–10/2027",
+   "md": "Lệch",
+   "dn": "Thống nhất thời gian giữa phiếu và sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT ĐGCB",
+   "nd": "PoC",
+   "dk": "≥3 đơn vị, ≥30 người dùng (BT1); ≥3 đơn vị (BT2)",
+   "p": "≥2 đơn vị, ≥50 người dùng (BT1); ≥2 đơn vị (BT2)",
+   "md": "Lệch",
+   "dn": "Thống nhất quy mô PoC",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT ĐGCB",
+   "nd": "Ngưỡng chấp nhận đề xuất (BT2)",
+   "dk": "≥80% đề xuất được chấp nhận hoặc chỉnh nhỏ",
+   "p": "50% (KR Chất lượng AI)",
+   "md": "Lệch",
+   "dn": "Thống nhất ngưỡng",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT ĐGCB",
+   "nd": "Lợi ích dự kiến 2027",
+   "dk": "0 triệu đồng",
+   "p": "Doanh thu 10 tỷ đồng (KR Kinh doanh)",
+   "md": "Lệch",
+   "dn": "Cập nhật lợi ích trên sheet, tách phần doanh thu do AI",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iOffice",
+   "nd": "Phiên bản",
+   "dk": "iOffice v5",
+   "p": "iOffice v6",
+   "md": "Lệch",
+   "dn": "Thống nhất phiên bản",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iOffice",
+   "nd": "Đối tác tích hợp AI (BT1)",
+   "dk": "Tự xây dựng",
+   "p": "Tự xây dựng; hợp tác \"Công ty AI\"",
+   "md": "Lệch",
+   "dn": "Thống nhất hình thức, ghi rõ tên đối tác",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iOffice",
+   "nd": "Chi phí khác",
+   "dk": "Trống",
+   "p": "35.239.200 đồng (Claude Max 31.500.000; LuatVietnam 3.739.200)",
+   "md": "Lệch",
+   "dn": "Điền chi phí khác trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iOffice",
+   "nd": "Thời gian",
+   "dk": "BT1 12/2026–06/2027; BT2 12/2026–03/2027; BT3 01–03/2027",
+   "p": "Như sheet, thêm PoC mở rộng và kênh bán 04–12/2027",
+   "md": "Lưu ý",
+   "dn": "Mốc bắt đầu 12/2026 nằm ngoài năm kế hoạch",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iOffice",
+   "nd": "Lợi ích, gói cước",
+   "dk": "0 triệu đồng; chưa tính giá",
+   "p": "Gói AI theo sản lượng, doanh thu 2027 5 tỷ đồng",
+   "md": "Lệch",
+   "dn": "Cập nhật lợi ích, gói cước trên sheet",
    "lan": 2
   }
  ]

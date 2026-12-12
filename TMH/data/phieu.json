@@ -189,8 +189,12 @@
    "ngay": "17/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2"
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_DGCB_v2.1.docx",
+    "url": "",
+    "ngay": "12/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "gc": "Ông chủ gửi ngày 12/12/2026; phiếu chưa ghi ngày lập."
    }
   },
   {
@@ -226,8 +230,12 @@
    "gc": "Nhận trực tiếp, chưa có trên thư mục Drive chung. Đủ 3/3 hạng mục như kế hoạch.",
    "tt1": "Có phiếu",
    "lan2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2"
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_iOffice_v2.1.docx",
+    "url": "",
+    "ngay": "12/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "gc": "Ông chủ gửi ngày 12/12/2026; phiếu chưa ghi ngày lập."
    }
   },
   {
@@ -308,8 +316,11 @@
    "ngay": "30/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2"
+    "file": "Phieu_dang_ky_TMH_SPDV_ECABINET_2027_v2.1.docx",
+    "url": "",
+    "ngay": "10/12/2026",
+    "mau": "v1.2",
+    "tt": "Đạt"
    }
   },
   {
