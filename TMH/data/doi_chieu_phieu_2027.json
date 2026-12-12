@@ -17,12 +17,35 @@
    "pdm": "Nguyễn Thái Sơn",
    "gc": "Phiếu thêm HM Trợ lý hỏi đáp số liệu (trùng nội dung Data Lakehouse, VSR); MM 9,0 so với 4,0",
    "l2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    "file": "Phieu_dang_ky_TMH_VNPT_IOC_2027_v1.2_fn.docx",
+    "url": "",
+    "ngay": "12/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 1,
+    "mm_p": 4.0,
+    "han_p": "01–09/2027",
+    "pb_p": "VNPT IOC 2027",
+    "dat": [
+     "Đủ thông tin chung, PdM có điện thoại, email; có tên người lập và lãnh đạo đơn vị",
+     "2.1 nêu trợ lý ảo hỏi đáp số liệu từ TMH 2025, mức \"AI bổ trợ\"",
+     "2.2 đủ căn cứ (a)–(e), có nguồn; (a) ước tính 150–200 yêu cầu/tháng/địa phương",
+     "2.3 1 bài toán (bỏ bài toán Trợ lý hỏi đáp số liệu ở phiếu lần 1), khớp đăng ký",
+     "2.5 phối hợp VNPT-AI, tách rõ 4 phần việc VNPT-IT, có lớp kiểm soát an toàn",
+     "3.1 có O và 5 KR đủ 4 nhóm, có công thức, người phụ trách, rà soát quý",
+     "3.2 bộ ≥100 câu hỏi; PoC 01–02 tỉnh, 20–30 người dùng",
+     "3.3 hình thức (3), có tên gói add-on, ra thị trường 09/2027",
+     "4.1 đủ GĐ1–GĐ4 (01–09/2027); 4.2 4,0 MM theo vai trò khớp đăng ký"
     ],
-    "dat": []
+    "chua": [
+     "Mã định danh ghi \"VNPT IOC\", phiên bản ghi \"VNPT IOC 2027\" (đăng ký 2.8)",
+     "2.1 mức sử dụng trợ lý ảo TMH 2025 \"Chưa đo\"; chưa nêu mức đạt so với ngưỡng đã cam kết",
+     "3.1 KR3 chưa có số đo gốc cụ thể (triệu đồng); KR2 70% khách hàng chưa có số đo gốc",
+     "3.3 doanh thu kỳ vọng 2027 ghi \"tăng 10%\", chưa quy ra triệu đồng; chưa có giá gói",
+     "4.4 chi phí token/API, fine-tune \"chưa có dự toán\"",
+     "Phiếu không ghi MM VNPT-AI (đăng ký 29,0 MM)",
+     "Chưa ghi ngày lập phiếu"
+    ]
    }
   },
   {
@@ -86,12 +109,36 @@
    "pdm": "Nguyễn Thái Sơn",
    "gc": "Phiên bản 2.0 so với 2.2; dùng VNPT-AI nhưng đăng ký 0 MM AI; thiếu chỉ tiêu kinh doanh",
    "l2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.4_VNPT_VSR.docx",
+    "url": "",
+    "ngay": "12/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 1,
+    "mm_p": 4.0,
+    "han_p": "01–03/2027",
+    "pb_p": "2.0",
+    "dat": [
+     "Theo đúng cấu trúc mẫu v1.2, lãnh đạo chỉ đạo có chức vụ",
+     "2.1 có 2 tính năng AI đưa vào 11/2026, có số đo 54 request dự đoán, mức \"AI bổ trợ\"",
+     "2.3 1 bài toán, điểm nghẽn ghi đúng \"Giả thuyết\", mô tả đầu vào – xử lý – đầu ra",
+     "2.5 tích hợp VNPT-AI, dữ liệu không gửi ra ngoài VNPT",
+     "3.1 KR1–KR5 có công thức (trả lời đúng ≥85%, ≤30 giây, 0 truy vấn ghi/xóa), có ngưỡng dừng",
+     "3.2 ngưỡng đo trên bộ ≥100 câu; có danh mục tài liệu bàn giao",
+     "4.1 đủ GĐ1–GĐ4 (01–03/2027); 4.2 4,0 MM theo vai trò khớp đăng ký"
     ],
-    "dat": []
+    "chua": [
+     "Loại SPDV ghi \"Chính quyền số\" (mẫu yêu cầu Cốt lõi/Vệ tinh); mã định danh ghi tên sản phẩm; PdM thiếu điện thoại, email; thiếu Line",
+     "2.1 chưa ghi công nghệ, nguồn cung cấp của 2 tính năng AI",
+     "2.2 (a) chưa có số đo; (b) đang khảo sát; (d) chỉ dẫn danh mục TMH; (e) chưa có số liệu; lý do chọn thiếu quy mô khách hàng, doanh thu 2026",
+     "2.4 chưa có đối thủ nào (\"đang khảo sát\")",
+     "3.1 có 6 KR (mẫu 3–5); chưa ghi người phụ trách; KR6 Kinh doanh chưa có mục tiêu; KR5 chưa có số đo gốc",
+     "3.2 PoC chưa xác định khách hàng, số người dùng, địa bàn",
+     "3.3 chưa chọn 1 trong 4 hình thức, chưa có giá, doanh thu 2027 \"chưa xác định\"",
+     "4.2 chưa ghi tên người; 4.4 chi phí token/API, GPU \"chưa có dự toán\"",
+     "Chưa ký, chưa ghi ngày lập phiếu",
+     "Bài toán hỏi đáp số liệu bằng tiếng Việt (Text-to-SQL) trùng hướng với Data Lakehouse và IOC cùng DGS, cần làm rõ phần dùng chung"
+    ]
    }
   },
   {
@@ -1928,6 +1975,96 @@
    "p": "Gói AI theo sản lượng, doanh thu 2027 5 tỷ đồng",
    "md": "Lệch",
    "dn": "Cập nhật lợi ích, gói cước trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT VSR",
+   "nd": "Đối tác tích hợp AI",
+   "dk": "Tự thực hiện; VNPT-AI \"Không tham gia\"",
+   "p": "Tích hợp VNPT-AI (LLM/API)",
+   "md": "Lệch",
+   "dn": "Sửa cột Đối tác, Phần việc VNPT-AI trên sheet, xác nhận MM VNPT-AI",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT VSR",
+   "nd": "Phiên bản",
+   "dk": "2.2",
+   "p": "2.0",
+   "md": "Lệch",
+   "dn": "Thống nhất phiên bản",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT VSR",
+   "nd": "Chi phí khác",
+   "dk": "AI Clauder (220 USD)",
+   "p": "Token/API LLM, GPU: chưa có dự toán",
+   "md": "Lệch",
+   "dn": "Thống nhất nội dung, giá trị chi phí khác",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT VSR",
+   "nd": "Hạ tầng",
+   "dk": "GPU 1×A100",
+   "p": "Dev/Test, Production GPU A30; PoC chốt cùng VNPT-AI",
+   "md": "Lệch",
+   "dn": "Thống nhất cấu hình hạ tầng",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT VSR",
+   "nd": "Chỉ tiêu",
+   "dk": "70% khách hàng mới, 70% khách hàng cũ; doanh thu AI tăng 15%; độ chính xác 70%",
+   "p": "Trả lời đúng ≥85%, ≤30 giây; chỉ tiêu khách hàng, doanh thu chưa xác định",
+   "md": "Lệch",
+   "dn": "Thống nhất chỉ tiêu giữa phiếu và sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT IOC",
+   "nd": "Phiên bản",
+   "dk": "2.8",
+   "p": "VNPT IOC 2027",
+   "md": "Lệch",
+   "dn": "Ghi đúng số phiên bản",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT IOC",
+   "nd": "MM VNPT-AI",
+   "dk": "29,0 MM",
+   "p": "Không ghi",
+   "md": "Lệch",
+   "dn": "Bổ sung MM VNPT-AI vào phiếu",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT IOC",
+   "nd": "Số bài toán, MM VNPT-IT",
+   "dk": "1 bài toán, 4,0 MM",
+   "p": "1 bài toán, 4,0 MM (đã bỏ bài toán thứ 2 của phiếu lần 1)",
+   "md": "Khớp",
+   "dn": "Khớp",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT IOC",
+   "nd": "Hạ tầng",
+   "dk": "2 GPU H100 80GB",
+   "p": "Dùng API VNPT-AI (H100 chỉ khi chạy mô hình nội bộ)",
+   "md": "Lưu ý",
+   "dn": "Thống nhất phương án hạ tầng trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT IOC",
+   "nd": "Gói cước",
+   "dk": "–",
+   "p": "Add-on IOC AI Agent, ban hành Q3/2027, chưa có giá",
+   "md": "Lưu ý",
+   "dn": "Điền cột gói cước trên sheet",
    "lan": 2
   }
  ]
