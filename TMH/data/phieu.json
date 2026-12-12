@@ -1,5 +1,5 @@
 {
- "cap_nhat": "11/12/2026",
+ "cap_nhat": "12/12/2026",
  "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: đánh giá ngày 10/12/2026 theo Mẫu Phiếu đăng ký TMH SPDV 2027 v1.2 (Đạt / Yêu cầu hoàn thiện / Chưa cập nhật mẫu v1.2). Bản mới nhất lấy từ thư mục Drive của từng đơn vị.",
  "thu_muc": {
   "MDS": "https://drive.google.com/drive/folders/1SiXUtW5SpRvDJb_y3NV7pZGyGhztN1lp",
@@ -316,14 +316,14 @@
    "sp": null,
    "ten": "VNPT Check",
    "dv": "NNS",
-   "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_Check_261210_v6.docx",
-   "url": "https://drive.google.com/file/d/1V9aYrtBKLJBo_MgEOmH0yX7v9zc6bFhl/view",
+   "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_Check_261210_v7.2.docx",
+   "url": "https://drive.google.com/file/d/1UG0_erX14f5vfGlzSgVm2hNGGG-ENx0Z/view",
    "ngay": "10/12/2026",
    "tt1": "Phiếu mới (mẫu v1.2)",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_Check_261210_v6.docx",
-    "url": "https://drive.google.com/file/d/1V9aYrtBKLJBo_MgEOmH0yX7v9zc6bFhl/view",
-    "ngay": "10/12/2026",
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_Check_261210_v7.2.docx",
+    "url": "https://drive.google.com/file/d/1UG0_erX14f5vfGlzSgVm2hNGGG-ENx0Z/view",
+    "ngay": "12/12/2026 (v7.2)",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện"
    }

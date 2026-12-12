@@ -1,6 +1,6 @@
 {
- "cap_nhat": "11/12/2026",
- "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026).",
+ "cap_nhat": "12/12/2026",
+ "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2.",
  "tong_hop": [
   {
    "sp": "VNPT IOC",
@@ -666,11 +666,11 @@
    "pb_dk": "–",
    "pb_p": "2.0.0",
    "pdm": "Võ Quốc Trung",
-   "gc": "Phiếu mới 10/12/2026, chưa có trong đăng ký chốt 20/11: 2 HM, 18,7 MM VNPT-IT",
+   "gc": "Phiếu v7.2 (10/12/2026, nhận 12/12), chưa có trong đăng ký chốt 20/11: 2 HM, 18,7 MM VNPT-IT",
    "l2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_Check_261210_v6.docx",
-    "url": "https://drive.google.com/file/d/1V9aYrtBKLJBo_MgEOmH0yX7v9zc6bFhl/view",
-    "ngay": "10/12/2026",
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_Check_261210_v7.2.docx",
+    "url": "https://drive.google.com/file/d/1UG0_erX14f5vfGlzSgVm2hNGGG-ENx0Z/view",
+    "ngay": "12/12/2026 (v7.2)",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
     "hm_p": 2,
@@ -690,7 +690,8 @@
     "chua": [
      "Sản phẩm chưa có trong danh sách đăng ký TMH 2027 chốt 20/11/2026: cần Ban CLSP quyết định có bổ sung hay không",
      "Mã định danh SPDV và tên Line còn trống; còn nhiều đoạn bôi vàng chưa chốt",
-     "Lý do chọn thiếu quy mô khách hàng, doanh thu 2026; (a) chưa có số yêu cầu hỗ trợ (đo 03/2027)",
+     "v7.2 viết lại 2.2 (a) và lý do chọn theo hướng chuyển dữ liệu từ bản 1.0 sang 2.0, nhưng 2.2 (e) và 2.3 HM1 vẫn ghi khách hàng phải khởi tạo lại dữ liệu: cần thống nhất",
+     "Lý do chọn vẫn thiếu quy mô khách hàng, doanh thu 2026; (a) chưa có số yêu cầu hỗ trợ (đo 03/2027)",
      "2.4 chưa có giá bán của đối thủ",
      "3.3 gói \"Chống giả thông minh\" chưa có giá; KR3 chưa có doanh thu mục tiêu",
      "KR1, KR2, KR4, KR5 chưa có số đo gốc (tính năng mới)",
@@ -1738,6 +1739,15 @@
    "p": "14,0 MM (8,5 + 5,5); 03–05/2027",
    "md": "Lưu ý",
    "dn": "Khớp",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Check",
+   "nd": "Chuyển dữ liệu bản 1.0",
+   "dk": "–",
+   "p": "Lý do chọn (v7.2): chuyển dữ liệu 1.0 sang 2.0; mục 2.2 (e), 2.3 HM1: khách hàng khởi tạo lại",
+   "md": "Cần sửa",
+   "dn": "Thống nhất một phương án trong toàn phiếu",
    "lan": 2
   }
  ]
