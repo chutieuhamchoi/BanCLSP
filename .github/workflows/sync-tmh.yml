@@ -33,7 +33,7 @@ jobs:
       - name: Lay repo dich
         uses: actions/checkout@v4
         with:
-          repository: chutieuhamchoi/TMH20272027
+          repository: chutieuhamchoi/TMH2027
           token: ${{ secrets.TMH_SYNC_TOKEN }}
           path: dest
 
