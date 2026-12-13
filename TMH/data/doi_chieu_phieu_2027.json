@@ -283,18 +283,34 @@
    "pdm": "Lê Thanh Quang",
    "gc": "Thiếu HM Chatbot AI trên QTDV cho nhân viên VNPT (2,8 MM IT, 12 MM AI)",
    "l2": {
-    "file": "Phieu_dang_ky_TMH_2027_Line_Invoice_Hóa đơn.docx",
-    "url": "https://drive.google.com/file/d/1xIQiF7exNu6JUq0X7HzyQ5oKUOewYvfM/view",
-    "ngay": "01/12/2026",
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_Invoice_v1.2.docx",
+    "url": "",
+    "ngay": "13/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
     "hm_p": 3,
     "mm_p": 11.1,
     "han_p": "03; 06; 06/2027",
-    "pb_p": "Không ghi",
-    "dat": [],
+    "pb_p": "Không ghi số",
+    "dat": [
+     "Theo cấu trúc mẫu v1.2; PdM có điện thoại, email; lãnh đạo chỉ đạo có chức vụ",
+     "2.1 có chatbot Gen AI từ 09/2026, mức \"AI bổ trợ\"",
+     "2.2 (a), (b) có số liệu, nguồn (khoảng 2.000 phiếu hỗ trợ/tháng trên OneBSS); hơn 300.000 khách hàng, doanh thu 2026 162.320 triệu đồng",
+     "2.3 3 bài toán gắn điểm chạm, có đầu vào – xử lý – đầu ra; 2.4 có MISA, Viettel kèm giá",
+     "2.5 tự xây dựng, LLM mã nguồn mở tự host",
+     "3.3 hình thức (1), có cách bán, ra thị trường 03 và 06/2027",
+     "4.2 11,1 MM theo vai trò; 4.3, 4.4 ghi rõ dùng hạ tầng hiện có, không phát sinh"
+    ],
     "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+     "Vẫn thiếu bài toán \"Tích hợp Chatbot AI trên QTDV để hướng dẫn thao tác cho nhân viên VNPT\" (2,8 MM IT, 12 MM AI) đã đăng ký trên sheet",
+     "Phiên bản không ghi số (sheet 1.0); mã định danh \"B001\"; PL, PLO để trống",
+     "2.1 mức sử dụng chatbot \"Chưa đo\"",
+     "2.2 (c) chưa có nguồn; (d) để trống; (e) chưa nêu doanh thu có nguy cơ mất",
+     "3.1 chỉ có 2 KR, cùng nhóm Sử dụng; thiếu KR Trải nghiệm, Kinh doanh, Chất lượng AI (mẫu 3–5 KR)",
+     "3.2 thiếu ngưỡng chất lượng mô hình trên ≥100 mẫu và PoC",
+     "3.3 chưa có doanh thu giữ được hoặc tăng thêm kèm cách tính",
+     "4.1 chưa chia GĐ1–GĐ4; 4.2 Dev chưa ghi tên",
+     "Chưa ký, chưa ghi ngày lập phiếu"
     ]
    }
   },
@@ -313,18 +329,34 @@
    "pdm": "Lê Thanh Quang",
    "gc": "Khớp; phiếu chưa ghi số phiên bản",
    "l2": {
-    "file": "Phieu_dang_ky_TMH_2027_Line_Invoice_ETicket.docx",
-    "url": "https://drive.google.com/file/d/11ya-frc7mA2Rrvnt3vLG-vRIXtprWXLG/view",
-    "ngay": "01/12/2026",
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_eTicket_v1.2.docx",
+    "url": "",
+    "ngay": "13/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
     "hm_p": 1,
     "mm_p": 3.5,
-    "han_p": "03/2027",
-    "pb_p": "Không ghi",
-    "dat": [],
+    "han_p": "01–03/2027",
+    "pb_p": "Không ghi số",
+    "dat": [
+     "Theo cấu trúc mẫu v1.2; PdM có điện thoại, email; lãnh đạo chỉ đạo có chức vụ",
+     "2.1 có chatbot Gen AI từ 12/2026, mức \"AI bổ trợ\"",
+     "Lý do chọn có 2.000 khách hàng, doanh thu 2026 8.500 triệu đồng, kế hoạch 2027 15.000 triệu đồng",
+     "2.3 1 bài toán gắn điểm chạm, có đầu vào – xử lý – đầu ra; 2.4 có MISA, Vexere",
+     "2.5 tự xây dựng bằng thư viện Apple, ML Kit trên app",
+     "3.2 ngưỡng OCR ≥70% trên ≥100 ảnh",
+     "3.3 hình thức (1), ra thị trường 03/2027",
+     "4.1, 4.2 01–03/2027, 3,5 MM khớp đăng ký"
+    ],
     "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+     "Phiên bản không ghi số (sheet 2.0); mã định danh \"B059\"; PL, PLO để trống",
+     "2.2 (a) chưa có số liệu (nguồn chỉ dẫn sheet đăng ký); (c) chưa có nguồn; (d), (e) để trống",
+     "2.3 điểm nghẽn chưa có nguồn hoặc ghi \"Giả thuyết\"",
+     "3.1 chỉ có 2 KR; thiếu KR Kinh doanh và Chất lượng AI; KR2 số đo gốc ghi 0, chưa đo thời gian nhập tay hiện nay",
+     "3.2 chưa có PoC",
+     "3.3 chưa có doanh thu giữ được hoặc tăng thêm kèm cách tính",
+     "4.1 chưa chia GĐ1–GĐ4; 4.2 Dev chưa ghi tên",
+     "Chưa ký, chưa ghi ngày lập phiếu"
     ]
    }
   },
@@ -2106,6 +2138,42 @@
    "p": "Thêm KR thời gian soạn giảm ≥30%, 50 cơ sở PoC, giữ doanh thu 36.000 triệu đồng",
    "md": "Lưu ý",
    "dn": "Bổ sung chỉ tiêu trên sheet cho đồng bộ",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Invoice",
+   "nd": "Số bài toán, MM VNPT-IT",
+   "dk": "4 bài toán, 13,9 MM IT; 12,0 MM AI",
+   "p": "3 bài toán, 11,1 MM IT",
+   "md": "Lệch",
+   "dn": "Bổ sung bài toán Chatbot AI trên QTDV vào phiếu hoặc báo Ban CLSP nếu bỏ",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Invoice",
+   "nd": "Phiên bản",
+   "dk": "1.0",
+   "p": "Không ghi số",
+   "md": "Lệch",
+   "dn": "Ghi số phiên bản",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eTicket",
+   "nd": "Phiên bản",
+   "dk": "2.0",
+   "p": "Không ghi số (\"app mobile Vé hệ sinh thái\")",
+   "md": "Lệch",
+   "dn": "Ghi số phiên bản",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eTicket",
+   "nd": "Số bài toán, MM, thời gian",
+   "dk": "1 bài toán, 3,5 MM, 01–03/2027",
+   "p": "Như đăng ký",
+   "md": "Khớp",
+   "dn": "Khớp",
    "lan": 2
   }
  ]

@@ -119,12 +119,12 @@
    "gc": "Phiếu chung Line Hóa đơn điện tử: có 3/4 hạng mục Invoice (hạng mục 1–3) và hạng mục eTicket (hạng mục 4). Chưa có hạng mục \"Tích hợp Chatbot AI trên QTDV để hướng dẫn thao tác cho nhân viên VNPT\" (IT 2,8 MM; AI 12,0 MM).",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_2027_Line_Invoice_Hóa đơn.docx",
-    "url": "https://drive.google.com/file/d/1xIQiF7exNu6JUq0X7HzyQ5oKUOewYvfM/view",
-    "ngay": "01/12/2026",
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "gc": "SI tách phiếu riêng cho Invoice (3 hạng mục, 11,1 MM), vẫn thiếu Chatbot AI trên QTDV"
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_Invoice_v1.2.docx",
+    "url": "",
+    "ngay": "13/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "gc": "Ông chủ gửi ngày 13/12/2026; phiếu chưa ghi ngày lập. Vẫn thiếu bài toán Chatbot AI trên QTDV (2,8 MM IT, 12 MM AI)."
    }
   },
   {
@@ -136,12 +136,12 @@
    "gc": "Nằm trong phiếu chung Line Hóa đơn điện tử với VNPT Invoice (hạng mục 4: Đọc biển số xe / CCCD).",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_2027_Line_Invoice_ETicket.docx",
-    "url": "https://drive.google.com/file/d/11ya-frc7mA2Rrvnt3vLG-vRIXtprWXLG/view",
-    "ngay": "01/12/2026",
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "gc": "SI tách phiếu riêng cho eTicket (1 hạng mục, 3,5 MM)"
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_eTicket_v1.2.docx",
+    "url": "",
+    "ngay": "13/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "gc": "Ông chủ gửi ngày 13/12/2026; phiếu chưa ghi ngày lập."
    }
   },
   {
