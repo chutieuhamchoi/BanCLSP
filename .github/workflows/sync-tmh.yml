@@ -1,4 +1,4 @@
-# Đồng bộ trang TMH (thư mục TMH/) sang repo public chutieuhamchoi/TMH
+# Đồng bộ trang TMH (thư mục TMH/) sang repo public chutieuhamchoi/TMH2027
 # mỗi khi có thay đổi trong TMH/ trên nhánh main.
 name: Dong bo trang TMH
 
@@ -33,7 +33,7 @@ jobs:
       - name: Lay repo dich
         uses: actions/checkout@v4
         with:
-          repository: chutieuhamchoi/TMH
+          repository: chutieuhamchoi/TMH20272027
           token: ${{ secrets.TMH_SYNC_TOKEN }}
           path: dest
 
