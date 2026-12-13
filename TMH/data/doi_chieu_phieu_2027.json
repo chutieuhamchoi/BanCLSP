@@ -61,7 +61,7 @@
    "pb_dk": "4.7",
    "pb_p": "v5",
    "pdm": "Vũ Huy Trung",
-   "gc": "MM, phiên bản và chỉ tiêu kinh doanh khác đăng ký; phần ký chưa điền",
+   "gc": "MM, phiên bản và chỉ tiêu kinh doanh khác đăng ký",
    "l2": {
     "mau": "Mẫu cũ",
     "tt": "Chưa cập nhật mẫu v1.2",
@@ -136,7 +136,7 @@
      "3.2 PoC chưa xác định khách hàng, số người dùng, địa bàn",
      "3.3 chưa chọn 1 trong 4 hình thức, chưa có giá, doanh thu 2027 \"chưa xác định\"",
      "4.2 chưa ghi tên người; 4.4 chi phí token/API, GPU \"chưa có dự toán\"",
-     "Chưa ký, chưa ghi ngày lập phiếu",
+     "Chưa ghi ngày lập phiếu",
      "Bài toán hỏi đáp số liệu bằng tiếng Việt (Text-to-SQL) trùng hướng với Data Lakehouse và IOC cùng DGS, cần làm rõ phần dùng chung"
     ]
    }
@@ -310,7 +310,7 @@
      "3.2 thiếu ngưỡng chất lượng mô hình trên ≥100 mẫu và PoC",
      "3.3 chưa có doanh thu giữ được hoặc tăng thêm kèm cách tính",
      "4.1 chưa chia GĐ1–GĐ4; 4.2 Dev chưa ghi tên",
-     "Chưa ký, chưa ghi ngày lập phiếu"
+     "Chưa ghi ngày lập phiếu"
     ]
    }
   },
@@ -356,7 +356,7 @@
      "3.2 chưa có PoC",
      "3.3 chưa có doanh thu giữ được hoặc tăng thêm kèm cách tính",
      "4.1 chưa chia GĐ1–GĐ4; 4.2 Dev chưa ghi tên",
-     "Chưa ký, chưa ghi ngày lập phiếu"
+     "Chưa ghi ngày lập phiếu"
     ]
    }
   },
@@ -403,7 +403,7 @@
      "4.2 MM VNPT-IT 12,0 so với đăng ký 8,7 (+3,3); BA, Test, QA để 0",
      "MM VNPT AI ghi \"do VNPT AI xác định\", đăng ký 51,6 MM",
      "2.4 giá đối thủ chưa có số cụ thể",
-     "Chưa ghi ngày lập phiếu, lãnh đạo chưa ký"
+     "Chưa ghi ngày lập phiếu"
     ]
    }
   },
@@ -451,7 +451,7 @@
      "4.1 HM3 Agent TMĐT hoàn thành 04/2027, đăng ký 02/2027; HM1, HM2 03/2027, đăng ký 04/2027",
      "MM VNPT AI \"cần xác nhận\", đăng ký 24,0 MM (HM1, HM2 mỗi HM 12,0)",
      "Mã định danh SPDV, họ tên PLO \"cần xác nhận\"; 4.2 chưa có tên nhân sự (pool SI)",
-     "Chưa ghi ngày lập phiếu, lãnh đạo chưa ký"
+     "Chưa ghi ngày lập phiếu"
     ]
    }
   },
@@ -497,7 +497,7 @@
      "KR4 STT 2 ≥90% phù hợp, đăng ký 100% nghiệp vụ được đề xuất phù hợp",
      "Kết quả TMH các năm trước ghi \"cần đối soát\": BHXH chưa có HM TMH 2025–2026, ghi rõ \"Chưa thực hiện\"",
      "Mã định danh SPDV, họ tên PLO \"cần xác nhận\"; 4.2 chưa có tên nhân sự; có vai trò Mobile 0,5 MM/HM trong khi phạm vi là web 2.0",
-     "Chưa ghi ngày lập phiếu, lãnh đạo chưa ký"
+     "Chưa ghi ngày lập phiếu"
     ]
    }
   },
@@ -545,7 +545,7 @@
      "MM VNPT AI không ghi, đăng ký 22,0 MM (Chatbot 12,0; OCR 10,0)",
      "4.3 đề xuất thêm GPU A30 nhưng RAM, CPU, ổ cứng, PoC, Production để trống; 4.4 chi phí license/API VNPT-AI chưa có giá trị",
      "3.2 tài liệu ghi tính năng \"sẵn sàng trên môi trường dev/test\" trong khi ra thị trường 06/2027",
-     "Chưa ghi ngày lập phiếu, lãnh đạo chưa ký"
+     "Chưa ghi ngày lập phiếu"
     ]
    }
   },
@@ -562,7 +562,7 @@
    "pb_dk": "1.0.1",
    "pb_p": "1.0.1",
    "pdm": "Chu Lê Long",
-   "gc": "Khớp; phần ký chưa điền",
+   "gc": "Khớp",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.2_Ho_so_so_v3.docx",
     "url": "",
@@ -591,7 +591,7 @@
      "4.2 không có PM, QA",
      "2.4 bảng đối thủ chỉ ghi \"chưa có\"; Khanmigo, MagicSchool nêu ở 2.2 (c) nhưng chưa đưa vào bảng",
      "4.3 PoC, Production dùng chung hạ tầng Dev/Test, chưa có cấu hình",
-     "Chưa ký, chưa ghi ngày lập phiếu"
+     "Chưa ghi ngày lập phiếu"
     ]
    }
   },
@@ -610,11 +610,11 @@
    "pdm": "Nguyễn Thành Nam",
    "gc": "Phạm vi cấp học khác đăng ký; ngưỡng KPI 80%/90% chưa thống nhất",
    "l2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.4_vnEdu_LMS.docx",
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.5_vnEdu_LMS.docx",
     "url": "",
-    "ngay": "13/12/2026",
+    "ngay": "12/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
+    "tt": "Đạt",
     "hm_p": 1,
     "mm_p": 24.0,
     "han_p": "01–10/2027 (PoC 09–12/2027)",
@@ -628,13 +628,11 @@
      "3.1 có O và 5 KR đủ 4 nhóm, có công thức, số đo gốc, ngưỡng dừng",
      "3.2 ngưỡng ≥80% trên ≥100 mẫu mỗi mô đun; PoC 20 cơ sở Tiểu học, THCS",
      "3.3 hình thức (1), doanh thu giữ được 6.467,7 triệu đồng khớp KR4",
-     "4.1 đủ GĐ1–GĐ4 theo từng mô đun (01–12/2027); 4.2 24,0 MM có tên người; 4.4 7,8 triệu đồng có cách tính; 4.5 có CCKT"
+     "4.1 đủ GĐ1–GĐ4 theo từng mô đun (01–12/2027); 4.2 24,0 MM có tên người; 4.4 7,8 triệu đồng có cách tính; 4.5 có CCKT",
+     "v1.5 đã chọn mức \"AI bổ trợ\", ghi người phụ trách từng KR, ghi nguồn điểm nghẽn \"Giả thuyết\", ngày lập 12/12/2026"
     ],
     "chua": [
-     "2.1 \"Mức độ ứng dụng AI hiện tại\" chưa chọn 1 trong 4 mức của mẫu",
-     "3.1 các KR chưa ghi người phụ trách",
-     "Phạm vi cấp học: phiếu làm Toán Tiểu học, THCS (lớp 1–9), sheet đăng ký ghi khung THPT",
-     "Chưa ký, chưa ghi ngày lập phiếu"
+     "Phạm vi cấp học: phiếu làm Toán Tiểu học, THCS (lớp 1–9), sheet đăng ký ghi khung THPT – cần đồng bộ sheet"
     ]
    }
   },
@@ -700,7 +698,7 @@
      "3.3 chọn hình thức (3) nhưng Thông tin gói cước ghi \"Không\" (thiếu tên gói, cách tính, giá)",
      "3.3 doanh thu 10 tỷ đồng là giá trị hợp đồng của 2 khách hàng, chưa tách phần do AI mang lại",
      "2.4 chỉ có 1 đối thủ (FPT); (b) nêu MISA, Viettel nhưng bảng chưa có",
-     "Chưa ký, chưa ghi ngày lập phiếu"
+     "Chưa ghi ngày lập phiếu"
     ]
    }
   },
@@ -746,7 +744,7 @@
      "3.3 chưa có giá dự kiến cụ thể",
      "4.1 bắt đầu 12/2026 (ngoài năm 2027); 4.3 thiếu môi trường Production",
      "2.5 BT1 ghi vừa tự xây dựng vừa hợp tác \"Công ty AI\", chưa rõ tên đối tác",
-     "Chưa ký, chưa ghi ngày lập phiếu"
+     "Chưa ghi ngày lập phiếu"
     ]
    }
   },
@@ -834,7 +832,7 @@
      "3.2 không có PoC (phiếu ghi \"chưa xác định điểm PoC\"), mẫu yêu cầu PoC có số khách hàng, người dùng, địa bàn",
      "3.3 chưa chọn rõ 1 trong 4 hình thức (ghi \"trọn gói/add-on\"); chưa có tên gói, giá dự kiến; doanh thu kỳ vọng 2027 chưa có (để sang 2028)",
      "2.2 (e) chưa nêu doanh thu có nguy cơ mất; lý do chọn sản phẩm thiếu quy mô khách hàng, doanh thu 2026",
-     "Chưa ký, chưa ghi ngày lập phiếu"
+     "Chưa ghi ngày lập phiếu"
     ]
    }
   },
@@ -882,7 +880,7 @@
      "KR1, KR2, KR4, KR5 chưa có số đo gốc (tính năng mới)",
      "4.2 có 3,2 MM nhân sự sẽ tuyển mới (BA, QA) ghi tên tạm \"Nguyễn Văn A/B\"",
      "4.3 cần GPU A100 80 GB và A30 24 GB cho Production nhưng 4.4 ghi không phát sinh chi phí: cần xác nhận nguồn GPU",
-     "Chưa ghi ngày lập phiếu, lãnh đạo chưa ký"
+     "Chưa ghi ngày lập phiếu"
     ]
    }
   },
@@ -930,7 +928,7 @@
      "3.3 chưa có giá gói add-on; KR3 chưa có doanh thu add-on",
      "Đợt 3 (GreenDoctor, GreenAudit, GreenCert) PoC 12/2027, không kịp kiểm định trước khi ra thị trường trong năm",
      "4.2 chưa có tên nhân sự; 4.3 RAM, CPU, ổ cứng và GPU Production còn \"cần bổ sung\", GPU dùng chung cụm AIMS 3.0",
-     "Chưa ghi ngày lập phiếu, lãnh đạo chưa ký"
+     "Chưa ghi ngày lập phiếu"
     ]
    }
   }
@@ -1030,9 +1028,9 @@
    "sp": "vnPortal",
    "nd": "Hoàn thiện phiếu",
    "dk": "",
-   "p": "Chưa điền tên PdM, lãnh đạo ở phần ký; mục CCKT còn chữ mẫu",
+   "p": "Mục CCKT còn chữ mẫu",
    "md": "Cần làm rõ",
-   "dn": "Bổ sung trước khi ký",
+   "dn": "Bổ sung",
    "lan": 1
   },
   {
@@ -1084,9 +1082,9 @@
    "sp": "VNPT VSR",
    "nd": "Hoàn thiện phiếu",
    "dk": "",
-   "p": "Chưa điền tên PdM, lãnh đạo ở phần ký; mục CCKT bỏ trống",
+   "p": "Mục CCKT bỏ trống",
    "md": "Cần làm rõ",
-   "dn": "Bổ sung trước khi ký",
+   "dn": "Bổ sung",
    "lan": 1
   },
   {
@@ -1149,7 +1147,7 @@
    "dk": "",
    "p": "Chưa ghi tên người lập phiếu, lãnh đạo",
    "md": "Cần làm rõ",
-   "dn": "Bổ sung trước khi ký",
+   "dn": "Bổ sung",
    "lan": 1
   },
   {
