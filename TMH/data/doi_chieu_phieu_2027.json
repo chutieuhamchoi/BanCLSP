@@ -63,12 +63,41 @@
    "pdm": "Vũ Huy Trung",
    "gc": "MM, phiên bản và chỉ tiêu kinh doanh khác đăng ký",
    "l2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.2_vnPortal.docx",
+    "url": "",
+    "ngay": "13/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 2,
+    "mm_p": 9.0,
+    "han_p": "06; 09/2027",
+    "pb_p": "v5",
+    "dat": [
+     "Có tên sản phẩm, loại Cốt lõi, đơn vị; lãnh đạo chỉ đạo có họ tên, chức vụ",
+     "2.1 có bảng 4 tính năng AI (2025, 2026), mức \"AI bổ trợ\", bảng kết quả TMH 2025, 2026",
+     "2.3 2 bài toán, điểm nghẽn có số ước tính (2–4 giờ/tin bài; 15–30 phút/lần tra cứu), đầu vào – xử lý – đầu ra, dữ liệu",
+     "2.4 nêu đối thủ quốc tế (Jetpack AI, Drupal AI, Sitecore, AEM)",
+     "2.5 hình thức theo từng bài toán, đối tác VNPT-AI",
+     "3.2 ngưỡng chất lượng trên ≥100 mẫu/câu; tài liệu URD, PRD/SRS, HDSD",
+     "3.3 hình thức (3) add-on, 2 gói (50% giá thuê cổng tỉnh, xã), cách bán, doanh thu 500 triệu đồng, ra thị trường 11/2027",
+     "4.1 đủ GĐ1–GĐ4 cho 2 bài toán; 4.5 \"Không\""
     ],
-    "dat": []
+    "chua": [
+     "Phiếu 2 bài toán, 9,0 MM VNPT-IT (4,0 + 5,0), hạn 06 và 09/2027; đăng ký 1 bài toán, 8,5 MM, hạn 10/2027: thống nhất",
+     "Phiên bản ghi v5, đăng ký 4.7",
+     "Line/PL/PLO chưa có PL, PLO; PdM chưa có điện thoại, email",
+     "2.1 mức sử dụng chỉ ghi \"thử nghiệm\", chưa có số đo, thời điểm; kết quả TMH ghi \"Đạt\" nhưng chưa nêu mức đạt so với ngưỡng",
+     "2.2 thiếu căn cứ (d) chính sách; (a), (b), (c) chung chung, chưa có số liệu, thời điểm; (e) chưa nêu khách hàng, doanh thu có nguy cơ mất",
+     "Lý do chọn sản phẩm còn chữ mẫu",
+     "2.4 đối thủ trong nước và giá \"đang khảo sát\"",
+     "3.1 O bị cắt dở câu; chỉ 2 KR (mẫu 3–5), đều nhóm Kinh doanh, thiếu KR Trải nghiệm; KR chưa có công thức, người phụ trách; dòng Nhóm KR, Cơ chế rà soát còn chữ mẫu",
+     "3.2 PoC chưa có số khách hàng, người dùng, địa bàn; chỉ tiêu 90% / 80% / +20% khác đăng ký (70% / 70% / +5%)",
+     "3.3 doanh thu 500 triệu đồng chưa có KR kinh doanh tương ứng; giá gói chưa có căn cứ",
+     "4.1 dòng tiêu đề bảng bị lặp; 4.2 bài toán 1 thiếu ô Khác nên lệch cột, chưa ghi tên người – MM",
+     "4.3 ghi \"Không phát sinh\" nhưng 4.4 nêu hạ tầng vector DB; 4.4 \"chưa có dự toán\"",
+     "Phiếu không ghi MM VNPT-AI (đăng ký 21,0 MM)",
+     "Chưa ghi ngày lập phiếu"
+    ]
    }
   },
   {
@@ -86,12 +115,39 @@
    "pdm": "Nguyễn Thái Sơn",
    "gc": "Thêm HM3 AI Agent chuyên ngành (6,0 MM, đến 12/2027)",
    "l2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    "file": "Phieu_dang_ky_TMH_VNPT_Data_Lakehouse_2027_Mau_moi.docx",
+    "url": "",
+    "ngay": "13/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 3,
+    "mm_p": 15.0,
+    "han_p": "06; 09; 12/2027",
+    "pb_p": "1.5",
+    "dat": [
+     "Đủ thông tin chung, loại Vệ tinh, phiên bản 1.5 khớp đăng ký; lãnh đạo chỉ đạo có họ tên, chức vụ",
+     "2.1 ghi rõ chưa ứng dụng AI, TMH các năm trước \"Chưa thực hiện\"",
+     "2.2 có đủ 5 dòng căn cứ (a)–(e); (a) ước tính 150–200 yêu cầu/tháng/khách hàng, 1–3 ngày/yêu cầu",
+     "2.3 mỗi bài toán có điểm nghẽn, đầu vào – xử lý – đầu ra, hướng xử lý và mức sẵn sàng dữ liệu",
+     "2.5 ghi hình thức theo từng bài toán, đối tác VNPT-AI, mô tả cách phát triển",
+     "3.1 có O, KR có công thức, đủ nhóm Trải nghiệm, Chất lượng AI, Kinh doanh, có ngưỡng dừng và cơ chế rà soát quý",
+     "3.2 ngưỡng đo trên ≥100 câu/kịch bản; tài liệu URD, PRD/SRS, HDSD",
+     "4.1 đủ GĐ1–GĐ4 cho 3 bài toán (06, 09, 12/2027); 4.2 tách theo bài toán và vai trò; 4.5 \"Không\""
     ],
-    "dat": []
+    "chua": [
+     "Phiếu 3 bài toán, 15,0 MM VNPT-IT; đăng ký 2 bài toán, 9,0 MM. Bài toán 3 \"AI Agent chuyên ngành\" (6,0 MM, 06–12/2027) chưa có trên sheet: bỏ hoặc đăng ký bổ sung",
+     "PdM chưa có điện thoại, email; mã định danh ghi tên sản phẩm",
+     "2.2 (a) là số ước tính, chưa có thời điểm đo; (b) đối thủ \"đang khảo sát\"; (d) chỉ dẫn kế hoạch của DGS, chưa có văn bản chỉ đạo; (e) chưa nêu khách hàng, doanh thu có nguy cơ mất",
+     "Lý do chọn sản phẩm chưa có quy mô khách hàng, doanh thu 2026",
+     "2.4 chưa có đối thủ cụ thể, mức độ triển khai, giá",
+     "3.1 có 12 KR (mẫu 3–5); KR chưa ghi người phụ trách; KR9–KR12 chưa có số đo gốc",
+     "3.2 PoC chưa có số khách hàng, người dùng, địa bàn",
+     "3.3 chưa chọn một hình thức (1)–(4), chưa có thông tin gói cước; doanh thu kỳ vọng ghi %, chưa quy ra triệu đồng",
+     "4.2 chưa ghi tên người – MM; 4.3 Dev/Test ghi \"0\", PoC \"-\", Production 2 GPU H100 nhưng 4.4 chưa có chi phí",
+     "4.4 token/API, fine-tune, GPU \"chưa có dự toán\"",
+     "Phiếu không ghi MM VNPT-AI (đăng ký 33,2 MM)",
+     "Chưa ghi ngày lập phiếu"
+    ]
    }
   },
   {
@@ -2230,6 +2286,69 @@
    "p": "Như đăng ký",
    "md": "Khớp",
    "dn": "Khớp",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Data Lakehouse",
+   "nd": "Số bài toán, MM VNPT-IT",
+   "dk": "2 bài toán, 9,0 MM (3,0 + 6,0)",
+   "p": "3 bài toán, 15,0 MM (thêm AI Agent chuyên ngành 6,0 MM, đến 12/2027)",
+   "md": "Lệch",
+   "dn": "Bỏ bài toán 3 hoặc đăng ký bổ sung",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Data Lakehouse",
+   "nd": "MM VNPT-AI",
+   "dk": "33,2 MM",
+   "p": "Không ghi",
+   "md": "Lệch",
+   "dn": "Bổ sung MM VNPT-AI vào phiếu",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Data Lakehouse",
+   "nd": "Chỉ tiêu",
+   "dk": "90% KH mới; 80% KH cũ; doanh thu AI +20%; chất lượng AI 70%",
+   "p": "Như đăng ký, thêm KR chất lượng ≥85%, ≤30 giây",
+   "md": "Khớp",
+   "dn": "Khớp",
+   "lan": 2
+  },
+  {
+   "sp": "vnPortal",
+   "nd": "Số bài toán, MM VNPT-IT",
+   "dk": "1 bài toán, 8,5 MM, 10/2027",
+   "p": "2 bài toán, 9,0 MM (4,0 + 5,0), 06 và 09/2027",
+   "md": "Lệch",
+   "dn": "Thống nhất số bài toán, MM, thời hạn",
+   "lan": 2
+  },
+  {
+   "sp": "vnPortal",
+   "nd": "Phiên bản",
+   "dk": "4.7",
+   "p": "v5",
+   "md": "Lệch",
+   "dn": "Xác nhận phiên bản áp dụng",
+   "lan": 2
+  },
+  {
+   "sp": "vnPortal",
+   "nd": "Chỉ tiêu",
+   "dk": "70% KH mới; 70% KH cũ; doanh thu AI +5%; chất lượng AI 70%",
+   "p": "90% KH mới; 80% KH cũ; doanh thu AI +20%; doanh thu 500 triệu đồng",
+   "md": "Lệch",
+   "dn": "Thống nhất chỉ tiêu giữa phiếu và sheet",
+   "lan": 2
+  },
+  {
+   "sp": "vnPortal",
+   "nd": "MM VNPT-AI",
+   "dk": "21,0 MM",
+   "p": "Không ghi",
+   "md": "Lệch",
+   "dn": "Bổ sung MM VNPT-AI vào phiếu",
    "lan": 2
   }
  ]
