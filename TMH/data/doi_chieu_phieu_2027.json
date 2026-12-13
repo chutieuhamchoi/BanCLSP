@@ -610,12 +610,32 @@
    "pdm": "Nguyễn Thành Nam",
    "gc": "Phạm vi cấp học khác đăng ký; ngưỡng KPI 80%/90% chưa thống nhất",
    "l2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.4_vnEdu_LMS.docx",
+    "url": "",
+    "ngay": "13/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 1,
+    "mm_p": 24.0,
+    "han_p": "01–10/2027 (PoC 09–12/2027)",
+    "pb_p": "2.0",
+    "dat": [
+     "Đủ thông tin chung: mã EDUAB1VITVIT009, Line/PL/PLO, PdM có điện thoại, email; có tên người lập và lãnh đạo đơn vị",
+     "2.1 nêu 2 tính năng AI (TMH 2025, 2026) và kết quả TMH các năm trước, có bài học rút ra",
+     "2.2 đủ căn cứ (a)–(e), có nguồn; (e) nguy cơ mất 6.467,7 triệu đồng/năm; khoảng 1.000 trường",
+     "2.3 1 bài toán gồm 2 mô đun, có điểm nghẽn, đầu vào – xử lý – đầu ra; 2.4 có 3 đối thủ",
+     "2.5 tự xây dựng, LLM mã nguồn mở + RAG trên khung Toán GDPT 2018",
+     "3.1 có O và 5 KR đủ 4 nhóm, có công thức, số đo gốc, ngưỡng dừng",
+     "3.2 ngưỡng ≥80% trên ≥100 mẫu mỗi mô đun; PoC 20 cơ sở Tiểu học, THCS",
+     "3.3 hình thức (1), doanh thu giữ được 6.467,7 triệu đồng khớp KR4",
+     "4.1 đủ GĐ1–GĐ4 theo từng mô đun (01–12/2027); 4.2 24,0 MM có tên người; 4.4 7,8 triệu đồng có cách tính; 4.5 có CCKT"
     ],
-    "dat": []
+    "chua": [
+     "2.1 \"Mức độ ứng dụng AI hiện tại\" chưa chọn 1 trong 4 mức của mẫu",
+     "3.1 các KR chưa ghi người phụ trách",
+     "Phạm vi cấp học: phiếu làm Toán Tiểu học, THCS (lớp 1–9), sheet đăng ký ghi khung THPT",
+     "Chưa ký, chưa ghi ngày lập phiếu"
+    ]
    }
   },
   {
@@ -2171,6 +2191,42 @@
    "sp": "VNPT eTicket",
    "nd": "Số bài toán, MM, thời gian",
    "dk": "1 bài toán, 3,5 MM, 01–03/2027",
+   "p": "Như đăng ký",
+   "md": "Khớp",
+   "dn": "Khớp",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu LMS",
+   "nd": "Phạm vi cấp học",
+   "dk": "Toán THPT (danh mục bài học, trợ lý tạo bài giảng, câu hỏi theo khung THPT)",
+   "p": "Toán Tiểu học, THCS (lớp 1–9)",
+   "md": "Lệch",
+   "dn": "Thống nhất phạm vi cấp học, sửa sheet hoặc phiếu",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu LMS",
+   "nd": "Thời gian",
+   "dk": "01–11/2027; PoC 11–12/2027",
+   "p": "01–10/2027; PoC 09–12/2027",
+   "md": "Lệch nhẹ",
+   "dn": "Thống nhất mốc PoC",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu LMS",
+   "nd": "Phiên bản",
+   "dk": "Trống",
+   "p": "2.0",
+   "md": "Lưu ý",
+   "dn": "Điền phiên bản trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu LMS",
+   "nd": "MM, chi phí khác, hạ tầng",
+   "dk": "24 MM; 7.800.000 đồng; 1×A100",
    "p": "Như đăng ký",
    "md": "Khớp",
    "dn": "Khớp",
