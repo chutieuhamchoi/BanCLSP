@@ -138,7 +138,7 @@ let HM = [], VB = {van_ban:[],dan_chieu:[]}, NAM = [], PH = null, DC = null;
 // Trang chỉ một năm (vd TMH2027 public): <html data-only="2027"> → ẩn tab, chỉ hiện năm đó
 const ONLY = +document.documentElement.dataset.only || 0;
 const phieuOf = sp => PH ? PH.phieu.filter(p=>p.sp===sp) : [];
-const tt2Cls = t => ({'Đạt':'s-done','Yêu cầu hoàn thiện':'s-warn','Chưa cập nhật mẫu v1.2':'p-red','Chưa có phiếu':'s-wait'}[t]||'s-wait');
+const tt2Cls = t => ({'Đạt':'s-done','Yêu cầu hoàn thiện':'s-warn','Chưa cập nhật mẫu v1.2':'p-red','Chưa có phiếu':'s-wait','Ngoài đăng ký':'s-plan'}[t]||'s-wait');
 const lan2Of = sp => { const P = phieuOf(sp); const x = P.find(p=>p.lan2&&p.lan2.file) || P.find(p=>p.lan2); return x ? x.lan2 : null; };
 const ttLan2 = sp => { const l = lan2Of(sp); return phieuOf(sp).length ? (l?l.tt:'Chưa cập nhật mẫu v1.2') : 'Chưa có phiếu'; };
 
@@ -204,7 +204,7 @@ function phieuSection(L){
    <div class="small muted" style="margin:6px 0">${esc(PH.ghi_chu)}</div>${PH.mau_v12?`<details class="small" style="margin:0 0 8px"><summary class="muted">Yêu cầu của Mẫu Phiếu v1.2</summary><div style="margin-top:4px">${esc(PH.mau_v12)}</div></details>`:''}
    <div class="tbl"><table class="pht"><colgroup><col style="width:26%"><col style="width:8%"><col style="width:33%"><col style="width:33%"></colgroup><thead><tr><th>Sản phẩm</th><th class="c">Số hạng mục</th><th>Phiếu lần 1 <span class="small muted">(đến 30/11)</span></th><th>Phiếu lần 2 <span class="small muted">(mẫu v1.2)</span></th></tr></thead><tbody>${rows}</tbody></table></div>
    ${ngoai.length?`<div class="sec" style="margin-top:10px"><b class="small">Phiếu chưa có trong danh sách đăng ký TMH 2027</b></div>
-   <div class="tbl"><table><thead><tr><th>Sản phẩm / nội dung</th><th>Đơn vị</th><th>File phiếu</th></tr></thead><tbody>${ngoai.map(p=>`<tr><td>${esc(p.ten)}</td><td>${esc(p.dv)}</td><td class="small">${fl([p])}</td></tr>`).join('')}</tbody></table></div>`:''}
+   <div class="tbl"><table><thead><tr><th>Sản phẩm / nội dung</th><th>Đơn vị</th><th>Phiếu lần 1</th><th>Phiếu lần 2 <span class="small muted">(mẫu v1.2)</span></th></tr></thead><tbody>${ngoai.map(p=>{const l=p.lan2;return `<tr><td>${esc(p.ten)}</td><td>${esc(p.dv)}</td><td class="small">${l&&l.file===p.file?'<span class="muted">–</span>':fl([p])}</td><td>${l?`<span class="pill ${tt2Cls(l.tt)}">${esc(l.tt)}</span><div class="small" style="margin-top:4px">${fl([l])}</div>${l.kq?`<div class="sub" style="color:var(--amber)">Kết quả đánh giá mẫu v1.2: ${esc(l.kq)} · chưa cộng vào tổng hợp</div>`:''}`:'<span class="muted">–</span>'}</td></tr>`;}).join('')}</tbody></table></div>`:''}
   </details>`;
 }
 function renderNam(nam, sub){
@@ -466,7 +466,7 @@ function drawDonViTH(){
 /* ---------- Đối chiếu phiếu 2027 ---------- */
 const DCF = {q:'',dv:'',kl:'',md:'',sp:'',lan:'',t2:'',nop:''};
 const NOP = ['Đã nộp phiếu lần 2','Đã nộp phiếu lần 1','Chưa nộp phiếu'];
-const nopOf = t => (t.l2&&t.l2.file&&t.l2.mau==='v1.2') ? NOP[0] : (t.kl==='Chưa có phiếu' ? NOP[2] : NOP[1]);
+const nopOf = t => t.kl==='Ngoài đăng ký' ? '' : (t.l2&&t.l2.file&&t.l2.mau==='v1.2') ? NOP[0] : (t.kl==='Chưa có phiếu' ? NOP[2] : NOP[1]);
 const klCls = k => ({'Khớp':'s-done','Lệch nhẹ':'s-warn','Lệch':'p-red','Chưa có phiếu':'s-wait','Ngoài đăng ký':'s-plan'}[k]||'s-wait');
 const mdCls = k => ({'Cần sửa':'p-red','Cần làm rõ':'s-warn','Lưu ý':'s-wait'}[k]||'s-wait');
 function renderDoiChieu(el){
@@ -484,7 +484,7 @@ function renderDoiChieu(el){
     <select id="dmd"><option value="">Mức độ: tất cả</option>${['Cần sửa','Cần làm rõ','Lưu ý'].map(v=>`<option>${v}</option>`).join('')}</select>
     <span class="cnt" id="dcnt"></span></div>
    <h2 style="margin-top:4px">Lần 2 – đánh giá phiếu theo Mẫu v1.2 <span class="small muted">(10/12/2026; đối chiếu link đăng ký gốc, tab TMH)</span></h2>
-   <div class="filters"><select id="dt2"><option value="">Trạng thái lần 2: tất cả</option>${['Đạt','Yêu cầu hoàn thiện','Chưa cập nhật mẫu v1.2'].map(v=>`<option>${v}</option>`).join('')}</select><span class="cnt" id="d2cnt"></span></div>
+   <div class="filters"><select id="dt2"><option value="">Trạng thái lần 2: tất cả</option>${['Đạt','Yêu cầu hoàn thiện','Chưa cập nhật mẫu v1.2','Ngoài đăng ký'].map(v=>`<option>${v}</option>`).join('')}</select><span class="cnt" id="d2cnt"></span></div>
    <div class="card tbl"><table class="l2t"><colgroup><col style="width:23%"><col style="width:36%"><col style="width:41%"></colgroup><thead><tr><th>Sản phẩm · phiếu lần 2</th><th>Điểm đạt</th><th>Điểm chưa đạt (đề nghị đơn vị sửa)</th></tr></thead><tbody id="d2t"></tbody></table></div>
    <h2>Lần 1 – tổng hợp theo sản phẩm <span class="small muted">(phiếu đến 30/11/2026; bấm vào dòng để xem chi tiết)</span></h2>
    <div class="card tbl"><table class="items"><thead><tr><th>Sản phẩm</th><th>Đơn vị</th><th>Kết luận</th><th class="c">Số HM<br><span class="small">ĐK / phiếu</span></th><th class="r">MM IT<br><span class="small">ĐK / phiếu</span></th><th>Hạn<br><span class="small">ĐK → phiếu</span></th><th>Phiên bản<br><span class="small">ĐK → phiếu</span></th><th>PdM (theo phiếu)</th><th>Ghi chú chính</th></tr></thead><tbody id="dtt"></tbody></table></div>
@@ -503,7 +503,7 @@ function drawDC(){
   $('#d2t').innerHTML = T3.length ? T3.map(t=>{const l=t.l2||{}; const mp=l.mm_p??t.mm_p, hp=l.hm_p??t.hm_p;
     const lk = l.file ? (l.url?`<a href="${esc(l.url)}" target="_blank" rel="noopener" title="${esc(l.file)}">📄 Mở phiếu</a>`:`<span title="${esc(l.file)}">📄 Phiếu (gửi trực tiếp)</span>`)+` <span class="sub" style="display:inline">${esc(l.ngay||'')} · ${esc(l.mau==='v1.2'?'mẫu v1.2':'mẫu cũ')}</span>` : '<span class="muted">Chưa có bản mới</span>';
     return `<tr><td><div><b>${esc(t.sp)}</b> <span class="chip">${esc(t.dv)}</span></div>
-    <div style="margin:5px 0"><span class="pill ${tt2Cls(l.tt)}">${esc(l.tt||'')}</span></div>
+    <div style="margin:5px 0"><span class="pill ${tt2Cls(l.tt)}">${esc(l.tt||'')}</span></div>${l.kq?`<div class="sub" style="color:var(--amber)">Kết quả đánh giá mẫu v1.2: ${esc(l.kq)} · chưa cộng vào tổng hợp</div>`:''}
     <div class="small">${lk}</div>
     <div class="sub">HM ĐK/phiếu: ${t.hm_dk} / ${hp!=null&&hp!==t.hm_dk?`<b>${hp}</b>`:(hp??'–')} · MM IT: ${fmt(t.mm_dk)} / ${mp==null?'–':(mp!==t.mm_dk?`<b>${fmt(mp)}</b>`:fmt(mp))}</div></td>
     <td class="small">${li(l.dat)}</td><td class="small">${li(l.chua)}</td></tr>`;}).join('') : '<tr><td colspan="3" class="empty">Không có sản phẩm phù hợp.</td></tr>';

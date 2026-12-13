@@ -855,7 +855,7 @@
     "url": "https://drive.google.com/file/d/1UG0_erX14f5vfGlzSgVm2hNGGG-ENx0Z/view",
     "ngay": "12/12/2026 (v7.2)",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
+    "tt": "Ngoài đăng ký",
     "hm_p": 2,
     "mm_p": 18.7,
     "han_p": "08; 10/2027",
@@ -881,7 +881,8 @@
      "4.2 có 3,2 MM nhân sự sẽ tuyển mới (BA, QA) ghi tên tạm \"Nguyễn Văn A/B\"",
      "4.3 cần GPU A100 80 GB và A30 24 GB cho Production nhưng 4.4 ghi không phát sinh chi phí: cần xác nhận nguồn GPU",
      "Chưa ghi ngày lập phiếu"
-    ]
+    ],
+    "kq": "Yêu cầu hoàn thiện"
    }
   },
   {
@@ -903,7 +904,7 @@
     "url": "https://drive.google.com/file/d/118XmAJXQHBACqnmHs0Ug4X2Rv_o54W0L/view",
     "ngay": "10/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
+    "tt": "Ngoài đăng ký",
     "hm_p": 7,
     "mm_p": 88.0,
     "han_p": "06; 09; 12/2027 (3 đợt)",
@@ -929,7 +930,8 @@
      "Đợt 3 (GreenDoctor, GreenAudit, GreenCert) PoC 12/2027, không kịp kiểm định trước khi ra thị trường trong năm",
      "4.2 chưa có tên nhân sự; 4.3 RAM, CPU, ổ cứng và GPU Production còn \"cần bổ sung\", GPU dùng chung cụm AIMS 3.0",
      "Chưa ghi ngày lập phiếu"
-    ]
+    ],
+    "kq": "Yêu cầu hoàn thiện"
    }
   }
  ],
