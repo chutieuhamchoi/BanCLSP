@@ -1,0 +1,62 @@
+# Đồng bộ trang TMH (thư mục TMH/) sang repo public chutieuhamchoi/TMH
+# mỗi khi có thay đổi trong TMH/ trên nhánh main.
+name: Dong bo trang TMH
+
+on:
+  push:
+    branches: [main]
+    paths: ['TMH/**']
+  workflow_dispatch:
+
+concurrency:
+  group: sync-tmh
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kiem tra token
+        env:
+          TOKEN: ${{ secrets.TMH_SYNC_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::error::Chua co secret TMH_SYNC_TOKEN trong repo BanCLSP (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+
+      - name: Lay BanCLSP
+        uses: actions/checkout@v4
+        with:
+          path: src
+
+      - name: Lay repo dich
+        uses: actions/checkout@v4
+        with:
+          repository: chutieuhamchoi/TMH
+          token: ${{ secrets.TMH_SYNC_TOKEN }}
+          path: dest
+
+      - name: Chep noi dung TMH
+        run: |
+          rsync -a --delete --exclude '.git' --exclude 'README.md' --exclude '.nojekyll' src/TMH/ dest/
+          touch dest/.nojekyll
+          # Bo lien ket tro ve trang quan ly chung (Bang Cong viec)
+          sed -i 's| · <a href="\.\./">Bảng Công việc</a>||' dest/index.html
+          if grep -q 'href="\.\./"' dest/index.html; then
+            echo "::error::index.html con lien ket ../ tro ve trang quan ly chung, can sua buoc loc trong workflow."
+            exit 1
+          fi
+
+      - name: Commit va day sang repo dich
+        working-directory: dest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Khong co thay doi."
+            exit 0
+          fi
+          git commit -m "Dong bo tu BanCLSP@${GITHUB_SHA::7}"
+          git push
