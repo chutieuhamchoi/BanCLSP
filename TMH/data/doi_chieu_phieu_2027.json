@@ -1,5 +1,5 @@
 {
- "cap_nhat": "12/12/2026",
+ "cap_nhat": "13/12/2026",
  "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2.",
  "tong_hop": [
   {
@@ -532,12 +532,35 @@
    "pdm": "Chu Lê Long",
    "gc": "Khớp; phần ký chưa điền",
    "l2": {
-    "mau": "Mẫu cũ",
-    "tt": "Chưa cập nhật mẫu v1.2",
-    "chua": [
-     "Phiếu vẫn theo mẫu cũ: thiếu 2.1 Hiện trạng AI, 2.2 căn cứ (a)–(e), 2.5 cách phát triển mô hình, 3.1 OKR, 3.3 Phương án kinh doanh"
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.2_Ho_so_so_v3.docx",
+    "url": "",
+    "ngay": "13/12/2026",
+    "mau": "v1.2",
+    "tt": "Yêu cầu hoàn thiện",
+    "hm_p": 1,
+    "mm_p": 18.0,
+    "han_p": "06–09/2027 (PoC 10–12/2027)",
+    "pb_p": "1.0.1",
+    "dat": [
+     "Đủ thông tin chung: mã EDUAB1VITVIT020, Line/PL/PLO, PdM có điện thoại, email; có tên người lập và lãnh đạo đơn vị",
+     "2.1 ghi đúng \"Chưa có AI\", TMH các năm trước \"Chưa thực hiện\"",
+     "2.2 đủ căn cứ (a)–(e), có nguồn; (e) nguy cơ giảm trên 3.600 triệu đồng; hơn 10.000 trường, doanh thu 10 tháng 2026 trên 30.000 triệu đồng",
+     "2.3 1 bài toán, điểm nghẽn ghi đúng \"Giả thuyết\", có nguồn",
+     "2.5 tự xây dựng, LLM mã nguồn mở trên GPU Công ty hỗ trợ, có mô tả cách làm",
+     "3.1 có O và 4 KR đủ 4 nhóm, có công thức, ngưỡng dừng",
+     "3.2 ngưỡng ≥90% trên ≥100 mẫu; PoC 50 cơ sở giáo dục 10–12/2027",
+     "3.3 hình thức (1), doanh thu giữ được 36.000 triệu đồng khớp KR3, có cách tính",
+     "4.2 18,0 MM có tên người; 4.4 7,8 triệu đồng có cách tính; số liệu khớp sheet đăng ký"
     ],
-    "dat": []
+    "chua": [
+     "3.1 các KR chưa ghi người phụ trách; dòng \"Nhóm KR\" và \"Cơ chế rà soát\" còn để nguyên chữ hướng dẫn của mẫu",
+     "3.1 KR1 số đo gốc để đến 10/2027 mới đo",
+     "4.1 chưa chia GĐ1 chuẩn bị (URD/SRS, bộ 100 mẫu) – GĐ2 – GĐ3 – GĐ4; chỉ có 1 dòng phát triển 06–09/2027",
+     "4.2 không có PM, QA",
+     "2.4 bảng đối thủ chỉ ghi \"chưa có\"; Khanmigo, MagicSchool nêu ở 2.2 (c) nhưng chưa đưa vào bảng",
+     "4.3 PoC, Production dùng chung hạ tầng Dev/Test, chưa có cấu hình",
+     "Chưa ký, chưa ghi ngày lập phiếu"
+    ]
    }
   },
   {
@@ -2065,6 +2088,24 @@
    "p": "Add-on IOC AI Agent, ban hành Q3/2027, chưa có giá",
    "md": "Lưu ý",
    "dn": "Điền cột gói cước trên sheet",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu Hss",
+   "nd": "Số bài toán, MM, thời gian, chi phí khác",
+   "dk": "1 bài toán, 18 MM, 06–09/2027, PoC 10–12/2027, 7.800.000 đồng",
+   "p": "Như đăng ký",
+   "md": "Khớp",
+   "dn": "Khớp",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu Hss",
+   "nd": "Chỉ tiêu",
+   "dk": "Chất lượng mô hình ≥90% trên 100 mẫu",
+   "p": "Thêm KR thời gian soạn giảm ≥30%, 50 cơ sở PoC, giữ doanh thu 36.000 triệu đồng",
+   "md": "Lưu ý",
+   "dn": "Bổ sung chỉ tiêu trên sheet cho đồng bộ",
    "lan": 2
   }
  ]
