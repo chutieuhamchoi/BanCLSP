@@ -135,6 +135,8 @@ const fold = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g,'').replac
 const fmt = v => v == null ? '–' : (Math.round(v*10)/10).toLocaleString('vi-VN');
 const uniq = a => [...new Set(a.filter(Boolean))].sort((x,y)=>x.localeCompare(y,'vi'));
 let HM = [], VB = {van_ban:[],dan_chieu:[]}, NAM = [], PH = null, DC = null;
+// Trang chỉ một năm (vd TMH2027 public): <html data-only="2027"> → ẩn tab, chỉ hiện năm đó
+const ONLY = +document.documentElement.dataset.only || 0;
 const phieuOf = sp => PH ? PH.phieu.filter(p=>p.sp===sp) : [];
 const tt2Cls = t => ({'Đạt':'s-done','Yêu cầu hoàn thiện':'s-warn','Chưa cập nhật mẫu v1.2':'p-red','Chưa có phiếu':'s-wait'}[t]||'s-wait');
 const lan2Of = sp => { const P = phieuOf(sp); const x = P.find(p=>p.lan2&&p.lan2.file) || P.find(p=>p.lan2); return x ? x.lan2 : null; };
@@ -155,6 +157,7 @@ function stats(list){
 
 /* ---------- Tabs ---------- */
 function renderTabs(cur){
+  if (ONLY){ $('#tabs').style.display='none'; return; }
   const t = [['tongquan','Tổng quan']].concat(NAM.map(n=>[String(n.nam), `Năm ${n.nam}<small>${n.trang_thai}</small>`])).concat([['vanban','Văn bản']]);
   $('#tabs').innerHTML = t.map(([k,l])=>`<a href="#${k}" class="${k===cur?'on':''}">${l}</a>`).join('');
 }
@@ -241,15 +244,15 @@ function renderNam(nam, sub){
      <button class="btn" id="bx">Mở/đóng tất cả</button><span class="cnt" id="cnt"></span>
    </div>
    <div id="groups"></div>
-   <h2>Văn bản năm ${nam} <span class="small muted">(<a href="#vanban" onclick="VBF.tm='${nam===2027?'':nam}'">xem đầy đủ</a>)</span></h2>
-   <div id="yvb"></div>`;
+   ${ONLY?'':`<h2>Văn bản năm ${nam} <span class="small muted">(<a href="#vanban" onclick="VBF.tm='${nam===2027?'':nam}'">xem đầy đủ</a>)</span></h2>
+   <div id="yvb"></div>`}`;
   Object.keys(F).forEach(k=>F[k]='');
   if (PRESET_SP){ const o=[...$('#fsp').options].find(o=>o.value===PRESET_SP || PRESET_SP.includes(o.value) || o.value.includes(PRESET_SP.split(' / ')[0])); if(o){$('#fsp').value=o.value;F.sp=o.value;} PRESET_SP=''; }
   [['fq','q'],['fdv','dv'],['fsp','sp'],['fpv','pv'],['floai','loai'],['ftt','tt'],['fph','ph']].forEach(([id,k])=>{const el=$('#'+id); if(el) el.addEventListener('input',()=>{F[k]=el.value; drawGroups(nam);});});
   $('#bx').onclick = () => { const ds=[...document.querySelectorAll('#groups details')]; const open=!ds.every(d=>d.open); ds.forEach(d=>d.open=open); };
   drawGroups(nam);
   const vb = VB.van_ban.filter(v=>v.tm===String(nam) && !v.stt.includes('.'));
-  $('#yvb').innerHTML = vb.length ? `<div class="card tbl"><table><thead><tr><th>Ngày</th><th>Số văn bản</th><th>Trích yếu</th><th>Ban hành</th></tr></thead><tbody>${vb.map(v=>`<tr><td class="r">${v.ngay}</td><td class="so">${esc(v.so)}</td><td>${esc(v.ty)}</td><td class="small">${esc(v.bh)}</td></tr>`).join('')}</tbody></table></div>`
+  if ($('#yvb')) $('#yvb').innerHTML = vb.length ? `<div class="card tbl"><table><thead><tr><th>Ngày</th><th>Số văn bản</th><th>Trích yếu</th><th>Ban hành</th></tr></thead><tbody>${vb.map(v=>`<tr><td class="r">${v.ngay}</td><td class="so">${esc(v.so)}</td><td>${esc(v.ty)}</td><td class="small">${esc(v.bh)}</td></tr>`).join('')}</tbody></table></div>`
     : `<div class="card empty">Chưa có văn bản năm ${nam} trong danh mục.</div>`;
 }
 function drawGroups(nam){
@@ -548,8 +551,9 @@ function drawVB(){
 
 /* ---------- Router ---------- */
 function route(){
-  let h = decodeURIComponent(location.hash.slice(1)) || 'tongquan';
+  let h = decodeURIComponent(location.hash.slice(1)) || (ONLY ? String(ONLY) : 'tongquan');
   if (h==='doichieu') h = '2027/doichieu';
+  if (ONLY && h.split('/')[0]!==String(ONLY)) h = String(ONLY);
   const [h0, sub] = h.split('/');
   const nam = NAM.find(n=>String(n.nam)===h0);
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));
@@ -560,7 +564,7 @@ function route(){
   window.scrollTo(0,0);
 }
 Promise.all([...['data/nam.json','data/hang_muc.json','data/van_ban.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>r.json())), fetch('data/phieu.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null), fetch('data/doi_chieu_phieu_2027.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)])
- .then(([n,h,v,p,d])=>{NAM=n;HM=h;VB=v;PH=p;DC=d;window.addEventListener('hashchange',route);route();})
+ .then(([n,h,v,p,d])=>{NAM=n;HM=h;VB=v;PH=p;DC=d;if(ONLY){NAM=NAM.filter(x=>x.nam===ONLY);HM=HM.filter(x=>x.nam===ONLY);VB={van_ban:VB.van_ban.filter(x=>x.tm===String(ONLY)),dan_chieu:[]};}window.addEventListener('hashchange',route);route();})
  .catch(()=>{$('#main').innerHTML='<div class="card empty">Không tải được dữ liệu. Vui lòng tải lại trang.</div>';});
 </script>
 </body>

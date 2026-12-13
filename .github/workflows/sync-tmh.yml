@@ -43,6 +43,18 @@ jobs:
           touch dest/.nojekyll
           # Bo lien ket tro ve trang quan ly chung (Bang Cong viec)
           sed -i 's| · <a href="\.\./">Bảng Công việc</a>||' dest/index.html
+          # Chi giu nam 2027: an tab, bo du lieu 2025/2026 va van ban
+          sed -i 's|<html lang="vi">|<html lang="vi" data-only="2027">|' dest/index.html
+          grep -q 'data-only="2027"' dest/index.html || { echo "::error::Khong gan duoc data-only=2027 vao index.html"; exit 1; }
+          python3 - <<'PY'
+          import json
+          def rw(p, f):
+              d = json.load(open(p, encoding='utf-8'))
+              json.dump(f(d), open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          rw('dest/data/nam.json', lambda d: [x for x in d if x['nam'] == 2027])
+          rw('dest/data/hang_muc.json', lambda d: [x for x in d if x['nam'] == 2027])
+          rw('dest/data/van_ban.json', lambda d: {'van_ban': [x for x in d['van_ban'] if x.get('tm') == '2027'], 'dan_chieu': []})
+          PY
           if grep -q 'href="\.\./"' dest/index.html; then
             echo "::error::index.html con lien ket ../ tro ve trang quan ly chung, can sua buoc loc trong workflow."
             exit 1
