@@ -18,7 +18,7 @@
    "gc": "Phiếu thêm HM Trợ lý hỏi đáp số liệu (trùng nội dung Data Lakehouse, VSR); MM 9,0 so với 4,0",
    "l2": {
     "file": "Phieu_dang_ky_TMH_VNPT_IOC_2027_v1.2_fn.docx",
-    "url": "",
+    "url": "phieu/2027/DGS/Phieu_dang_ky_TMH_VNPT_IOC_2027_v1.2_fn.docx",
     "ngay": "12/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
@@ -64,7 +64,7 @@
    "gc": "MM, phiên bản và chỉ tiêu kinh doanh khác đăng ký",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.2_vnPortal.docx",
-    "url": "",
+    "url": "phieu/2027/DGS/Phieu_dang_ky_TMH_SPDV_2027_v1.2_vnPortal.docx",
     "ngay": "13/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
@@ -116,7 +116,7 @@
    "gc": "Thêm HM3 AI Agent chuyên ngành (6,0 MM, đến 12/2027)",
    "l2": {
     "file": "Phieu_dang_ky_TMH_VNPT_Data_Lakehouse_2027_Mau_moi.docx",
-    "url": "",
+    "url": "phieu/2027/DGS/Phieu_dang_ky_TMH_VNPT_Data_Lakehouse_2027_Mau_moi.docx",
     "ngay": "13/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
@@ -166,7 +166,7 @@
    "gc": "Phiên bản 2.0 so với 2.2; dùng VNPT-AI nhưng đăng ký 0 MM AI; thiếu chỉ tiêu kinh doanh",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.4_VNPT_VSR.docx",
-    "url": "",
+    "url": "phieu/2027/DGS/Phieu_dang_ky_TMH_SPDV_2027_v1.4_VNPT_VSR.docx",
     "ngay": "12/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
@@ -340,7 +340,7 @@
    "gc": "Thiếu HM Chatbot AI trên QTDV cho nhân viên VNPT (2,8 MM IT, 12 MM AI)",
    "l2": {
     "file": "Phieu_dang_ky_TMH_2027_VNPT_Invoice_v1.2.docx",
-    "url": "",
+    "url": "phieu/2027/SI/Phieu_dang_ky_TMH_2027_VNPT_Invoice_v1.2.docx",
     "ngay": "13/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
@@ -386,7 +386,7 @@
    "gc": "Khớp; phiếu chưa ghi số phiên bản",
    "l2": {
     "file": "Phieu_dang_ky_TMH_2027_VNPT_eTicket_v1.2.docx",
-    "url": "",
+    "url": "phieu/2027/SI/Phieu_dang_ky_TMH_2027_VNPT_eTicket_v1.2.docx",
     "ngay": "13/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
@@ -621,7 +621,7 @@
    "gc": "Khớp",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.2_Ho_so_so_v3_(2).docx",
-    "url": "",
+    "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_v1.2_Ho_so_so_v3_%282%29.docx",
     "ngay": "13/12/2026 (bản v3 sửa)",
     "mau": "v1.2",
     "tt": "Đạt",
@@ -662,7 +662,7 @@
    "gc": "Phạm vi cấp học khác đăng ký; ngưỡng KPI 80%/90% chưa thống nhất",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.5_vnEdu_LMS.docx",
-    "url": "",
+    "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_v1.5_vnEdu_LMS.docx",
     "ngay": "12/12/2026",
     "mau": "v1.2",
     "tt": "Đạt",
@@ -703,7 +703,7 @@
    "gc": "Hạn 09/2027 so với 06/2027; HM1 không phải AI; file PDF lỗi phông",
    "l2": {
     "file": "Phieu_dang_ky_TMH_2027_SmartIR.docx",
-    "url": "",
+    "url": "phieu/2027/ATTT/Phieu_dang_ky_TMH_2027_SmartIR.docx",
     "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
@@ -752,7 +752,7 @@
    "gc": "HM2 chưa ghi thời gian bắt đầu, hoàn thành",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_DGCB_v2.1.docx",
-    "url": "",
+    "url": "phieu/2027/DAS/Phieu_dang_ky_TMH_SPDV_2027_VNPT_DGCB_v2.1.docx",
     "ngay": "12/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
@@ -795,7 +795,7 @@
    "gc": "Số liệu khớp; còn nhiều mục 'Cần bổ sung'; HM2 cần đối tác ngoài, chưa có chi phí",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_iOffice_v2.1.docx",
-    "url": "",
+    "url": "phieu/2027/DAS/Phieu_dang_ky_TMH_SPDV_2027_VNPT_iOffice_v2.1.docx",
     "ngay": "12/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
@@ -841,7 +841,7 @@
    "gc": "Số liệu khớp; chi phí license TEFLI chưa ghi; phần kế hoạch chép từ iOffice",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_ECABINET_2027_v2.1.docx",
-    "url": "",
+    "url": "phieu/2027/DAS/Phieu_dang_ky_TMH_SPDV_ECABINET_2027_v2.1.docx",
     "ngay": "10/12/2026",
     "mau": "v1.2",
     "tt": "Đạt",
