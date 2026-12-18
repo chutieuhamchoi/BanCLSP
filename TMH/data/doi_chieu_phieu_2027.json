@@ -43,8 +43,7 @@
      "3.1 KR3 chưa có số đo gốc cụ thể (triệu đồng); KR2 70% khách hàng chưa có số đo gốc",
      "3.3 doanh thu kỳ vọng 2027 ghi \"tăng 10%\", chưa quy ra triệu đồng; chưa có giá gói",
      "4.4 chi phí token/API, fine-tune \"chưa có dự toán\"",
-     "Phiếu không ghi MM VNPT-AI (đăng ký 29,0 MM)",
-     "Chưa ghi ngày lập phiếu"
+     "Phiếu không ghi MM VNPT-AI (đăng ký 29,0 MM)"
     ]
    }
   },
@@ -95,8 +94,7 @@
      "3.3 doanh thu 500 triệu đồng chưa có KR kinh doanh tương ứng; giá gói chưa có căn cứ",
      "4.1 dòng tiêu đề bảng bị lặp; 4.2 bài toán 1 thiếu ô Khác nên lệch cột, chưa ghi tên người – MM",
      "4.3 ghi \"Không phát sinh\" nhưng 4.4 nêu hạ tầng vector DB; 4.4 \"chưa có dự toán\"",
-     "Phiếu không ghi MM VNPT-AI (đăng ký 21,0 MM)",
-     "Chưa ghi ngày lập phiếu"
+     "Phiếu không ghi MM VNPT-AI (đăng ký 21,0 MM)"
     ]
    }
   },
@@ -145,8 +143,7 @@
      "3.3 chưa chọn một hình thức (1)–(4), chưa có thông tin gói cước; doanh thu kỳ vọng ghi %, chưa quy ra triệu đồng",
      "4.2 chưa ghi tên người – MM; 4.3 Dev/Test ghi \"0\", PoC \"-\", Production 2 GPU H100 nhưng 4.4 chưa có chi phí",
      "4.4 token/API, fine-tune, GPU \"chưa có dự toán\"",
-     "Phiếu không ghi MM VNPT-AI (đăng ký 33,2 MM)",
-     "Chưa ghi ngày lập phiếu"
+     "Phiếu không ghi MM VNPT-AI (đăng ký 33,2 MM)"
     ]
    }
   },
@@ -192,7 +189,6 @@
      "3.2 PoC chưa xác định khách hàng, số người dùng, địa bàn",
      "3.3 chưa chọn 1 trong 4 hình thức, chưa có giá, doanh thu 2027 \"chưa xác định\"",
      "4.2 chưa ghi tên người; 4.4 chi phí token/API, GPU \"chưa có dự toán\"",
-     "Chưa ghi ngày lập phiếu",
      "Bài toán hỏi đáp số liệu bằng tiếng Việt (Text-to-SQL) trùng hướng với Data Lakehouse và IOC cùng DGS, cần làm rõ phần dùng chung"
     ]
    }
@@ -238,8 +234,7 @@
      "KR ghi người phụ trách theo vai trò, chưa có họ tên; KR3 doanh thu còn trong ngoặc; số đo gốc KR1 (~180 giây) khác bảng chi tiết (~120 giây)",
      "3.3 chưa chọn 1 trong 4 hình thức, thiếu giá gói và thời điểm ban hành",
      "4.2 chỉ 1 dòng 36 MM, chưa tách theo 4 UC",
-     "4.3 ghi GPU 24/48/80 GB trong khi phương án nói chạy CPU",
-     "Chưa ghi ngày lập phiếu"
+     "4.3 ghi GPU 24/48/80 GB trong khi phương án nói chạy CPU"
     ]
    }
   },
@@ -279,7 +274,7 @@
     "chua": [
      "Mã định danh \"G061\" khác định dạng Danh mục SPDV, cần xác nhận",
      "Số đo gốc KR1, KR2 hẹn đo 12/2026",
-     "Chưa ghi tên người lập và ngày lập phiếu"
+     "Chưa ghi tên người lập phiếu"
     ]
    }
   },
@@ -319,8 +314,7 @@
     "chua": [
      "4.1 thiếu GĐ4 trong bảng, việc 05–08/2027 để ngoài kế hoạch",
      "4.2 tổng 9,2 MM chưa gồm khoảng 3,8 MM của việc 05–08/2027",
-     "KR4 chưa có số đo gốc",
-     "Chưa ghi ngày lập phiếu"
+     "KR4 chưa có số đo gốc"
     ]
    }
   },
@@ -368,8 +362,7 @@
      "Phiên bản ghi 8.2, sheet đăng ký ghi 1.0: cần thống nhất",
      "3.1 chưa có KR Trải nghiệm (bắt buộc); KR1 hạ từ ≥2.000 xuống ≥1.000 phiên/tháng",
      "3.2 PoC chỉ ghi \"với TT HTKH, TT KHDN – Ban SP VinaPhone\", chưa có số khách hàng, người dùng, địa bàn",
-     "4.2 Dev, Mobile ghi \"Dev pool\", chưa có tên",
-     "Chưa ghi ngày lập phiếu (chỉ ghi tháng 12/2026)"
+     "4.2 Dev, Mobile ghi \"Dev pool\", chưa có tên"
     ]
    }
   },
@@ -414,8 +407,7 @@
     "chua": [
      "3.2 chưa có PoC (số khách hàng, người dùng, địa bàn)",
      "2.2 (d) ghi \"Chưa có văn bản chính thức\"",
-     "4.2 Dev Mobile ghi \"Dev pool\", QC chưa có tên",
-     "Chưa ghi ngày lập phiếu (chỉ ghi tháng 12/2026)"
+     "4.2 Dev Mobile ghi \"Dev pool\", QC chưa có tên"
     ]
    }
   },
@@ -462,8 +454,7 @@
      "KR5 (2) phát hiện sai thẩm quyền ký ≥70%, đăng ký 100% (đơn vị giải trình, đề nghị cập nhật)",
      "Mốc: ra thị trường 06; 06; 07/2027, đăng ký hoàn thành 05; 07; 09/2027",
      "2.1 ghi 2 hạng mục TMH 2026 \"chưa hoàn thành\", trong khi theo dõi TMH 2026 ghi cả 2 đã Hoàn thành 08/2026: cần đối soát",
-     "MM VNPT AI chưa xác nhận (đăng ký 51,6 MM)",
-     "Chưa ghi ngày lập phiếu"
+     "MM VNPT AI chưa xác nhận (đăng ký 51,6 MM)"
     ]
    }
   },
@@ -578,7 +569,7 @@
    "pb_dk": "3.0.0",
    "pb_p": "3.0.0",
    "pdm": "Võ Quốc Trung",
-   "gc": "Khớp HM, MM IT (8,5 + 5,5), hạn, phiên bản; phiếu không ghi MM VNPT-AI; chi phí license/API chưa có giá trị; ngày lập để trống",
+   "gc": "Khớp HM, MM IT (8,5 + 5,5), hạn, phiên bản; phiếu không ghi MM VNPT-AI; chi phí license/API chưa có giá trị",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_AIMS_261208.docx",
     "url": "https://drive.google.com/file/d/1SwKcsBI8TrEe-y82YVg6tCEg5-NW_iEz/view",
@@ -608,8 +599,7 @@
      "3.3 chưa có đơn giá theo câu hỏi, theo giao dịch OCR; KR3 chưa có doanh thu mục tiêu",
      "MM VNPT AI không ghi, đăng ký 22,0 MM (Chatbot 12,0; OCR 10,0)",
      "4.3 đề xuất thêm GPU A30 nhưng RAM, CPU, ổ cứng, PoC, Production để trống; 4.4 chi phí license/API VNPT-AI chưa có giá trị",
-     "3.2 tài liệu ghi tính năng \"sẵn sàng trên môi trường dev/test\" trong khi ra thị trường 06/2027",
-     "Chưa ghi ngày lập phiếu"
+     "3.2 tài liệu ghi tính năng \"sẵn sàng trên môi trường dev/test\" trong khi ra thị trường 06/2027"
     ]
    }
   },
@@ -739,8 +729,7 @@
      "3.1 KR3 tăng ≥10% doanh thu là hiệu quả gián tiếp, chưa nêu cách tách phần đóng góp của TMH",
      "4.1 bài toán 1 chỉ có GĐ1–GĐ2; bài toán 2 GĐ2, GĐ3 thiếu ngày bắt đầu, chưa có GĐ4",
      "4.2 chưa tách MM theo bài toán; bảng thiếu cột (chỉ 4 giá trị cho 6 vai trò); PM/BA/Test gộp một người",
-     "4.3 chưa có cấu hình Dev/Test, PoC, Production (chỉ ghi dùng hạ tầng hiện có)",
-     "Chưa ghi ngày lập phiếu"
+     "4.3 chưa có cấu hình Dev/Test, PoC, Production (chỉ ghi dùng hạ tầng hiện có)"
     ]
    }
   },
@@ -782,8 +771,7 @@
      "3.1 có 7 KR (mẫu 3–5); KR1, KR2, KR5 chưa có công thức; số đo gốc chưa ghi ngày đo; KR3 công thức chia sai mẫu số",
      "3.3 chọn hình thức (3) nhưng Thông tin gói cước ghi \"Không\" (thiếu tên gói, cách tính, giá)",
      "3.3 doanh thu 10 tỷ đồng là giá trị hợp đồng của 2 khách hàng, chưa tách phần do AI mang lại",
-     "2.4 chỉ có 1 đối thủ (FPT); (b) nêu MISA, Viettel nhưng bảng chưa có",
-     "Chưa ghi ngày lập phiếu"
+     "2.4 chỉ có 1 đối thủ (FPT); (b) nêu MISA, Viettel nhưng bảng chưa có"
     ]
    }
   },
@@ -828,8 +816,7 @@
      "3.2 ngưỡng ≥70% (BT1, BT2) lệch với 4.1 ghi ≥90%; PoC chưa ghi số người dùng",
      "3.3 chưa có giá dự kiến cụ thể",
      "4.1 bắt đầu 12/2026 (ngoài năm 2027); 4.3 thiếu môi trường Production",
-     "2.5 BT1 ghi vừa tự xây dựng vừa hợp tác \"Công ty AI\", chưa rõ tên đối tác",
-     "Chưa ghi ngày lập phiếu"
+     "2.5 BT1 ghi vừa tự xây dựng vừa hợp tác \"Công ty AI\", chưa rõ tên đối tác"
     ]
    }
   },
@@ -916,8 +903,7 @@
      "3.1 KR3, KR4 là dạng \"hoàn thành\" (kiểm thử, thủ tục gói cước), KR Kinh doanh chưa có chỉ tiêu doanh thu hoặc khách hàng",
      "3.2 không có PoC (phiếu ghi \"chưa xác định điểm PoC\"), mẫu yêu cầu PoC có số khách hàng, người dùng, địa bàn",
      "3.3 chưa chọn rõ 1 trong 4 hình thức (ghi \"trọn gói/add-on\"); chưa có tên gói, giá dự kiến; doanh thu kỳ vọng 2027 chưa có (để sang 2028)",
-     "2.2 (e) chưa nêu doanh thu có nguy cơ mất; lý do chọn sản phẩm thiếu quy mô khách hàng, doanh thu 2026",
-     "Chưa ghi ngày lập phiếu"
+     "2.2 (e) chưa nêu doanh thu có nguy cơ mất; lý do chọn sản phẩm thiếu quy mô khách hàng, doanh thu 2026"
     ]
    }
   },
@@ -964,8 +950,7 @@
      "3.3 gói \"Chống giả thông minh\" chưa có giá; KR3 chưa có doanh thu mục tiêu",
      "KR1, KR2, KR4, KR5 chưa có số đo gốc (tính năng mới)",
      "4.2 có 3,2 MM nhân sự sẽ tuyển mới (BA, QA) ghi tên tạm \"Nguyễn Văn A/B\"",
-     "4.3 cần GPU A100 80 GB và A30 24 GB cho Production nhưng 4.4 ghi không phát sinh chi phí: cần xác nhận nguồn GPU",
-     "Chưa ghi ngày lập phiếu"
+     "4.3 cần GPU A100 80 GB và A30 24 GB cho Production nhưng 4.4 ghi không phát sinh chi phí: cần xác nhận nguồn GPU"
     ],
     "kq": "Yêu cầu hoàn thiện"
    }
@@ -1013,8 +998,7 @@
      "KR2 xếp nhóm \"Sử dụng\" nhưng đo thời gian; chưa có KR đo mức sử dụng thực tế",
      "3.3 chưa có giá gói add-on; KR3 chưa có doanh thu add-on",
      "Đợt 3 (GreenDoctor, GreenAudit, GreenCert) PoC 12/2027, không kịp kiểm định trước khi ra thị trường trong năm",
-     "4.2 chưa có tên nhân sự; 4.3 RAM, CPU, ổ cứng và GPU Production còn \"cần bổ sung\", GPU dùng chung cụm AIMS 3.0",
-     "Chưa ghi ngày lập phiếu"
+     "4.2 chưa có tên nhân sự; 4.3 RAM, CPU, ổ cứng và GPU Production còn \"cần bổ sung\", GPU dùng chung cụm AIMS 3.0"
     ],
     "kq": "Yêu cầu hoàn thiện"
    }
@@ -1424,15 +1408,6 @@
    "p": "Giữ như đăng ký, thêm: ≥50% cán bộ dùng hằng tuần; OCR trường đúng ≥95%, chuyển xác nhận ≤20%, giảm ≥50% thời gian (đề xuất); có ngưỡng dừng",
    "md": "Lưu ý",
    "dn": "Các ngưỡng ghi \"đề xuất\" chốt sau chạy thử 03/2027",
-   "lan": 1
-  },
-  {
-   "sp": "VNPT AIMS",
-   "nd": "Hành chính",
-   "dk": "–",
-   "p": "Ngày lập phiếu để trống",
-   "md": "Cần sửa",
-   "dn": "Đơn vị điền ngày lập",
    "lan": 1
   },
   {

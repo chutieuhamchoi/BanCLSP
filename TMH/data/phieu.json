@@ -22,7 +22,7 @@
     "ngay": "12/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 12/12/2026; phiếu chưa ghi ngày lập."
+    "gc": "Ông chủ gửi ngày 12/12/2026."
    }
   },
   {
@@ -38,7 +38,7 @@
     "ngay": "13/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 13/12/2026; phiếu chưa ghi ngày lập."
+    "gc": "Ông chủ gửi ngày 13/12/2026."
    }
   },
   {
@@ -54,7 +54,7 @@
     "ngay": "13/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 13/12/2026; phiếu chưa ghi ngày lập."
+    "gc": "Ông chủ gửi ngày 13/12/2026."
    }
   },
   {
@@ -70,7 +70,7 @@
     "ngay": "12/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 12/12/2026; phiếu chưa ghi ngày lập."
+    "gc": "Ông chủ gửi ngày 12/12/2026."
    }
   },
   {
@@ -132,7 +132,7 @@
     "ngay": "15/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Phiếu chưa ghi ngày lập (chỉ ghi tháng 12). Vẫn thiếu bài toán Chatbot AI trên QTDV (2,8 MM IT, 12 MM AI)."
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Vẫn thiếu bài toán Chatbot AI trên QTDV (2,8 MM IT, 12 MM AI)."
    }
   },
   {
@@ -149,7 +149,7 @@
     "ngay": "15/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Phiếu chưa ghi ngày lập (chỉ ghi tháng 12). Đã sửa phần lớn; còn thiếu PoC."
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Đã sửa phần lớn; còn thiếu PoC."
    }
   },
   {
@@ -165,7 +165,7 @@
     "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Bản v1.4 ngày 14/12; MM VNPT-IT 19,2 so với đăng ký 8,7; phiếu chưa ghi ngày lập."
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Bản v1.4 ngày 14/12; MM VNPT-IT 19,2 so với đăng ký 8,7."
    }
   },
   {
@@ -213,7 +213,7 @@
     "ngay": "12/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 12/12/2026; phiếu chưa ghi ngày lập."
+    "gc": "Ông chủ gửi ngày 12/12/2026."
    }
   },
   {
@@ -261,7 +261,7 @@
     "ngay": "12/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 12/12/2026; phiếu chưa ghi ngày lập."
+    "gc": "Ông chủ gửi ngày 12/12/2026."
    }
   },
   {
@@ -278,7 +278,7 @@
     "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 14/12/2026 (bản Word); phiếu chưa ghi ngày lập."
+    "gc": "Ông chủ gửi ngày 14/12/2026 (bản Word)."
    }
   },
   {
@@ -287,7 +287,7 @@
    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_AIMS.docx",
    "url": "https://drive.google.com/file/d/1rXvVIXcp17C6UWgnfW715bWG8zUbBXAO/view",
    "ngay": "30/11/2026",
-   "gc": "Nhận trực tiếp ngày 30/11/2026, đã lưu vào thư mục Drive \"Phiếu đề xuất Đơn vị\". Ngày lập trên phiếu còn để trống.",
+   "gc": "Nhận trực tiếp ngày 30/11/2026, đã lưu vào thư mục Drive \"Phiếu đề xuất Đơn vị\".",
    "tt1": "Có phiếu",
    "lan2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_AIMS_261208.docx",
