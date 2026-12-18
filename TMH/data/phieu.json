@@ -1,5 +1,5 @@
 {
- "cap_nhat": "14/12/2026",
+ "cap_nhat": "18/12/2026",
  "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: đánh giá ngày 10/12/2026 theo Mẫu Phiếu đăng ký TMH SPDV 2027 v1.2 (Đạt / Yêu cầu hoàn thiện / Chưa cập nhật mẫu v1.2). Bản mới nhất lấy từ thư mục Drive của từng đơn vị.",
  "thu_muc": {
   "MDS": "https://drive.google.com/drive/folders/1SiXUtW5SpRvDJb_y3NV7pZGyGhztN1lp",
@@ -127,12 +127,12 @@
    "gc": "Phiếu chung Line Hóa đơn điện tử: có 3/4 hạng mục Invoice (hạng mục 1–3) và hạng mục eTicket (hạng mục 4). Chưa có hạng mục \"Tích hợp Chatbot AI trên QTDV để hướng dẫn thao tác cho nhân viên VNPT\" (IT 2,8 MM; AI 12,0 MM).",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_2027_VNPT_Invoice_v1.2.docx",
-    "url": "phieu/2027/SI/Phieu_dang_ky_TMH_2027_VNPT_Invoice_v1.2.docx",
-    "ngay": "13/12/2026",
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_Invoice_v1.2_15_12.docx",
+    "url": "phieu/2027/SI/Phieu_dang_ky_TMH_2027_VNPT_Invoice_v1.2_15_12.docx",
+    "ngay": "15/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 13/12/2026; phiếu chưa ghi ngày lập. Vẫn thiếu bài toán Chatbot AI trên QTDV (2,8 MM IT, 12 MM AI)."
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Phiếu chưa ghi ngày lập (chỉ ghi tháng 12). Vẫn thiếu bài toán Chatbot AI trên QTDV (2,8 MM IT, 12 MM AI)."
    }
   },
   {
@@ -144,12 +144,12 @@
    "gc": "Nằm trong phiếu chung Line Hóa đơn điện tử với VNPT Invoice (hạng mục 4: Đọc biển số xe / CCCD).",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_2027_VNPT_eTicket_v1.2.docx",
-    "url": "phieu/2027/SI/Phieu_dang_ky_TMH_2027_VNPT_eTicket_v1.2.docx",
-    "ngay": "13/12/2026",
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_eTicket_v1.2_15_12.docx",
+    "url": "phieu/2027/SI/Phieu_dang_ky_TMH_2027_VNPT_eTicket_v1.2_15_12.docx",
+    "ngay": "15/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 13/12/2026; phiếu chưa ghi ngày lập."
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Phiếu chưa ghi ngày lập (chỉ ghi tháng 12). Đã sửa phần lớn; còn thiếu PoC."
    }
   },
   {
@@ -160,11 +160,12 @@
    "ngay": "16/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_2027_VNPT_eContract_LineCA_v1.2_0812_v2.docx",
-    "url": "https://drive.google.com/file/d/1YE7F__n11Uga7xoVMgqkiGdO62TM9dsM/view",
-    "ngay": "11/12/2026",
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_eContract_LineCA_v1.4_1412.docx",
+    "url": "phieu/2027/SI/Phieu_dang_ky_TMH_2027_VNPT_eContract_LineCA_v1.4_1412.docx",
+    "ngay": "14/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện"
+    "tt": "Yêu cầu hoàn thiện",
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Bản v1.4 ngày 14/12; MM VNPT-IT 19,2 so với đăng ký 8,7; phiếu chưa ghi ngày lập."
    }
   },
   {
@@ -175,11 +176,12 @@
    "ngay": "16/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_TMH_2027_VNPT_HKD_3.0_mau_v1.2.docx",
-    "url": "https://drive.google.com/file/d/1siaybSkzM6IUCo1UFQGL0Ptj8sXo71UX/view",
-    "ngay": "11/12/2026",
+    "file": "Phieu_TMH_2027_VNPT_HKD_3.0_mau_v1.2 (3).docx",
+    "url": "phieu/2027/SI/Phieu_TMH_2027_VNPT_HKD_3.0_mau_v1.2%20%283%29.docx",
+    "ngay": "14/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện"
+    "tt": "Yêu cầu hoàn thiện",
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Bản ngày 14/12/2026; thời hạn, chỉ tiêu HM2, MM VNPT AI đã khớp đăng ký."
    }
   },
   {
@@ -190,11 +192,12 @@
    "ngay": "16/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_TMH_2027_VNPT_BHXH_2.0_mau_v1.2.docx",
-    "url": "https://drive.google.com/file/d/1MpFO5gdL2-XKaEoJQR-9UfB5EaDMzqIX/view",
-    "ngay": "11/12/2026",
+    "file": "Phieu_TMH_2027_VNPT_BHXH_2.0_mau_v1.2 (3).docx",
+    "url": "phieu/2027/SI/Phieu_TMH_2027_VNPT_BHXH_2.0_mau_v1.2%20%283%29.docx",
+    "ngay": "14/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện"
+    "tt": "Yêu cầu hoàn thiện",
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Bản ngày 14/12/2026; chỉ tiêu HM2 đã khớp đăng ký."
    }
   },
   {
