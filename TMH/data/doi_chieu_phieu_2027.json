@@ -358,8 +358,7 @@
      "Vẫn thiếu bài toán \"Tích hợp Chatbot AI trên QTDV để hướng dẫn thao tác cho nhân viên VNPT\" (2,8 MM IT) đã đăng ký trên sheet",
      "Phiên bản ghi 8.2, sheet đăng ký ghi 1.0: cần thống nhất",
      "3.1 chưa có KR Trải nghiệm (bắt buộc); KR1 hạ từ ≥2.000 xuống ≥1.000 phiên/tháng",
-     "3.2 PoC chỉ ghi \"với TT HTKH, TT KHDN – Ban SP VinaPhone\", chưa có số khách hàng, người dùng, địa bàn",
-     "4.2 Dev, Mobile ghi \"Dev pool\", chưa có tên"
+     "3.2 PoC chỉ ghi \"với TT HTKH, TT KHDN – Ban SP VinaPhone\", chưa có số khách hàng, người dùng, địa bàn"
     ]
    }
   },
@@ -404,7 +403,7 @@
     "chua": [
      "3.2 chưa có PoC (số khách hàng, người dùng, địa bàn)",
      "2.2 (d) ghi \"Chưa có văn bản chính thức\"",
-     "4.2 Dev Mobile ghi \"Dev pool\", QC chưa có tên"
+     "4.2 QC 0,5 MM chưa ghi tên hoặc pool"
     ]
    }
   },
@@ -547,8 +546,7 @@
     "chua": [
      "3.3 hình thức (1) chưa có doanh thu giữ được hoặc tăng thêm kèm cách tính",
      "4.4 GPU ghi \"Chưa xác định\" (bản trước ghi 0 đồng)",
-     "2.2 (a) mới là giả định, chưa có số đo thực tế",
-     "4.2 Dev, Test, tích hợp Web/API vẫn từ \"pool SI\", chưa có tên"
+     "2.2 (a) mới là giả định, chưa có số đo thực tế"
     ]
    }
   },
