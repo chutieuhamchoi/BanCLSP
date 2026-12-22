@@ -1,5 +1,5 @@
 {
- "cap_nhat": "18/12/2026",
+ "cap_nhat": "22/12/2026",
  "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2. Ngày 18/12/2026 cập nhật bản gửi lại của TT SI: VNPT Invoice, VNPT eTicket (15/12), VNPT eContract v1.4 (14/12), VNPT HKD, VNPT BHXH (14/12).",
  "tong_hop": [
   {
@@ -723,8 +723,7 @@
      "2.5 ghi chạy nội bộ, không kết nối ra ngoài nhưng dùng mô hình \"GPT 5.4\": cần làm rõ nguồn mô hình, chi phí và bảo mật dữ liệu",
      "3.1 KR3 tăng ≥10% doanh thu là hiệu quả gián tiếp, chưa nêu cách tách phần đóng góp của TMH",
      "4.1 bài toán 1 chỉ có GĐ1–GĐ2; bài toán 2 GĐ2, GĐ3 thiếu ngày bắt đầu, chưa có GĐ4",
-     "4.2 chưa tách MM theo bài toán; bảng thiếu cột (chỉ 4 giá trị cho 6 vai trò); PM/BA/Test gộp một người",
-     "4.3 chưa có cấu hình Dev/Test, PoC, Production (chỉ ghi dùng hạ tầng hiện có)"
+     "4.2 chưa tách MM theo bài toán; bảng thiếu cột (chỉ 4 giá trị cho 6 vai trò); PM/BA/Test gộp một người"
     ]
    }
   },
