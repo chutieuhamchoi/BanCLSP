@@ -1,6 +1,6 @@
 {
  "cap_nhat": "22/12/2026",
- "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2. Ngày 18/12/2026 cập nhật bản gửi lại của TT SI: VNPT Invoice, VNPT eTicket (15/12), VNPT eContract v1.4 (14/12), VNPT HKD, VNPT BHXH (14/12).",
+ "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2. Ngày 18/12/2026 cập nhật bản gửi lại của TT SI: VNPT Invoice, VNPT eTicket (15/12), VNPT eContract v1.4 (14/12), VNPT HKD, VNPT BHXH (14/12). Ngày 22/12/2026 cập nhật phiếu VNPT iOffice v2.2 (TT DAS).",
  "tong_hop": [
   {
    "sp": "VNPT IOC",
@@ -782,33 +782,35 @@
    "pdm": "Hà Đức Minh",
    "gc": "Số liệu khớp; còn nhiều mục 'Cần bổ sung'; HM2 cần đối tác ngoài, chưa có chi phí",
    "l2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_iOffice_v2.1.docx",
-    "url": "phieu/2027/DAS/Phieu_dang_ky_TMH_SPDV_2027_VNPT_iOffice_v2.1.docx",
-    "ngay": "12/12/2026",
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_iOffice_v2.2.docx",
+    "url": "phieu/2027/DAS/Phieu_dang_ky_TMH_SPDV_2027_VNPT_iOffice_v2.2.docx",
+    "ngay": "22/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
     "hm_p": 3,
     "mm_p": 21.0,
-    "han_p": "12/2026–06/2027 (PoC mở rộng đến 12/2027)",
+    "han_p": "01–06/2027 (PoC mở rộng đến 12/2027)",
     "pb_p": "v6",
     "dat": [
      "Đủ thông tin chung, lãnh đạo chỉ đạo có chức vụ",
-     "2.1 liệt kê 10 tính năng AI đã có (TMH 2026), mức \"AI bổ trợ\"",
-     "2.2 đủ căn cứ (a)–(e); 23/34 tỉnh, doanh thu đến 11/2026 98,7 tỷ đồng",
+     "2.1 liệt kê 10 tính năng AI đã có (TMH 2026), mức \"AI bổ trợ\"; đã bổ sung kết quả TMH 2026 (triển khai tại Hà Nội, Cà Mau, Bộ KH&CN) và nguyên nhân tính năng ít dùng",
+     "2.2 có đủ 5 căn cứ (a)–(e); 23/34 tỉnh, doanh thu đến 11/2026 98,7 tỷ đồng",
      "2.3 3 bài toán có điểm chạm, điểm nghẽn, nguồn; 2.4 4 đối thủ",
-     "3.1 có O và 5 KR đủ 4 nhóm, có ngưỡng dừng <30% sau 3 tháng",
-     "3.2 bộ kiểm tra ≥100 mẫu từng bài toán; PoC An Giang, VNPT-IT, Cà Mau",
-     "3.3 hình thức (3), cách tính theo sản lượng, ban hành 07/2027",
+     "3.1 có O và 5 KR đủ 4 nhóm, đã ghi người phụ trách từng KR, có ngưỡng dừng <30% sau 3 tháng",
+     "3.2 bộ kiểm tra ≥100 mẫu từng bài toán; PoC đã ghi số đơn vị (An Giang 01–02, VNPT-IT 01, Cà Mau 01–02); ngưỡng BT1 ≥70% đã khớp 4.1",
+     "3.3 hình thức (3), cách tính theo sản lượng, ban hành 07/2027, doanh thu 5 tỷ đồng khớp KR4",
+     "4.1 cột Bắt đầu đã chuyển sang 01/2027; 4.3 đã có dòng Production (sizing khi thực hiện)",
      "4.2 21,0 MM (10 + 6 + 5) khớp đăng ký, có tên người; 4.4 có giá trị, căn cứ"
     ],
     "chua": [
-     "2.1 \"Kết quả TMH các năm trước\" ghi \"Chưa thực hiện\" trong khi 10 tính năng là kết quả TMH 2026; chưa nêu mức đạt so với ngưỡng",
-     "2.1 mức sử dụng ghi \"Chưa được sử dụng rộng rãi\", chưa có số đo",
-     "3.1 các KR chưa ghi người phụ trách; KR4 chưa có công thức, số đo gốc",
-     "3.2 ngưỡng ≥70% (BT1, BT2) lệch với 4.1 ghi ≥90%; PoC chưa ghi số người dùng",
-     "3.3 chưa có giá dự kiến cụ thể",
-     "4.1 bắt đầu 12/2026 (ngoài năm 2027); 4.3 thiếu môi trường Production",
-     "2.5 BT1 ghi vừa tự xây dựng vừa hợp tác \"Công ty AI\", chưa rõ tên đối tác"
+     "3.2 ngưỡng BT2 phát hiện ≥70% lỗi thể thức, lệch với 4.1 ghi ≥90%",
+     "4.1 nội dung GĐ1 của BT1, BT2 vẫn ghi 12/2026, lệch với cột Bắt đầu 01/2027",
+     "2.1 mức sử dụng mới ghi nơi triển khai, chưa có số đo (chưa đo thì ghi \"Chưa đo\"); kết quả TMH 2026 chưa nêu mức đạt so với ngưỡng đã cam kết",
+     "2.2 (e) chưa nêu doanh thu có nguy cơ mất",
+     "2.5 BT1 ghi 2 hướng (tự xây dựng; hợp tác \"Công ty AI\") nhưng chưa rõ tên đối tác, phần việc mỗi hướng; BT2 còn để 3 phương án đối tác",
+     "3.1 KR1 (2 tiếng/văn bản), KR4 (1 tỷ đồng) chưa ghi ngày đo, nguồn số đo gốc; KR4 chưa có công thức tính",
+     "3.2 PoC chưa ghi số người dùng",
+     "3.3 chưa có giá dự kiến cụ thể"
     ]
    }
   },
@@ -1910,7 +1912,7 @@
    "sp": "VNPT iOffice",
    "nd": "Đối tác tích hợp AI (BT1)",
    "dk": "Tự xây dựng",
-   "p": "Tự xây dựng; hợp tác \"Công ty AI\"",
+   "p": "2 hướng: tự xây dựng; hợp tác với \"Công ty AI\" (chưa rõ tên)",
    "md": "Lệch",
    "dn": "Thống nhất hình thức, ghi rõ tên đối tác",
    "lan": 2
@@ -1928,9 +1930,9 @@
    "sp": "VNPT iOffice",
    "nd": "Thời gian",
    "dk": "BT1 12/2026–06/2027; BT2 12/2026–03/2027; BT3 01–03/2027",
-   "p": "Như sheet, thêm PoC mở rộng và kênh bán 04–12/2027",
-   "md": "Lưu ý",
-   "dn": "Mốc bắt đầu 12/2026 nằm ngoài năm kế hoạch",
+   "p": "BT1 01–06/2027; BT2, BT3 01–03/2027; thêm PoC mở rộng và kênh bán 04–12/2027",
+   "md": "Lệch",
+   "dn": "Cập nhật mốc bắt đầu BT1, BT2 trên sheet thành 01/2027; sửa GĐ1 trong phiếu cho khớp",
    "lan": 2
   },
   {

@@ -1,5 +1,5 @@
 {
- "cap_nhat": "18/12/2026",
+ "cap_nhat": "22/12/2026",
  "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: đánh giá ngày 10/12/2026 theo Mẫu Phiếu đăng ký TMH SPDV 2027 v1.2 (Đạt / Yêu cầu hoàn thiện / Chưa cập nhật mẫu v1.2). Bản mới nhất lấy từ thư mục Drive của từng đơn vị.",
  "thu_muc": {
   "MDS": "https://drive.google.com/drive/folders/1SiXUtW5SpRvDJb_y3NV7pZGyGhztN1lp",
@@ -256,12 +256,12 @@
    "gc": "Nhận trực tiếp, chưa có trên thư mục Drive chung. Đủ 3/3 hạng mục như kế hoạch.",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_iOffice_v2.1.docx",
-    "url": "phieu/2027/DAS/Phieu_dang_ky_TMH_SPDV_2027_VNPT_iOffice_v2.1.docx",
-    "ngay": "12/12/2026",
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_iOffice_v2.2.docx",
+    "url": "phieu/2027/DAS/Phieu_dang_ky_TMH_SPDV_2027_VNPT_iOffice_v2.2.docx",
+    "ngay": "22/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 12/12/2026."
+    "gc": "Ông chủ gửi ngày 22/12/2026 (bản v2.2, thay v2.1). Đã sửa phần lớn; còn lệch ngưỡng BT2, thiếu số đo sử dụng, giá gói cước, tên đối tác."
    }
   },
   {
