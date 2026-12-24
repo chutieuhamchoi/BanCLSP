@@ -1,5 +1,5 @@
 {
- "cap_nhat": "22/12/2026",
+ "cap_nhat": "24/12/2026",
  "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: đánh giá ngày 10/12/2026 theo Mẫu Phiếu đăng ký TMH SPDV 2027 v1.2 (Đạt / Yêu cầu hoàn thiện / Chưa cập nhật mẫu v1.2). Bản mới nhất lấy từ thư mục Drive của từng đơn vị.",
  "thu_muc": {
   "MDS": "https://drive.google.com/drive/folders/1SiXUtW5SpRvDJb_y3NV7pZGyGhztN1lp",
@@ -273,12 +273,12 @@
    "gc": "Nhận trực tiếp (bản PDF), chưa có trên thư mục Drive chung.",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_2027_SmartIR.docx",
-    "url": "phieu/2027/ATTT/Phieu_dang_ky_TMH_2027_SmartIR.docx",
-    "ngay": "14/12/2026",
+    "file": "Phieu_dang_ky_TMH_2027_SmartIR (1).docx",
+    "url": "phieu/2027/ATTT/Phieu_dang_ky_TMH_2027_SmartIR%20%281%29.docx",
+    "ngay": "24/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 14/12/2026 (bản Word)."
+    "gc": "Ông chủ gửi ngày 24/12/2026 (thay bản 14/12). Đã sửa phần lớn; còn lệch thời hạn bài toán 2 (09/2027 so với 06/2027), chi phí tăng 46,3 triệu đồng (OpenAI API), thiếu Dashboard cho kênh bán."
    }
   },
   {
