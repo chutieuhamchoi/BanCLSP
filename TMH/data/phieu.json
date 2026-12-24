@@ -1,6 +1,6 @@
 {
  "cap_nhat": "24/12/2026",
- "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: đánh giá ngày 10/12/2026 theo Mẫu Phiếu đăng ký TMH SPDV 2027 v1.2 (Đạt / Yêu cầu hoàn thiện / Chưa cập nhật mẫu v1.2). Bản mới nhất lấy từ thư mục Drive của từng đơn vị.",
+ "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: lấy phiếu theo mẫu v1.2 làm gốc, đối chiếu với link đăng ký gốc (cập nhật 24/12/2026). Đạt: khớp link. Yêu cầu hoàn thiện: có điểm lệch so với link, đơn vị cần đồng bộ, xác nhận lại. Bản mới nhất lấy từ thư mục Drive của từng đơn vị.",
  "thu_muc": {
   "MDS": "https://drive.google.com/drive/folders/1SiXUtW5SpRvDJb_y3NV7pZGyGhztN1lp",
   "SI": "https://drive.google.com/drive/folders/1Fy5Jusv-52k32bHYS_DHvRPQReKaIOZz",
@@ -53,8 +53,8 @@
     "url": "phieu/2027/DGS/Phieu_dang_ky_TMH_VNPT_Data_Lakehouse_2027_Mau_moi.docx",
     "ngay": "13/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 13/12/2026."
+    "tt": "Đạt",
+    "gc": "Ông chủ gửi ngày 13/12/2026. Khớp link đăng ký (3 bài toán, 15,0 MM)."
    }
   },
   {
@@ -100,7 +100,7 @@
     "url": "https://drive.google.com/file/d/1JQXD1-FWj4NQTWYqAsTkvBWjSRHViaat/view",
     "ngay": "10/12/2026",
     "mau": "v1.2",
-    "tt": "Đạt"
+    "tt": "Yêu cầu hoàn thiện"
    }
   },
   {
@@ -132,7 +132,7 @@
     "ngay": "15/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Vẫn thiếu bài toán Chatbot AI trên QTDV (2,8 MM IT)."
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Thiếu bài toán Chatbot AI trên QTDV (2,8 MM) so với link; phiên bản 8.2 so với 1.0."
    }
   },
   {
@@ -148,8 +148,8 @@
     "url": "phieu/2027/SI/Phieu_dang_ky_TMH_2027_VNPT_eTicket_v1.2_15_12.docx",
     "ngay": "15/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Đã sửa phần lớn; còn thiếu PoC."
+    "tt": "Đạt",
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Khớp link đăng ký."
    }
   },
   {
@@ -165,7 +165,7 @@
     "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Bản v1.4 ngày 14/12; MM VNPT-IT 19,2 so với đăng ký 8,7."
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). MM VNPT-IT 19,2 so với 8,7 trên link; lệch thời hạn, chỉ tiêu sai thẩm quyền ký."
    }
   },
   {
@@ -181,7 +181,7 @@
     "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Bản ngày 14/12/2026; thời hạn, chỉ tiêu HM2 đã khớp đăng ký."
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Bài toán 1, 2 hạn 04/2027 so với 03/2027 trên link."
    }
   },
   {
@@ -196,8 +196,8 @@
     "url": "phieu/2027/SI/Phieu_TMH_2027_VNPT_BHXH_2.0_mau_v1.2%20%283%29.docx",
     "ngay": "14/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Bản ngày 14/12/2026; chỉ tiêu HM2 đã khớp đăng ký."
+    "tt": "Đạt",
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Khớp link đăng ký."
    }
   },
   {
@@ -229,7 +229,7 @@
     "ngay": "13/12/2026",
     "mau": "v1.2",
     "tt": "Đạt",
-    "gc": "Ông chủ gửi bản v3 sửa ngày 13/12/2026 (thay bản v3 cùng ngày); đã sửa hết các điểm chưa đạt."
+    "gc": "Ông chủ gửi bản v3 sửa ngày 13/12/2026 (thay bản v3 cùng ngày). Khớp link đăng ký."
    }
   },
   {
@@ -244,7 +244,7 @@
     "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_v1.5_vnEdu_LMS.docx",
     "ngay": "12/12/2026",
     "mau": "v1.2",
-    "tt": "Đạt"
+    "tt": "Yêu cầu hoàn thiện"
    }
   },
   {
@@ -261,7 +261,7 @@
     "ngay": "22/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 22/12/2026 (bản v2.2, thay v2.1). Thiếu 4 bài toán so với thông tin Slide tổng hợp báo cáo Miền SX với a Luân (slide 7 bài toán, phiếu 3 bài toán). Đã sửa phần lớn; còn lệch ngưỡng BT2, thiếu số đo sử dụng, giá gói cước, tên đối tác."
+    "gc": "Ông chủ gửi ngày 22/12/2026 (bản v2.2, thay v2.1). Lệch phiên bản, mốc bắt đầu, đối tác, chi phí so với link. Thiếu 4 bài toán so với thông tin Slide tổng hợp báo cáo Miền SX với a Luân (slide 7 bài toán, phiếu 3 bài toán)."
    }
   },
   {
@@ -278,7 +278,7 @@
     "ngay": "24/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 24/12/2026 (thay bản 14/12). Đã sửa phần lớn; còn lệch thời hạn bài toán 2 (09/2027 so với 06/2027), chi phí tăng 46,3 triệu đồng (OpenAI API), thiếu Dashboard cho kênh bán."
+    "gc": "Ông chủ gửi ngày 24/12/2026 (thay bản 14/12). Lệch thời hạn bài toán 2 (09/2027 so với 06/2027), chi phí, kết nối ra ngoài; thiếu Dashboard cho kênh bán."
    }
   },
   {
@@ -350,7 +350,7 @@
     "url": "phieu/2027/DAS/Phieu_dang_ky_TMH_SPDV_ECABINET_2027_v2.1.docx",
     "ngay": "10/12/2026",
     "mau": "v1.2",
-    "tt": "Đạt"
+    "tt": "Yêu cầu hoàn thiện"
    }
   },
   {
@@ -367,7 +367,7 @@
     "ngay": "12/12/2026 (v7.2)",
     "mau": "v1.2",
     "tt": "Ngoài đăng ký",
-    "kq": "Yêu cầu hoàn thiện"
+    "kq": "Đạt"
    }
   },
   {

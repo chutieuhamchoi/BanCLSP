@@ -1,6 +1,6 @@
 {
  "cap_nhat": "24/12/2026",
- "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2. Ngày 18/12/2026 cập nhật bản gửi lại của TT SI: VNPT Invoice, VNPT eTicket (15/12), VNPT eContract v1.4 (14/12), VNPT HKD, VNPT BHXH (14/12). Ngày 22/12/2026 cập nhật phiếu VNPT iOffice v2.2 (TT DAS). Ngày 24/12/2026 cập nhật phiếu VNPT Smart-IR bản gửi lại (TT ATTT).",
+ "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2. Ngày 18/12/2026 cập nhật bản gửi lại của TT SI: VNPT Invoice, VNPT eTicket (15/12), VNPT eContract v1.4 (14/12), VNPT HKD, VNPT BHXH (14/12). Ngày 22/12/2026 cập nhật phiếu VNPT iOffice v2.2 (TT DAS). Ngày 24/12/2026 cập nhật phiếu VNPT Smart-IR bản gửi lại (TT ATTT). Từ 24/12/2026, đánh giá lần 2 lấy phiếu theo mẫu v1.2 làm gốc và chỉ nêu điểm lệch so với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\" (tab TMH) để đơn vị đồng bộ, xác nhận lại; không xét lệch so với phiếu v1.1.",
  "tong_hop": [
   {
    "sp": "VNPT IOC",
@@ -27,22 +27,14 @@
     "han_p": "01–09/2027",
     "pb_p": "VNPT IOC 2027",
     "dat": [
-     "Đủ thông tin chung, PdM có điện thoại, email; có tên người lập và lãnh đạo đơn vị",
-     "2.1 nêu trợ lý ảo hỏi đáp số liệu từ TMH 2025, mức \"AI bổ trợ\"",
-     "2.2 đủ căn cứ (a)–(e), có nguồn; (a) ước tính 150–200 yêu cầu/tháng/địa phương",
-     "2.3 1 bài toán (bỏ bài toán Trợ lý hỏi đáp số liệu ở phiếu lần 1), khớp đăng ký",
-     "2.5 phối hợp VNPT-AI, tách rõ 4 phần việc VNPT-IT, có lớp kiểm soát an toàn",
-     "3.1 có O và 5 KR đủ 4 nhóm, có công thức, người phụ trách, rà soát quý",
-     "3.2 bộ ≥100 câu hỏi; PoC 01–02 tỉnh, 20–30 người dùng",
-     "3.3 hình thức (3), có tên gói add-on, ra thị trường 09/2027",
-     "4.1 đủ GĐ1–GĐ4 (01–09/2027); 4.2 4,0 MM theo vai trò khớp đăng ký"
+     "1 bài toán, 4,0 MM VNPT-IT",
+     "Thời gian 01–09/2027",
+     "Chỉ tiêu kinh doanh như link",
+     "Đối tác VNPT-AI"
     ],
     "chua": [
-     "Mã định danh ghi \"VNPT IOC\", phiên bản ghi \"VNPT IOC 2027\" (đăng ký 2.8)",
-     "2.1 mức sử dụng trợ lý ảo TMH 2025 \"Chưa đo\"; chưa nêu mức đạt so với ngưỡng đã cam kết",
-     "3.1 KR3 chưa có số đo gốc cụ thể (triệu đồng); KR2 70% khách hàng chưa có số đo gốc",
-     "3.3 doanh thu kỳ vọng 2027 ghi \"tăng 10%\", chưa quy ra triệu đồng; chưa có giá gói",
-     "4.4 chi phí token/API, fine-tune \"chưa có dự toán\""
+     "Phiên bản. Link: 2.8. Phiếu: VNPT IOC 2027. Đề nghị: xác nhận số phiên bản áp dụng, ghi thống nhất hai nơi.",
+     "Hạ tầng. Link: 2 GPU H100 80 GB. Phiếu: Dùng API VNPT-AI, H100 chỉ khi chạy mô hình nội bộ. Đề nghị: xác nhận còn nhu cầu 2 GPU H100 hay không, cập nhật link."
     ]
    }
   },
@@ -71,28 +63,15 @@
     "han_p": "06; 09/2027",
     "pb_p": "v5",
     "dat": [
-     "Có tên sản phẩm, loại Cốt lõi, đơn vị; lãnh đạo chỉ đạo có họ tên, chức vụ",
-     "2.1 có bảng 4 tính năng AI (2025, 2026), mức \"AI bổ trợ\", bảng kết quả TMH 2025, 2026",
-     "2.3 2 bài toán, điểm nghẽn có số ước tính (2–4 giờ/tin bài; 15–30 phút/lần tra cứu), đầu vào – xử lý – đầu ra, dữ liệu",
-     "2.4 nêu đối thủ quốc tế (Jetpack AI, Drupal AI, Sitecore, AEM)",
-     "2.5 hình thức theo từng bài toán, đối tác VNPT-AI",
-     "3.2 ngưỡng chất lượng trên ≥100 mẫu/câu; tài liệu URD, PRD/SRS, HDSD",
-     "3.3 hình thức (3) add-on, 2 gói (50% giá thuê cổng tỉnh, xã), cách bán, doanh thu 500 triệu đồng, ra thị trường 11/2027",
-     "4.1 đủ GĐ1–GĐ4 cho 2 bài toán; 4.5 \"Không\""
+     "Đối tác VNPT-AI",
+     "Có hình thành gói cước"
     ],
     "chua": [
-     "Phiếu 2 bài toán, 9,0 MM VNPT-IT (4,0 + 5,0), hạn 06 và 09/2027; đăng ký 1 bài toán, 8,5 MM, hạn 10/2027: thống nhất",
-     "Phiên bản ghi v5, đăng ký 4.7",
-     "Line/PL/PLO chưa có PL, PLO; PdM chưa có điện thoại, email",
-     "2.1 mức sử dụng chỉ ghi \"thử nghiệm\", chưa có số đo, thời điểm; kết quả TMH ghi \"Đạt\" nhưng chưa nêu mức đạt so với ngưỡng",
-     "2.2 thiếu căn cứ (d) chính sách; (a), (b), (c) chung chung, chưa có số liệu, thời điểm; (e) chưa nêu khách hàng, doanh thu có nguy cơ mất",
-     "Lý do chọn sản phẩm còn chữ mẫu",
-     "2.4 đối thủ trong nước và giá \"đang khảo sát\"",
-     "3.1 O bị cắt dở câu; chỉ 2 KR (mẫu 3–5), đều nhóm Kinh doanh, thiếu KR Trải nghiệm; KR chưa có công thức, người phụ trách; dòng Nhóm KR, Cơ chế rà soát còn chữ mẫu",
-     "3.2 PoC chưa có số khách hàng, người dùng, địa bàn; chỉ tiêu 90% / 80% / +20% khác đăng ký (70% / 70% / +5%)",
-     "3.3 doanh thu 500 triệu đồng chưa có KR kinh doanh tương ứng; giá gói chưa có căn cứ",
-     "4.1 dòng tiêu đề bảng bị lặp; 4.2 bài toán 1 thiếu ô Khác nên lệch cột, chưa ghi tên người – MM",
-     "4.3 ghi \"Không phát sinh\" nhưng 4.4 nêu hạ tầng vector DB; 4.4 \"chưa có dự toán\""
+     "Số bài toán, MM VNPT-IT. Link: 1 bài toán, 8,5 MM. Phiếu: 2 bài toán, 9,0 MM (4,0 + 5,0). Đề nghị: xác nhận tách 2 bài toán và mức 9,0 MM, cập nhật link.",
+     "Thời gian. Link: 03–10/2027. Phiếu: Bài toán 1: 01–06/2027; bài toán 2: 03–09/2027. Đề nghị: thống nhất thời gian bắt đầu, hoàn thành.",
+     "Phiên bản. Link: 4.7. Phiếu: v5. Đề nghị: xác nhận phiên bản áp dụng.",
+     "Chỉ tiêu. Link: 70% khách hàng mới, 70% khách hàng cũ, doanh thu AI +5%. Phiếu: 90% khách hàng mới, 80% khách hàng cũ, doanh thu AI +20%. Đề nghị: thống nhất chỉ tiêu cam kết.",
+     "Hạ tầng. Link: GPU 1×A100. Phiếu: Không phát sinh. Đề nghị: xác nhận còn nhu cầu GPU hay không."
     ]
    }
   },
@@ -115,33 +94,21 @@
     "url": "phieu/2027/DGS/Phieu_dang_ky_TMH_VNPT_Data_Lakehouse_2027_Mau_moi.docx",
     "ngay": "13/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
+    "tt": "Đạt",
     "hm_p": 3,
     "mm_p": 15.0,
     "han_p": "06; 09; 12/2027",
     "pb_p": "1.5",
     "dat": [
-     "Đủ thông tin chung, loại Vệ tinh, phiên bản 1.5 khớp đăng ký; lãnh đạo chỉ đạo có họ tên, chức vụ",
-     "2.1 ghi rõ chưa ứng dụng AI, TMH các năm trước \"Chưa thực hiện\"",
-     "2.2 có đủ 5 dòng căn cứ (a)–(e); (a) ước tính 150–200 yêu cầu/tháng/khách hàng, 1–3 ngày/yêu cầu",
-     "2.3 mỗi bài toán có điểm nghẽn, đầu vào – xử lý – đầu ra, hướng xử lý và mức sẵn sàng dữ liệu",
-     "2.5 ghi hình thức theo từng bài toán, đối tác VNPT-AI, mô tả cách phát triển",
-     "3.1 có O, KR có công thức, đủ nhóm Trải nghiệm, Chất lượng AI, Kinh doanh, có ngưỡng dừng và cơ chế rà soát quý",
-     "3.2 ngưỡng đo trên ≥100 câu/kịch bản; tài liệu URD, PRD/SRS, HDSD",
-     "4.1 đủ GĐ1–GĐ4 cho 3 bài toán (06, 09, 12/2027); 4.2 tách theo bài toán và vai trò; 4.5 \"Không\""
+     "3 bài toán, 15,0 MM VNPT-IT (3,0 + 6,0 + 6,0)",
+     "Thời hạn 06; 09; 12/2027",
+     "Phiên bản 1.5",
+     "Chỉ tiêu 90% khách hàng mới, 80% khách hàng cũ, doanh thu AI +20%, chất lượng AI 70%",
+     "Đối tác VNPT-AI"
     ],
-    "chua": [
-     "Phiếu 3 bài toán, 15,0 MM VNPT-IT; đăng ký 2 bài toán, 9,0 MM. Bài toán 3 \"AI Agent chuyên ngành\" (6,0 MM, 06–12/2027) chưa có trên sheet: bỏ hoặc đăng ký bổ sung",
-     "PdM chưa có điện thoại, email; mã định danh ghi tên sản phẩm",
-     "2.2 (a) là số ước tính, chưa có thời điểm đo; (b) đối thủ \"đang khảo sát\"; (d) chỉ dẫn kế hoạch của DGS, chưa có văn bản chỉ đạo; (e) chưa nêu khách hàng, doanh thu có nguy cơ mất",
-     "Lý do chọn sản phẩm chưa có quy mô khách hàng, doanh thu 2026",
-     "2.4 chưa có đối thủ cụ thể, mức độ triển khai, giá",
-     "3.1 có 12 KR (mẫu 3–5); KR chưa ghi người phụ trách; KR9–KR12 chưa có số đo gốc",
-     "3.2 PoC chưa có số khách hàng, người dùng, địa bàn",
-     "3.3 chưa chọn một hình thức (1)–(4), chưa có thông tin gói cước; doanh thu kỳ vọng ghi %, chưa quy ra triệu đồng",
-     "4.2 chưa ghi tên người – MM; 4.3 Dev/Test ghi \"0\", PoC \"-\", Production 2 GPU H100 nhưng 4.4 chưa có chi phí",
-     "4.4 token/API, fine-tune, GPU \"chưa có dự toán\""
-    ]
+    "chua": [],
+    "hm_dk": 3,
+    "mm_dk": 15.0
    }
   },
   {
@@ -169,24 +136,15 @@
     "han_p": "01–03/2027",
     "pb_p": "2.0",
     "dat": [
-     "Theo đúng cấu trúc mẫu v1.2, lãnh đạo chỉ đạo có chức vụ",
-     "2.1 có 2 tính năng AI đưa vào 11/2026, có số đo 54 request dự đoán, mức \"AI bổ trợ\"",
-     "2.3 1 bài toán, điểm nghẽn ghi đúng \"Giả thuyết\", mô tả đầu vào – xử lý – đầu ra",
-     "2.5 tích hợp VNPT-AI, dữ liệu không gửi ra ngoài VNPT",
-     "3.1 KR1–KR5 có công thức (trả lời đúng ≥85%, ≤30 giây, 0 truy vấn ghi/xóa), có ngưỡng dừng",
-     "3.2 ngưỡng đo trên bộ ≥100 câu; có danh mục tài liệu bàn giao",
-     "4.1 đủ GĐ1–GĐ4 (01–03/2027); 4.2 4,0 MM theo vai trò khớp đăng ký"
+     "1 bài toán, 4,0 MM VNPT-IT",
+     "Thời gian 01–03/2027"
     ],
     "chua": [
-     "Loại SPDV ghi \"Chính quyền số\" (mẫu yêu cầu Cốt lõi/Vệ tinh); mã định danh ghi tên sản phẩm; PdM thiếu điện thoại, email; thiếu Line",
-     "2.1 chưa ghi công nghệ, nguồn cung cấp của 2 tính năng AI",
-     "2.2 (a) chưa có số đo; (b) đang khảo sát; (d) chỉ dẫn danh mục TMH; (e) chưa có số liệu; lý do chọn thiếu quy mô khách hàng, doanh thu 2026",
-     "2.4 chưa có đối thủ nào (\"đang khảo sát\")",
-     "3.1 có 6 KR (mẫu 3–5); chưa ghi người phụ trách; KR6 Kinh doanh chưa có mục tiêu; KR5 chưa có số đo gốc",
-     "3.2 PoC chưa xác định khách hàng, số người dùng, địa bàn",
-     "3.3 chưa chọn 1 trong 4 hình thức, chưa có giá, doanh thu 2027 \"chưa xác định\"",
-     "4.2 chưa ghi tên người; 4.4 chi phí token/API, GPU \"chưa có dự toán\"",
-     "Bài toán hỏi đáp số liệu bằng tiếng Việt (Text-to-SQL) trùng hướng với Data Lakehouse và IOC cùng DGS, cần làm rõ phần dùng chung"
+     "Phiên bản. Link: 2.2. Phiếu: 2.0. Đề nghị: xác nhận phiên bản áp dụng.",
+     "Đối tác tích hợp AI. Link: Tự thực hiện; VNPT-AI \"Không tham gia\". Phiếu: Tích hợp VNPT-AI (LLM/API). Đề nghị: xác nhận hình thức thực hiện.",
+     "Chỉ tiêu. Link: 70% khách hàng mới, 70% khách hàng cũ, doanh thu AI +15%, độ chính xác 70%. Phiếu: Trả lời đúng ≥85%; chỉ tiêu khách hàng, doanh thu ghi \"chưa xác định\". Đề nghị: giữ chỉ tiêu khách hàng, doanh thu đã đăng ký hoặc đăng ký lại.",
+     "Chi phí khác. Link: AI Claude 220 USD. Phiếu: Token/API LLM, GPU; chưa có dự toán. Đề nghị: thống nhất nội dung và giá trị chi phí.",
+     "Hạ tầng. Link: GPU 1×A100. Phiếu: GPU A30 (Dev/Test, Production). Đề nghị: thống nhất cấu hình GPU."
     ]
    }
   },
@@ -215,23 +173,16 @@
     "han_p": "01–09/2027",
     "pb_p": "3.2.0",
     "dat": [
-     "Đủ thông tin chung",
-     "2.1 có 3 tính năng AI, mức \"AI trong quy trình\"",
-     "2.2 đủ căn cứ (a)–(e) có văn bản, số liệu",
-     "2.3 có 4 UC với kịch bản đầu vào – xử lý – đầu ra",
-     "3.1 có O và 5 KR đủ 4 nhóm",
-     "3.2 golden set ≥500 trang, PoC ≥10.000 trang",
-     "4.1 có 9 bước trong 01–09/2027",
-     "4.4 chi phí có căn cứ"
+     "36,0 MM VNPT-IT, 4 bài toán",
+     "Thời gian 01–09/2027",
+     "Phiên bản 3.2.0",
+     "Tự phát triển, VNPT-AI không tham gia"
     ],
     "chua": [
-     "2.1 kết quả TMH năm trước chỉ ghi \"đã báo cáo và được duyệt\", thiếu mức đạt so với ngưỡng",
-     "Lý do chọn thiếu quy mô khách hàng, doanh thu 2026",
-     "2.3 điểm nghẽn chưa ghi nguồn hoặc \"Giả thuyết\"",
-     "KR ghi người phụ trách theo vai trò, chưa có họ tên; KR3 doanh thu còn trong ngoặc; số đo gốc KR1 (~180 giây) khác bảng chi tiết (~120 giây)",
-     "3.3 chưa chọn 1 trong 4 hình thức, thiếu giá gói và thời điểm ban hành",
-     "4.2 chỉ 1 dòng 36 MM, chưa tách theo 4 UC",
-     "4.3 ghi GPU 24/48/80 GB trong khi phương án nói chạy CPU"
+     "MM theo bài toán. Link: 4 bài toán: 14,0 / 12,0 / 4,0 / 6,0 MM. Phiếu: Gộp 1 dòng 36,0 MM. Đề nghị: tách MM theo 4 bài toán như link.",
+     "Chỉ tiêu thời gian xử lý. Link: Khoảng 8 giây/trang. Phiếu: ≤15 giây/trang. Đề nghị: thống nhất chỉ tiêu.",
+     "Chi phí khác. Link: 10.600.000 đồng. Phiếu: 10.398.960 đồng. Đề nghị: thống nhất một con số.",
+     "Gói cước. Link: Tính năng bổ sung. Phiếu: Tính phí theo trang qua API, gói on-premise. Đề nghị: xác nhận hình thức thu tiền, cập nhật link."
     ]
    }
   },
@@ -254,24 +205,19 @@
     "url": "https://drive.google.com/file/d/1JQXD1-FWj4NQTWYqAsTkvBWjSRHViaat/view",
     "ngay": "10/12/2026",
     "mau": "v1.2",
-    "tt": "Đạt",
+    "tt": "Yêu cầu hoàn thiện",
     "hm_p": 4,
     "mm_p": 7.5,
     "han_p": "10/2027",
     "pb_p": "1.0",
     "dat": [
-     "Đủ các mục theo mẫu, có tóm tắt đầu phiếu",
-     "2.1 có 5 tính năng AI và kết quả NCPT 2025",
-     "2.2 đủ căn cứ (a)–(e), doanh thu 2026 11,32 tỷ đồng",
-     "2.3 4 hạng mục, 7 kịch bản, điểm nghẽn ghi đúng \"Giả thuyết\"",
-     "3.1 có O và 5 KR, người phụ trách ghi họ tên, có ngưỡng dừng",
-     "3.3 hình thức (3), 2 gói có giá, doanh thu khớp KR4",
-     "4.1, 4.2 chia giai đoạn, MM theo hạng mục và vai trò"
+     "Thời hạn 10/2027",
+     "Đối tác VNPT-AI",
+     "3 hợp phần đăng ký đều có trong phiếu (6,0 MM)"
     ],
     "chua": [
-     "Mã định danh \"G061\" khác định dạng Danh mục SPDV, cần xác nhận",
-     "Số đo gốc KR1, KR2 hẹn đo 12/2026",
-     "Chưa ghi tên người lập phiếu"
+     "Số bài toán, MM VNPT-IT. Link: 3 hợp phần, 6,0 MM. Phiếu: 4 hạng mục, 7,5 MM (thêm hạng mục đọc báo cáo, hồ sơ giấy 1,5 MM). Đề nghị: xác nhận hạng mục 4 và 1,5 MM tăng thêm, cập nhật link.",
+     "Phiên bản. Link: v1.1. Phiếu: 1.0. Đề nghị: xác nhận phiên bản áp dụng."
     ]
    }
   },
@@ -300,18 +246,15 @@
     "han_p": "04/2027 (việc tiếp theo đến 08/2027)",
     "pb_p": "2.0",
     "dat": [
-     "Đủ thông tin chung",
-     "2.1 có 4 tính năng AI, mức \"AI bổ trợ\"",
-     "2.2 đủ căn cứ (a)–(e), doanh thu 2026 8.257 triệu đồng",
-     "2.4 có 5 đối thủ; 2.5 có mô tả mô hình",
-     "3.1 có O và 5 KR, người phụ trách ghi họ tên",
-     "3.2 bộ kiểm tra 150 yêu cầu, PoC Lạng Sơn",
-     "3.3 hình thức (1), doanh thu giữ được khớp KR4"
+     "1 bài toán, 9,2 MM VNPT-IT",
+     "Phiên bản 2.0"
     ],
     "chua": [
-     "4.1 thiếu GĐ4 trong bảng, việc 05–08/2027 để ngoài kế hoạch",
-     "4.2 tổng 9,2 MM chưa gồm khoảng 3,8 MM của việc 05–08/2027",
-     "KR4 chưa có số đo gốc"
+     "Thời gian. Link: 01–03/2027. Phiếu: 01–04/2027, ra thị trường 08/2027. Đề nghị: thống nhất thời hạn hoàn thành.",
+     "MM VNPT-IT. Link: 9,2 MM. Phiếu: 9,2 MM, thêm khoảng 3,8 MM cho việc 05–08/2027. Đề nghị: xác nhận phần 3,8 MM có thuộc TMH hay không.",
+     "Đối tác tích hợp AI. Link: VNPT-AI, đối tác nước ngoài. Phiếu: VNPT-AI, không dùng AI nước ngoài. Đề nghị: xác nhận bỏ đối tác nước ngoài trên link.",
+     "Chỉ tiêu. Link: Gợi ý phù hợp ≥80%, giảm 50% thời gian lập lịch trình. Phiếu: ≥90% lịch trình hợp lệ, hài lòng ≥75%. Đề nghị: thống nhất bộ chỉ tiêu.",
+     "Hạ tầng. Link: Dùng hạ tầng hiện có. Phiếu: Cần GPU 48 GB (Dev/Test), 2×80 GB nếu tự vận hành mô hình. Đề nghị: xác nhận nhu cầu GPU."
     ]
    }
   },
@@ -340,25 +283,12 @@
     "han_p": "03; 06; 06/2027",
     "pb_p": "8.2",
     "dat": [
-     "Theo cấu trúc mẫu v1.2; PdM có điện thoại, email; lãnh đạo chỉ đạo có chức vụ",
-     "2.1 có chatbot Gen AI từ 09/2026, mức \"AI bổ trợ\"",
-     "2.2 (a), (b) có số liệu, nguồn (khoảng 2.000 phiếu hỗ trợ/tháng trên OneBSS); hơn 300.000 khách hàng, doanh thu 2026 162.320 triệu đồng",
-     "2.3 3 bài toán gắn điểm chạm, có đầu vào – xử lý – đầu ra; 2.4 có MISA, Viettel kèm giá",
-     "2.5 tự xây dựng, LLM mã nguồn mở tự host",
-     "3.3 hình thức (1), có cách bán, ra thị trường 03 và 06/2027",
-     "PL, PLO đã ghi (TVAN và Hộ kinh doanh / Trần Lan Hương); lãnh đạo chỉ đạo có điện thoại, email",
-     "2.1 có mức sử dụng: 1.941 request chat 09–12/2026 (log chatbot)",
-     "2.2 đủ (a)–(e) có nguồn; (d) VB 670/VNPT VNP-SP 16/10/2026; (e) nguy cơ mất khoảng 379 triệu đồng kèm cách tính",
-     "3.1 có KR3 Kinh doanh (doanh thu 2027 304.399 triệu đồng)",
-     "3.2 ngưỡng ≥70% trên ≥100 mẫu cho từng bài toán",
-     "3.3 có doanh thu giữ được khoảng 379 triệu đồng, khớp 2.2(e)",
-     "4.1 đã chia GĐ1–GĐ4 cho cả 3 bài toán"
+     "3 bài toán có trong phiếu khớp MM (11,1 MM) và thời hạn 03; 06; 06/2027",
+     "Tự xây dựng, dùng hạ tầng hiện có"
     ],
     "chua": [
-     "Vẫn thiếu bài toán \"Tích hợp Chatbot AI trên QTDV để hướng dẫn thao tác cho nhân viên VNPT\" (2,8 MM IT) đã đăng ký trên sheet",
-     "Phiên bản ghi 8.2, sheet đăng ký ghi 1.0: cần thống nhất",
-     "3.1 chưa có KR Trải nghiệm (bắt buộc); KR1 hạ từ ≥2.000 xuống ≥1.000 phiên/tháng",
-     "3.2 PoC chỉ ghi \"với TT HTKH, TT KHDN – Ban SP VinaPhone\", chưa có số khách hàng, người dùng, địa bàn"
+     "Số bài toán, MM VNPT-IT. Link: 4 bài toán, 13,9 MM. Phiếu: 3 bài toán, 11,1 MM; thiếu \"Tích hợp Chatbot AI trên QTDV\" (2,8 MM). Đề nghị: bổ sung bài toán Chatbot QTDV vào phiếu hoặc xác nhận bỏ.",
+     "Phiên bản. Link: 1.0. Phiếu: 8.2. Đề nghị: xác nhận phiên bản áp dụng."
     ]
    }
   },
@@ -381,30 +311,18 @@
     "url": "phieu/2027/SI/Phieu_dang_ky_TMH_2027_VNPT_eTicket_v1.2_15_12.docx",
     "ngay": "15/12/2026 (gửi 18/12)",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
+    "tt": "Đạt",
     "hm_p": 1,
     "mm_p": 3.5,
     "han_p": "01–03/2027",
     "pb_p": "2.0",
     "dat": [
-     "Theo cấu trúc mẫu v1.2; PdM có điện thoại, email; lãnh đạo chỉ đạo có chức vụ",
-     "2.1 có chatbot Gen AI từ 12/2026, mức \"AI bổ trợ\"",
-     "Lý do chọn có 2.000 khách hàng, doanh thu 2026 8.500 triệu đồng, kế hoạch 2027 15.000 triệu đồng",
-     "2.3 1 bài toán gắn điểm chạm, có đầu vào – xử lý – đầu ra; 2.4 có MISA, Vexere",
-     "2.5 tự xây dựng bằng thư viện Apple, ML Kit trên app",
-     "Phiên bản 2.0 khớp sheet; PL, PLO đã ghi (TVAN và Hộ kinh doanh / Nông Đàm Minh Châu)",
-     "2.2 (a) có số đo 30–45 giây/vé (tự đo 12/2026); (c) có nguồn Apple Vision, ML Kit; (e) nguy cơ mất khoảng 85 triệu đồng kèm cách tính",
-     "2.3 điểm nghẽn có số liệu và nguồn",
-     "3.1 có 3 KR: Sử dụng, Trải nghiệm (số đo gốc 30–45 giây/vé), Kinh doanh (15.000 triệu đồng)",
-     "3.2 ngưỡng OCR ≥70% trên ≥100 ảnh",
-     "3.3 hình thức (1), doanh thu giữ được khoảng 85 triệu đồng có cách tính, ra thị trường 03/2027",
-     "4.1 đã chia GĐ1–GĐ4 (01–03/2027); 3,5 MM khớp đăng ký"
+     "1 bài toán, 3,5 MM VNPT-IT",
+     "Thời gian 01–03/2027",
+     "Phiên bản 2.0",
+     "Tự xây dựng, dùng hạ tầng hiện có, không phát sinh chi phí"
     ],
-    "chua": [
-     "3.2 chưa có PoC (số khách hàng, người dùng, địa bàn)",
-     "2.2 (d) ghi \"Chưa có văn bản chính thức\"",
-     "4.2 QC 0,5 MM chưa ghi tên hoặc pool"
-    ]
+    "chua": []
    }
   },
   {
@@ -432,24 +350,15 @@
     "han_p": "Ra thị trường 06; 06; 07/2027 (kế hoạch kéo đến 12/2027)",
     "pb_p": "2.0",
     "dat": [
-     "Đã bỏ HM Dashboard AI (chuyển NCTX), còn 3 HM đúng đăng ký",
-     "2.2 đủ căn cứ (a)–(e) có văn bản, số liệu (VB 670 VNP, VB 5007, doanh thu 10T/2026 4.411 triệu đồng)",
-     "2.3 có 3 điểm chạm với đầu vào – xử lý – đầu ra; điểm nghẽn ghi nguồn hoặc \"Giả thuyết\" kèm cách đo",
-     "2.4 có 4 đối thủ; 2.5 có phương án phối hợp VNPT AI (mốc API, SLA) và phương án dự phòng",
-     "3.1 có O và 5 KR đủ nhóm, có công thức, người phụ trách ghi họ tên",
-     "3.2 bộ kiểm tra 100 mẫu/HM chấm độc lập, PoC 5–10 DN, ≥500 lượt",
-     "Đủ thông tin chung, mã B023; đã ghi tên lãnh đạo đơn vị (Nguyễn Hồng Nghi)",
-     "2.1 đã sửa: ghi \"Chưa có tính năng AI đang vận hành\", eKYC đang PoC chưa tính",
-     "2.4 đã có giá đối thủ cụ thể (FPT.eContract, MISA AMIS WeSign, Viettel vContract)",
-     "2.5 tích hợp VNPT AI cho cả 3 bài toán, có phương án dự phòng",
-     "3.3 gói Add-on AI eContract 3.000 đồng/lượt, 300.000 lượt = 900 triệu đồng, khớp KR4 (đã giải thích 30 DN × khoảng 1.400 lượt/tháng)",
-     "4.2 đã có BA, Test và tên từng người theo bài toán"
+     "3 bài toán đúng như link (đã bỏ các dòng gạch)",
+     "Phiên bản 2.0",
+     "Đối tác VNPT AI",
+     "Có hình thành gói cước"
     ],
     "chua": [
-     "4.2 MM VNPT-IT 19,2 (4,9 + 6,4 + 7,9), đăng ký 8,7: lệch +10,5 MM, đơn vị đề nghị Ban CLSP cập nhật bảng đăng ký",
-     "KR5 (2) phát hiện sai thẩm quyền ký ≥70%, đăng ký 100% (đơn vị giải trình, đề nghị cập nhật)",
-     "Mốc: ra thị trường 06; 06; 07/2027, đăng ký hoàn thành 05; 07; 09/2027",
-     "2.1 ghi 2 hạng mục TMH 2026 \"chưa hoàn thành\", trong khi theo dõi TMH 2026 ghi cả 2 đã Hoàn thành 08/2026: cần đối soát"
+     "MM VNPT-IT. Link: 8,7 MM (2,7 + 2,5 + 3,5). Phiếu: 19,2 MM (4,9 + 6,4 + 7,9). Đề nghị: xác nhận mức tăng 10,5 MM; đơn vị đã đề nghị Ban CLSP cập nhật.",
+     "Thời gian. Link: Hoàn thành 03; 03; 06/2027. Phiếu: Ra thị trường 06; 06; 07/2027, kế hoạch đến 12/2027. Đề nghị: thống nhất thời hạn hoàn thành.",
+     "Chỉ tiêu phát hiện sai thẩm quyền ký. Link: 100%. Phiếu: ≥70%. Đề nghị: xác nhận chỉ tiêu; đơn vị đã giải trình và đề nghị cập nhật."
     ]
    }
   },
@@ -478,28 +387,13 @@
     "han_p": "04; 04; 02; 06/2027",
     "pb_p": "3.0",
     "dat": [
-     "Đủ thông tin chung",
-     "2.1 có 2 tính năng AI, mức \"AI bổ trợ\"",
-     "2.2 đủ căn cứ (a)–(e); lý do chọn có quy mô 62.000 KH, doanh thu 9T/2026",
-     "2.3 có 4 điểm chạm; điểm nghẽn ghi \"Giả thuyết\" kèm nguồn kiểm chứng",
-     "3.1 có O và 4 KR đủ nhóm, có công thức, người phụ trách ghi họ tên",
-     "3.3 hình thức (1), thời điểm ra thị trường 07/2027",
-     "4.2 MM VNPT-IT 14,7 khớp đăng ký từng HM (thuộc KH NCPB, không cộng vào MM TMH)",
-     "Đã có mã B056 (BUS0A1VITVIT024), PLO Trần Mạnh Tuấn; có ngày lập 14/12/2026",
-     "2.1 kết quả TMH: 2025 hoàn thành 4 HM AI, 2026 hoàn thành 4 HM Voice2Order, chatbot",
-     "2.2 (e) có kịch bản 360–600 triệu đồng có nguy cơ (giả định, ghi rõ cần thay số đo)",
-     "2.4 đã có giá Sapo, KiotViet; HM2 đã có đối thủ (Trợ lý Sapo AI)",
-     "2.5 HM3–4 nêu rõ dùng họ mô hình Qwen4 trên GPU dùng chung",
-     "Thời hạn đã khớp đăng ký: HM1, HM2 04/2027; HM3 02/2027; HM4 06/2027",
-     "KR1, KR3, KR4 đã có số đo gốc (giả định, có kế hoạch đo); KR4 HM2 100%, khớp đăng ký",
-     "4.2 có tên BA, Dev, QC"
+     "4 bài toán, 14,7 MM, khớp từng bài toán",
+     "Thời hạn bài toán 3 (02/2027), bài toán 4 (06/2027)",
+     "Phiên bản 3.0",
+     "Chỉ tiêu 100% yêu cầu được kết nối tổng đài viên"
     ],
     "chua": [
-     "3.2 PoC không cam kết số hộ: chỉ gửi bản thử nghiệm cho ít nhất 2 địa bàn tự chạy, 20 hộ chỉ \"nếu điều kiện cho phép\"",
-     "3.3 hình thức (1) chưa có doanh thu giữ được hoặc tăng thêm kèm cách tính",
-     "4.4 cả 3 dòng chi phí ghi \"Chưa xác định\" (bản trước ghi GPU 0 đồng)",
-     "HM3 Agent TMĐT 4,3 MM dồn trong 01–02/2027 để khớp hạn đăng ký: cần đơn vị xác nhận khả thi",
-     "2.1 kết quả TMH chưa nêu mức đạt so với ngưỡng cam kết (ghi \"đính kèm\")"
+     "Thời hạn bài toán 1, 2. Link: 03/2027. Phiếu: 04/2027 (đúng theo bản chốt 20/11/2026). Đề nghị: xác nhận mốc 04/2027, cập nhật link."
     ]
    }
   },
@@ -522,32 +416,19 @@
     "url": "phieu/2027/SI/Phieu_TMH_2027_VNPT_BHXH_2.0_mau_v1.2%20%283%29.docx",
     "ngay": "14/12/2026 (gửi 18/12)",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
+    "tt": "Đạt",
     "hm_p": 2,
     "mm_p": 6.6,
     "han_p": "06; 06/2027",
     "pb_p": "2.0",
     "dat": [
-     "Đủ thông tin chung",
-     "2.1 ghi rõ chưa có AI",
-     "2.2 có đủ 5 căn cứ; lý do chọn có quy mô 260.000 KH, doanh thu 9T/2026",
-     "2.3 có 2 điểm chạm; điểm nghẽn ghi \"Giả thuyết\" kèm cách kiểm chứng",
-     "3.1 có O và 4 KR đủ nhóm, có công thức, người phụ trách ghi họ tên",
-     "3.2 ≥100 tình huống/HM, có ngưỡng dừng; PoC ≥10 đơn vị tại 2 địa bàn",
-     "3.3 hình thức (1), ra thị trường 07/2027",
-     "Đã có mã B015 (BUS0A1VITVIT008), PLO Trần Mạnh Tuấn; có ngày lập 14/12/2026",
-     "2.1 kết quả TMH ghi \"Chưa thực hiện\"",
-     "2.2 (a) có số giả định 15 phút/hồ sơ, 12% bị trả, kèm kế hoạch đo 03/2027; (b), (c) thêm EFY-eBHXH",
-     "2.4 có 3 dòng đối thủ (MISA, EFY) kèm giá",
-     "2.5 nêu rõ dùng họ mô hình Qwen4 trên GPU dùng chung",
-     "KR1, KR3, KR4 đã có số đo gốc (giả định); KR2 ≥60% đã chốt; KR4 HM2 100% phù hợp, khớp đăng ký",
-     "4.2 6,6 MM khớp đăng ký; đã chuyển 0,5 MM/HM từ Mobile sang tích hợp Web/API; có tên BA, PM"
+     "2 bài toán, 6,6 MM VNPT-IT (3,3 + 3,3)",
+     "Thời gian 03–06/2027",
+     "Phiên bản 2.0",
+     "Chỉ tiêu 100% nghiệp vụ được đề xuất phù hợp",
+     "Tự xây dựng"
     ],
-    "chua": [
-     "3.3 hình thức (1) chưa có doanh thu giữ được hoặc tăng thêm kèm cách tính",
-     "4.4 GPU ghi \"Chưa xác định\" (bản trước ghi 0 đồng)",
-     "2.2 (a) mới là giả định, chưa có số đo thực tế"
-    ]
+    "chua": []
    }
   },
   {
@@ -575,24 +456,15 @@
     "han_p": "05; 05/2027",
     "pb_p": "VNPT AIMS.AI",
     "dat": [
-     "Đủ thông tin chung, có mã định danh AGR0B1VITVIT003 và Line",
-     "2.2 đủ căn cứ (a)–(e), dẫn nhiều văn bản TW và 10 địa bàn; kế hoạch doanh thu 2027 42.000 triệu đồng",
-     "2.3 có 2 điểm chạm với đầu vào – xử lý – đầu ra; OCR có luồng kiểm tra chéo, cán bộ xác nhận",
-     "2.5 tích hợp VNPT-AI (SmartBot, Smart Reader), có phương án dự phòng ĐT ONE AI Platform",
-     "3.1 có O và 5 KR đủ 4 nhóm, có công thức, người phụ trách ghi họ tên; có ngưỡng dừng",
-     "3.2 bộ kiểm tra ≥100 câu hỏi, ≥100 hồ sơ; PoC ≥2 địa bàn/HM",
-     "3.3 hình thức (4) tính theo lượt, có cách tính doanh thu; ra thị trường 06/2027",
-     "4.1 đủ GĐ1–GĐ4 (03–05/2027), tách phần việc VNPT-IT và VNPT-AI",
-     "4.2 MM VNPT-IT 14,0 (8,5 + 5,5) khớp đăng ký, có tên người"
+     "2 bài toán, 14,0 MM VNPT-IT (8,5 + 5,5)",
+     "Thời gian 03–05/2027",
+     "Chatbot: ≥50 kịch bản, chính xác ≥80%, phản hồi ≤15 giây, ≥2 địa bàn",
+     "OCR: ≥2 lĩnh vực, ≥2 địa bàn",
+     "Đối tác VNPT-AI, có hình thành gói cước"
     ],
     "chua": [
-     "Phiên bản ghi \"VNPT AIMS.AI\", đăng ký 3.0.0",
-     "2.3 điểm nghẽn HM1 nói về kiểm tra chất lượng dữ liệu, chưa khớp tính năng chatbot; nguồn chung chung (\"phân tích cơ hội từ các địa bàn\"), chưa ghi \"Giả thuyết\"",
-     "Lý do chọn chưa có doanh thu 2026 của riêng VNPT AIMS (chỉ có doanh thu PL)",
-     "2.4 chỉ 2 đối thủ, chưa có giá",
-     "3.3 chưa có đơn giá theo câu hỏi, theo giao dịch OCR; KR3 chưa có doanh thu mục tiêu",
-     "4.3 đề xuất thêm GPU A30 nhưng RAM, CPU, ổ cứng, PoC, Production để trống; 4.4 chi phí license/API VNPT-AI chưa có giá trị",
-     "3.2 tài liệu ghi tính năng \"sẵn sàng trên môi trường dev/test\" trong khi ra thị trường 06/2027"
+     "Phiên bản. Link: 3.0.0. Phiếu: VNPT AIMS.AI. Đề nghị: xác nhận số phiên bản áp dụng.",
+     "Hạ tầng. Link: Dùng hạ tầng của đơn vị cung cấp giải pháp. Phiếu: Đề xuất thêm 01 GPU A30 cho TT NNS. Đề nghị: xác nhận nhu cầu GPU."
     ]
    }
   },
@@ -621,18 +493,11 @@
     "han_p": "06–09/2027 (PoC 10–12/2027)",
     "pb_p": "1.0.1",
     "dat": [
-     "Đủ thông tin chung: mã EDUAB1VITVIT020, Line/PL/PLO, PdM có điện thoại, email; có tên người lập và lãnh đạo đơn vị",
-     "2.1 ghi đúng \"Chưa có AI\", TMH các năm trước \"Chưa thực hiện\"",
-     "2.2 đủ căn cứ (a)–(e), có nguồn; (e) nguy cơ giảm trên 3.600 triệu đồng; hơn 10.000 trường, doanh thu 10 tháng 2026 trên 30.000 triệu đồng",
-     "2.3 1 bài toán, điểm nghẽn ghi đúng \"Giả thuyết\", có nguồn",
-     "2.5 tự xây dựng, LLM mã nguồn mở trên GPU Công ty hỗ trợ, có mô tả cách làm",
-     "2.4 đã đưa Khanmigo for Teachers, MagicSchool AI vào bảng đối thủ, có giá và nguồn; đối thủ trong nước (Viettel, Quảng Ích) ghi \"chưa có\"",
-     "3.1 có O và 4 KR đủ 4 nhóm, có công thức, người phụ trách, ngưỡng dừng; KR1 có số đo gốc ước tính 90–112 phút, đo chính thức 06/2027; đã điền Nhóm KR và cơ chế rà soát quý",
-     "3.2 ngưỡng ≥90% trên ≥100 mẫu; PoC 50 cơ sở giáo dục 10–12/2027",
-     "3.3 hình thức (1), doanh thu giữ được 36.000 triệu đồng khớp KR3, có cách tính",
-     "4.1 đã chia GĐ1–GĐ4 (06/2027 → 12/2027), kết quả đo được, khớp 3.1, 3.2",
-     "4.2 18,0 MM có PM, QA và tên người; 4.3 đủ Dev/Test, PoC, Production (2×A100 sau PoC); 4.4 7,8 triệu đồng có cách tính",
-     "Có ngày lập phiếu 13/12/2026; số bài toán, MM, thời gian khớp sheet đăng ký"
+     "1 bài toán, 18,0 MM VNPT-IT",
+     "Thời gian 06–09/2027, PoC 50 cơ sở giáo dục 10–12/2027",
+     "Phiên bản 1.0.1",
+     "Chi phí khác 7.800.000 đồng",
+     "Tự phát triển"
     ],
     "chua": []
    }
@@ -656,25 +521,20 @@
     "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_v1.5_vnEdu_LMS.docx",
     "ngay": "12/12/2026",
     "mau": "v1.2",
-    "tt": "Đạt",
+    "tt": "Yêu cầu hoàn thiện",
     "hm_p": 1,
     "mm_p": 24.0,
     "han_p": "01–10/2027 (PoC 09–12/2027)",
     "pb_p": "2.0",
     "dat": [
-     "Đủ thông tin chung: mã EDUAB1VITVIT009, Line/PL/PLO, PdM có điện thoại, email; có tên người lập và lãnh đạo đơn vị",
-     "2.1 nêu 2 tính năng AI (TMH 2025, 2026) và kết quả TMH các năm trước, có bài học rút ra",
-     "2.2 đủ căn cứ (a)–(e), có nguồn; (e) nguy cơ mất 6.467,7 triệu đồng/năm; khoảng 1.000 trường",
-     "2.3 1 bài toán gồm 2 mô đun, có điểm nghẽn, đầu vào – xử lý – đầu ra; 2.4 có 3 đối thủ",
-     "2.5 tự xây dựng, LLM mã nguồn mở + RAG trên khung Toán GDPT 2018",
-     "3.1 có O và 5 KR đủ 4 nhóm, có công thức, số đo gốc, ngưỡng dừng",
-     "3.2 ngưỡng ≥80% trên ≥100 mẫu mỗi mô đun; PoC 20 cơ sở Tiểu học, THCS",
-     "3.3 hình thức (1), doanh thu giữ được 6.467,7 triệu đồng khớp KR4",
-     "4.1 đủ GĐ1–GĐ4 theo từng mô đun (01–12/2027); 4.2 24,0 MM có tên người; 4.4 7,8 triệu đồng có cách tính; 4.5 có CCKT",
-     "v1.5 đã chọn mức \"AI bổ trợ\", ghi người phụ trách từng KR, ghi nguồn điểm nghẽn \"Giả thuyết\", ngày lập 12/12/2026"
+     "1 bài toán, 24,0 MM VNPT-IT",
+     "Chi phí khác 7.800.000 đồng",
+     "PoC 20 cơ sở giáo dục",
+     "Tự phát triển"
     ],
     "chua": [
-     "Phạm vi cấp học: phiếu làm Toán Tiểu học, THCS (lớp 1–9), sheet đăng ký ghi khung THPT – cần đồng bộ sheet"
+     "Phạm vi cấp học. Link: Toán THPT. Phiếu: Toán Tiểu học, THCS (lớp 1–9). Đề nghị: xác nhận cấp học triển khai.",
+     "Thời gian. Link: Hoàn thành 11/2027, PoC 11–12/2027. Phiếu: Hoàn thành 10/2027, PoC 09–12/2027. Đề nghị: thống nhất mốc hoàn thành và PoC."
     ]
    }
   },
@@ -703,24 +563,16 @@
     "han_p": "06; 09/2027",
     "pb_p": "3.x.x",
     "dat": [
-     "Đủ thông tin chung; phiên bản đã sửa thành 3.x.x, khớp sheet",
-     "2.1 ghi \"Chưa có AI\", TMH các năm trước \"Chưa thực hiện\"",
-     "2.2 đủ căn cứ (a)–(e) có số liệu, nguồn (CRM đến 11/2026, CV 4735/VNPTIT-CLSP); lý do chọn có doanh thu 14,672 tỷ đồng, 72.345 license",
-     "2.3 2 bài toán, điểm nghẽn có nguồn, đầu vào – xử lý – đầu ra, dữ liệu \"Sẵn sàng\"; 2.4 3 đối thủ có tính năng, giá và nguồn",
-     "2.5 đã làm rõ nguồn mô hình (GPT-5.4 qua OpenAI API), cách bảo mật dữ liệu và phương án dự phòng",
-     "3.1 có O và 5 KR đủ nhóm; KR3 đã đổi thành doanh thu bổ sung, thu hồi nhờ hệ thống (≥1%, khoảng 170 triệu đồng), tách riêng phần đóng góp của TMH",
-     "3.2 ngưỡng ≥90% trên 100 câu; PoC ≥10 người dùng tại TT ATTT; có danh mục tài liệu",
-     "3.3 hình thức (1), doanh thu ≥170 triệu đồng khớp KR3, có cách tính",
-     "4.1 mỗi bài toán đã đủ GĐ1–GĐ4, có ngày bắt đầu và hoàn thành; bài toán 1 (01–06/2027) khớp thời gian đã thống nhất",
-     "4.2 đã tách MM theo bài toán và vai trò (5,5 + 9,5 = 15,0 MM), khớp sheet, có tên người; 4.5 có nội dung"
+     "15,0 MM VNPT-IT",
+     "Phiên bản 3.x.x",
+     "Tự phát triển, VNPT-AI không tham gia",
+     "Bài toán 1 hoàn thành 06/2027"
     ],
     "chua": [
-     "4.1 bài toán 2 hoàn thành 09/2027; sheet 06/2027, chuyên quản Ban CLSP đã thống nhất với TT ATTT từ 01 đến 06/2027",
-     "Chưa có nội dung \"Xây dựng Dashboard cho kênh bán\" theo đề nghị bổ sung của chuyên quản Ban CLSP trên sheet",
-     "4.4 tổng 54.085.000 đồng, sheet 7.800.000 đồng: phát sinh 46.300.000 đồng phí OpenAI API chưa có trên sheet",
-     "4.4 dòng license Claude ghi 7.785.000 đồng nhưng căn cứ tính ra 7.800.000 đồng: sửa lại, tổng thành 54.100.000 đồng",
-     "2.2 (c) và 4.3 vẫn ghi không kết nối ra ngoài, trái với 2.5 (gửi dữ liệu ra OpenAI API)",
-     "2.5 chưa chốt có được phép gửi số liệu kinh doanh (đã tổng hợp, ẩn danh) ra OpenAI: nếu không được phải tự chạy mô hình trên SecLAB, bổ sung GPU ở 4.3 và tính lại chi phí"
+     "Thời hạn bài toán 2. Link: 06/2027. Phiếu: 09/2027. Đề nghị: đưa về 06/2027 hoặc xác nhận lại thời hạn với chuyên quản.",
+     "Dashboard cho kênh bán. Link: Chuyên quản Ban CLSP đề nghị bổ sung. Phiếu: Chưa có. Đề nghị: bổ sung vào phiếu.",
+     "Chi phí khác. Link: 7.800.000 đồng (license Claude). Phiếu: 54.085.000 đồng (thêm OpenAI API 46.300.000 đồng). Đề nghị: xác nhận chi phí tăng thêm, cập nhật link.",
+     "Kết nối ra ngoài. Link: Hạ tầng nội bộ, không kết nối ra ngoài. Phiếu: Gửi dữ liệu ra OpenAI API. Đề nghị: xác nhận phương án xử lý dữ liệu."
     ]
    }
   },
@@ -749,20 +601,16 @@
     "han_p": "BT1 02–06/2027; BT2 06–10/2027",
     "pb_p": "2.0",
     "dat": [
-     "Đủ thông tin chung, có mã GOVAB1VITVIT059",
-     "2.1 ghi đúng \"Chưa có AI\", TMH các năm trước \"Chưa thực hiện\"",
-     "2.2 có đủ 5 căn cứ (a)–(e), dẫn NĐ 335/2025, Luật AI 134/2025",
-     "2.3 2 bài toán gắn điểm chạm, có số liệu điểm nghẽn, mức sẵn sàng dữ liệu",
-     "2.5 tự xây dựng, có mô tả cách làm (kho văn bản, LLM + RAG, hạ tầng GPU đơn vị)",
-     "3.2 ngưỡng trên 100 câu hỏi/100 đối tượng; PoC Bộ VHTTDL, UBND Cà Mau",
-     "4.2 8,5 MM (4,5 + 4,0) khớp đăng ký, có tên người; 4.3 có Dev/Test, PoC"
+     "2 bài toán, 8,5 MM VNPT-IT (4,5 + 4,0)",
+     "Phiên bản 2.x",
+     "Tự xây dựng"
     ],
     "chua": [
-     "2.2 cột Nguồn, thời điểm số liệu để trống ở (a)–(d)",
-     "3.1 có 7 KR (mẫu 3–5); KR1, KR2, KR5 chưa có công thức; số đo gốc chưa ghi ngày đo; KR3 công thức chia sai mẫu số",
-     "3.3 chọn hình thức (3) nhưng Thông tin gói cước ghi \"Không\" (thiếu tên gói, cách tính, giá)",
-     "3.3 doanh thu 10 tỷ đồng là giá trị hợp đồng của 2 khách hàng, chưa tách phần do AI mang lại",
-     "2.4 chỉ có 1 đối thủ (FPT); (b) nêu MISA, Viettel nhưng bảng chưa có"
+     "Thời gian. Link: Bài toán 1: 04–06/2027; bài toán 2: 07–09/2027. Phiếu: Bài toán 1: 02–05/2027, ra thị trường 06/2027; bài toán 2: 06–09/2027, ra thị trường 10/2027. Đề nghị: thống nhất thời gian.",
+     "Chỉ tiêu trích dẫn đúng (bài toán 1). Link: ≥95%. Phiếu: ≥90%. Đề nghị: thống nhất chỉ tiêu.",
+     "Chỉ tiêu đề xuất được chấp nhận (bài toán 2). Link: ≥80%. Phiếu: 50%. Đề nghị: thống nhất chỉ tiêu.",
+     "PoC. Link: ≥3 đơn vị mỗi bài toán. Phiếu: ≥2 đơn vị mỗi bài toán. Đề nghị: thống nhất quy mô PoC.",
+     "Ý kiến chuyên quản về MM. Link: Chuyên quản đề nghị giảm MM còn 1–2. Phiếu: Giữ 4,5 + 4,0 MM. Đề nghị: đơn vị xác nhận lại MM với chuyên quản."
     ]
    }
   },
@@ -791,26 +639,15 @@
     "han_p": "01–06/2027 (PoC mở rộng đến 12/2027)",
     "pb_p": "v6",
     "dat": [
-     "Đủ thông tin chung, lãnh đạo chỉ đạo có chức vụ",
-     "2.1 liệt kê 10 tính năng AI đã có (TMH 2026), mức \"AI bổ trợ\"; đã bổ sung kết quả TMH 2026 (triển khai tại Hà Nội, Cà Mau, Bộ KH&CN) và nguyên nhân tính năng ít dùng",
-     "2.2 có đủ 5 căn cứ (a)–(e); 23/34 tỉnh, doanh thu đến 11/2026 98,7 tỷ đồng",
-     "2.3 3 bài toán có điểm chạm, điểm nghẽn, nguồn; 2.4 4 đối thủ",
-     "3.1 có O và 5 KR đủ 4 nhóm, đã ghi người phụ trách từng KR, có ngưỡng dừng <30% sau 3 tháng",
-     "3.2 bộ kiểm tra ≥100 mẫu từng bài toán; PoC đã ghi số đơn vị (An Giang 01–02, VNPT-IT 01, Cà Mau 01–02); ngưỡng BT1 ≥70% đã khớp 4.1",
-     "3.3 hình thức (3), cách tính theo sản lượng, ban hành 07/2027, doanh thu 5 tỷ đồng khớp KR4",
-     "4.1 cột Bắt đầu đã chuyển sang 01/2027; 4.3 đã có dòng Production (sizing khi thực hiện)",
-     "4.2 21,0 MM (10 + 6 + 5) khớp đăng ký, có tên người; 4.4 có giá trị, căn cứ"
+     "3 bài toán, 21,0 MM VNPT-IT (10,0 + 6,0 + 5,0)",
+     "Thời hạn 06; 03; 03/2027",
+     "Có hình thành gói cước"
     ],
     "chua": [
-     "Thiếu 4 bài toán so với thông tin Slide tổng hợp báo cáo Miền SX với a Luân (slide 7 bài toán, phiếu 3 bài toán)",
-     "3.2 ngưỡng BT2 phát hiện ≥70% lỗi thể thức, lệch với 4.1 ghi ≥90%",
-     "4.1 nội dung GĐ1 của BT1, BT2 vẫn ghi 12/2026, lệch với cột Bắt đầu 01/2027",
-     "2.1 mức sử dụng mới ghi nơi triển khai, chưa có số đo (chưa đo thì ghi \"Chưa đo\"); kết quả TMH 2026 chưa nêu mức đạt so với ngưỡng đã cam kết",
-     "2.2 (e) chưa nêu doanh thu có nguy cơ mất",
-     "2.5 BT1 ghi 2 hướng (tự xây dựng; hợp tác \"Công ty AI\") nhưng chưa rõ tên đối tác, phần việc mỗi hướng; BT2 còn để 3 phương án đối tác",
-     "3.1 KR1 (2 tiếng/văn bản), KR4 (1 tỷ đồng) chưa ghi ngày đo, nguồn số đo gốc; KR4 chưa có công thức tính",
-     "3.2 PoC chưa ghi số người dùng",
-     "3.3 chưa có giá dự kiến cụ thể"
+     "Phiên bản. Link: iOffice v5. Phiếu: iOffice v6. Đề nghị: xác nhận phiên bản; chuyên quản ghi áp dụng cả v5 và v6.",
+     "Thời gian bắt đầu bài toán 1, 2. Link: 12/2026. Phiếu: 01/2027. Đề nghị: xác nhận mốc bắt đầu, cập nhật link.",
+     "Đối tác tích hợp AI (bài toán 1). Link: Tự xây dựng. Phiếu: 2 hướng: tự xây dựng hoặc hợp tác \"Công ty AI\". Đề nghị: xác nhận hình thức và tên đối tác.",
+     "Chi phí khác. Link: Để trống. Phiếu: 35.239.200 đồng. Đề nghị: bổ sung chi phí trên link."
     ]
    }
   },
@@ -833,27 +670,19 @@
     "url": "phieu/2027/DAS/Phieu_dang_ky_TMH_SPDV_ECABINET_2027_v2.1.docx",
     "ngay": "10/12/2026",
     "mau": "v1.2",
-    "tt": "Đạt",
+    "tt": "Yêu cầu hoàn thiện",
     "hm_p": 1,
     "mm_p": 3.0,
     "han_p": "01–06/2027",
     "pb_p": "2.0",
     "dat": [
-     "Đủ thông tin chung, lãnh đạo chỉ đạo có chức vụ; có chữ ký, ngày lập 10/12/2026",
-     "2.1 có 3 tính năng AI đang có (Speech to text 200 giờ/30 đơn vị năm 2026), mức \"AI bổ trợ\"",
-     "2.2 đủ căn cứ (a)–(e); (e) nêu cơ hội 16.000 triệu đồng tại VP UBND TP.HCM; 540 cơ quan, doanh thu 2026 4.008,6 triệu đồng",
-     "2.3 1 bài toán, điểm nghẽn ghi đúng \"Giả thuyết\", có nguồn đề xuất VNPT HCM",
-     "2.5 hợp tác TEFLI, có phương án Cloud/On-premise, quyền dữ liệu, SLA, điều kiện chống phụ thuộc",
-     "3.1 có O và 5 KR đủ 4 nhóm, có công thức, người phụ trách, cơ chế rà soát quý",
-     "3.2 bộ kiểm thử ≥100 mẫu; PoC VP UBND TP.HCM (5 lãnh đạo, 5 thư ký, ≥20 cuộc họp); có DPIA, ATTT",
-     "3.3 hình thức (3), có tên gói, giá 150–250 triệu đồng/năm, doanh thu 2027 300 triệu đồng khớp KR3, ra thị trường 07/2027",
-     "4.1 đủ GĐ1–GĐ4 (01–06/2027); 4.2 3,0 MM theo vai trò, có tên"
+     "1 bài toán, 3,0 MM VNPT-IT",
+     "Thời gian 01–06/2027",
+     "Phiên bản 2.0"
     ],
     "chua": [
-     "Mã định danh ghi \"VNPT eCabinet\", chưa phải mã theo Danh mục (chưa có thì ghi \"Chưa có\")",
-     "4.3 Production chưa có cấu hình (chờ TEFLI, chốt GĐ1)",
-     "4.4 bản quyền On-premise TEFLI chưa có giá",
-     "KR1 số đo gốc 50 phút còn là ước tính, đo chuẩn trong 01/2027"
+     "Đối tác tích hợp AI. Link: Cột đối tác ghi \"Tự xây dựng\", phần việc ghi hợp tác đối tác ngoài. Phiếu: Mua hoặc hợp tác với TEFLI. Đề nghị: xác nhận đối tác, sửa cột đối tác trên link.",
+     "Chi phí khác. Link: Để trống. Phiếu: 66.000.000 đồng thuê Cloud TEFLI 6 tháng. Đề nghị: bổ sung chi phí trên link."
     ]
    }
   },
@@ -882,22 +711,16 @@
     "han_p": "03/2027–12/2027",
     "pb_p": "v1.1",
     "dat": [
-     "Đủ thông tin chung: mã BUS0A3VITVIT027, v1.1, Vệ tinh, Line/PL/PLO, PdM có điện thoại và email, lãnh đạo chỉ đạo có chức vụ",
-     "2.1 ghi đúng \"Chưa có AI\", TMH các năm trước \"Chưa thực hiện\"",
-     "2.2 đủ căn cứ (a)–(e); (a)–(d) có số liệu, nguồn (14,2 triệu người cao tuổi, 400 cơ sở dưỡng lão)",
-     "2.3 1 hạng mục, 3 kịch bản UC1–UC3, có điểm nghẽn, nguồn, đầu vào – xử lý – đầu ra",
-     "2.4 4 nhóm đối thủ, có giá và nguồn; 2.5 ghi rõ phần VNPT-AI/đối tác và phần MDS tự làm",
-     "3.1 có O và 5 KR, có KR Trải nghiệm và Kinh doanh, có công thức, số đo gốc, cơ chế rà soát theo quý",
-     "3.2 ngưỡng chất lượng trên bộ kiểm thử ≥100 mẫu; có URD, PRD/SRS, HDSD",
-     "4.1 đủ GĐ1–GĐ4 trong 2027; 4.2 5,0 MM tách theo vai trò, có tên",
-     "4.3 đủ Dev/Test, Staging, Production; 4.4 6 triệu đồng có căn cứ; 4.5 có nhu cầu CCKT"
+     "1 bài toán, 5,0 MM VNPT-IT",
+     "Phiên bản v1.1"
     ],
     "chua": [
-     "3.1 KR chưa ghi người phụ trách (họ tên)",
-     "3.1 KR3, KR4 là dạng \"hoàn thành\" (kiểm thử, thủ tục gói cước), KR Kinh doanh chưa có chỉ tiêu doanh thu hoặc khách hàng",
-     "3.2 không có PoC (phiếu ghi \"chưa xác định điểm PoC\"), mẫu yêu cầu PoC có số khách hàng, người dùng, địa bàn",
-     "3.3 chưa chọn rõ 1 trong 4 hình thức (ghi \"trọn gói/add-on\"); chưa có tên gói, giá dự kiến; doanh thu kỳ vọng 2027 chưa có (để sang 2028)",
-     "2.2 (e) chưa nêu doanh thu có nguy cơ mất; lý do chọn sản phẩm thiếu quy mô khách hàng, doanh thu 2026"
+     "Trạng thái dòng đăng ký. Link: Đang gạch ngang. Phiếu: Đơn vị vẫn đăng ký, Ban CLSP đã đưa vào danh sách. Đề nghị: bỏ gạch dòng iAlert trên link.",
+     "Thời gian. Link: 03–09/2027. Phiếu: 03–12/2027. Đề nghị: thống nhất thời hạn.",
+     "Đối tác tích hợp AI. Link: Tự xây dựng. Phiếu: VNPT-AI (ưu tiên) hoặc đối tác. Đề nghị: xác nhận hình thức thực hiện.",
+     "Phạm vi kỹ thuật. Link: Audio AI trên thiết bị biên, xử lý tại chỗ. Phiếu: Audio AI và Camera AI chạy tập trung trên GPU. Đề nghị: thống nhất phương án kỹ thuật.",
+     "PoC. Link: PoC tại hộ gia đình. Phiếu: Chưa triển khai PoC. Đề nghị: xác nhận có làm PoC hay không.",
+     "Chi phí khác. Link: Để trống. Phiếu: 6.000.000 đồng (thiết bị đeo, camera IP). Đề nghị: bổ sung chi phí trên link."
     ]
    }
   },
@@ -926,27 +749,15 @@
     "han_p": "08; 10/2027",
     "pb_p": "2.0.0",
     "dat": [
-     "Có O và 5 KR đủ 4 nhóm, có công thức",
-     "2.2 đủ căn cứ (a)–(e), dẫn văn bản cụ thể (NĐ 372/2026, Luật AI, NĐ 37/2026, CV 5563)",
-     "2.3 có 2 điểm chạm với đầu vào – xử lý – đầu ra; điểm nghẽn ghi \"Giả thuyết\" kèm cách kiểm chứng",
-     "2.4 có 3 đối thủ (iCheck, VinaCheck, Viettel vMark)",
-     "2.5 tự xây dựng trên mô hình mã nguồn mở, có phương án dự phòng VNPT SmartBot",
-     "3.2 bộ 200 câu hỏi, 300 tình huống gán nhãn; PoC ≥2 địa bàn/HM",
-     "4.1 đủ GĐ1–GĐ4 trong 04–10/2027",
-     "4.2 tách MM theo HM và vai trò, có tên người; 4.3 có cấu hình chi tiết 3 môi trường"
+     "2 bài toán, 18,7 MM VNPT-IT (9,8 + 8,9)",
+     "Thời gian 04–08/2027 và 04–10/2027",
+     "Phiên bản 2.0.0",
+     "Tự xây dựng, VNPT-AI không tham gia"
     ],
-    "chua": [
-     "Sản phẩm chưa có trong danh sách đăng ký TMH 2027 chốt 20/11/2026: cần Ban CLSP quyết định có bổ sung hay không",
-     "Mã định danh SPDV và tên Line còn trống; còn nhiều đoạn bôi vàng chưa chốt",
-     "v7.2 viết lại 2.2 (a) và lý do chọn theo hướng chuyển dữ liệu từ bản 1.0 sang 2.0, nhưng 2.2 (e) và 2.3 HM1 vẫn ghi khách hàng phải khởi tạo lại dữ liệu: cần thống nhất",
-     "Lý do chọn vẫn thiếu quy mô khách hàng, doanh thu 2026; (a) chưa có số yêu cầu hỗ trợ (đo 03/2027)",
-     "2.4 chưa có giá bán của đối thủ",
-     "3.3 gói \"Chống giả thông minh\" chưa có giá; KR3 chưa có doanh thu mục tiêu",
-     "KR1, KR2, KR4, KR5 chưa có số đo gốc (tính năng mới)",
-     "4.2 có 3,2 MM nhân sự sẽ tuyển mới (BA, QA) ghi tên tạm \"Nguyễn Văn A/B\"",
-     "4.3 cần GPU A100 80 GB và A30 24 GB cho Production nhưng 4.4 ghi không phát sinh chi phí: cần xác nhận nguồn GPU"
-    ],
-    "kq": "Yêu cầu hoàn thiện"
+    "chua": [],
+    "kq": "Đạt",
+    "hm_dk": 2,
+    "mm_dk": 18.7
    }
   },
   {
@@ -974,27 +785,18 @@
     "han_p": "06; 09; 12/2027 (3 đợt)",
     "pb_p": "2.0.0",
     "dat": [
-     "2.2 đủ căn cứ (a)–(e), có số liệu thị trường và văn bản",
-     "2.3 có 7 điểm chạm với đầu vào – xử lý – đầu ra",
-     "2.4 có 4 đối thủ, có giá NextFarm",
-     "2.5 nêu 3 nhóm lõi dùng chung, có phương án dự phòng VNPT-AI",
-     "3.1 có O và 7 KR có công thức",
-     "3.2 bộ kiểm thử 100–200 mẫu/HM; PoC ≥2 HTX/HM",
-     "4.1 đủ GĐ1–GĐ4 cho từng HM, chia 3 đợt trong 2027",
-     "4.2 tách MM theo 7 HM và vai trò (tổng 88,0)"
+     "7 bài toán đúng như link",
+     "Thời gian GreenGuard 03–06/2027",
+     "VNPT-IT tự phát triển"
     ],
     "chua": [
-     "Sản phẩm chưa có trong danh sách đăng ký TMH 2027 chốt 20/11/2026: cần Ban CLSP quyết định có bổ sung hay không",
-     "Quy mô lớn: 7 HM, 88,0 MM VNPT-IT (gấp nhiều lần SP khác); đề nghị chọn HM ưu tiên",
-     "Mã định danh SPDV và tên Line còn trống; còn nhiều đoạn bôi vàng chưa chốt",
-     "(a) số khách hàng hiện hữu \"cần bổ sung\"; lý do chọn thiếu doanh thu 2026",
-     "2.3 điểm nghẽn chưa ghi \"Giả thuyết\" hoặc nguồn cụ thể",
-     "KR2 xếp nhóm \"Sử dụng\" nhưng đo thời gian; chưa có KR đo mức sử dụng thực tế",
-     "3.3 chưa có giá gói add-on; KR3 chưa có doanh thu add-on",
-     "Đợt 3 (GreenDoctor, GreenAudit, GreenCert) PoC 12/2027, không kịp kiểm định trước khi ra thị trường trong năm",
-     "4.2 chưa có tên nhân sự; 4.3 RAM, CPU, ổ cứng và GPU Production còn \"cần bổ sung\", GPU dùng chung cụm AIMS 3.0"
+     "MM VNPT-IT. Link: 52,5 MM (Voice 7,3; Field 6,9; Doctor 8,8; Audit 7,4; Cert 6,9; Guard 8,9; Nutri 6,3). Phiếu: 88,0 MM (Voice 11,5; Field 11,5; Doctor 14,0; Audit 12,0; Cert 14,0; Guard 13,5; Nutri 11,5). Đề nghị: xác nhận mức tăng 35,5 MM.",
+     "Thời gian. Link: Voice, Audit, Guard 03–06/2027; Field, Doctor, Cert, Nutri 06–10/2027. Phiếu: Guard, Nutri 03–06/2027; Voice, Field 06–09/2027; Doctor, Audit, Cert 09–12/2027. Đề nghị: thống nhất thời gian từng bài toán.",
+     "Hạ tầng. Link: Có cấu hình chi tiết. Phiếu: RAM, CPU, ổ cứng, GPU Production ghi \"cần bổ sung\". Đề nghị: đưa cấu hình trên link vào phiếu."
     ],
-    "kq": "Yêu cầu hoàn thiện"
+    "kq": "Yêu cầu hoàn thiện",
+    "hm_dk": 7,
+    "mm_dk": 52.5
    }
   }
  ],
@@ -1549,561 +1351,39 @@
    "lan": 1
   },
   {
-   "sp": "VNPT eDiG",
-   "nd": "Chi phí khác",
-   "dk": "10.600.000 đồng",
-   "p": "10.398.960 đồng (2 tài khoản Claude × 9 tháng)",
-   "md": "Cần sửa",
-   "dn": "Thống nhất một con số",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT eDiG",
-   "nd": "Gói cước",
-   "dk": "Tính năng bổ sung",
-   "p": "Tính phí theo trang qua API, gói on-prem; doanh thu kỳ vọng 3,5 tỷ đồng",
-   "md": "Cần làm rõ",
-   "dn": "Cập nhật cột gói cước trên sheet theo phiếu",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT eDiG",
-   "nd": "Chỉ tiêu",
-   "dk": "Bóc tách 90%, khoảng 8 giây/trang",
-   "p": "≥90%, ≤15 giây/trang (≤30 giây gồm xác nhận)",
-   "md": "Cần sửa",
-   "dn": "Thống nhất thời gian xử lý",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT eDiG",
-   "nd": "Hạng mục",
-   "dk": "9 dòng theo giai đoạn",
-   "p": "4 UC; mục 4.2 gom 1 dòng 36 MM",
-   "md": "Lưu ý",
-   "dn": "Tách MM theo 4 UC ở cả phiếu và sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT DMIT Platform",
-   "nd": "Hạng mục",
-   "dk": "1 dòng, 3 hợp phần",
-   "p": "4 hạng mục, 7 kịch bản (thêm Hạng mục 4 đọc báo cáo, hồ sơ giấy)",
-   "md": "Cần làm rõ",
-   "dn": "Cập nhật sheet theo phiếu nếu Ban CLSP đồng ý",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT DMIT Platform",
-   "nd": "MM VNPT-IT",
-   "dk": "6,0 MM",
-   "p": "7,5 MM (6,0 cho HM1–3, 1,5 cho HM4)",
-   "md": "Cần làm rõ",
-   "dn": "Đồng bộ sheet nếu Ban CLSP đồng ý",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT DMIT Platform",
-   "nd": "Phiên bản",
-   "dk": "v1.1",
-   "p": "1.0",
-   "md": "Cần sửa",
-   "dn": "Xác nhận phiên bản áp dụng",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT DMIT Platform",
-   "nd": "Gói cước",
-   "dk": "Cột gói cước chép nội dung CCKT",
-   "p": "Hình thức (3): gói \"Dự báo và Cảnh báo sớm\", \"Trợ lý hỏi đáp\"",
-   "md": "Cần sửa",
-   "dn": "Sửa cột gói cước trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT Smart Tourism",
-   "nd": "Thời hạn",
-   "dk": "01/2027 – 03/2027",
-   "p": "01/2027 – 04/2027; ra thị trường 08/2027",
-   "md": "Cần sửa",
-   "dn": "Đồng bộ thời hạn",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT Smart Tourism",
-   "nd": "Đối tác AI",
-   "dk": "VNPT-AI, đối tác nước ngoài",
-   "p": "VNPT AI; dự phòng mã nguồn mở trên VNPT Cloud; không dùng AI nước ngoài",
-   "md": "Cần sửa",
-   "dn": "Bỏ \"đối tác nước ngoài\" trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT Smart Tourism",
-   "nd": "Chỉ tiêu",
-   "dk": "Gợi ý phù hợp ≥80%; giảm 50% thời gian lập lịch trình",
-   "p": "≥90% lịch trình hợp lệ; hài lòng ≥75%; chấp nhận ≥30%",
-   "md": "Cần sửa",
-   "dn": "Thống nhất theo OKR trong phiếu",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT Smart Tourism",
-   "nd": "Hạ tầng",
-   "dk": "Dùng hạ tầng hiện có",
-   "p": "GPU 1×48 GB cho Dev/Test; nếu tự vận hành mô hình thì Production 2×80 GB; CCKT đề nghị Công ty bố trí GPU",
-   "md": "Cần làm rõ",
-   "dn": "Đồng bộ sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT Smart Tourism",
-   "nd": "MM VNPT-IT",
-   "dk": "9,2 MM",
-   "p": "9,2 MM, thêm khoảng 3,8 MM việc 05–08/2027 ngoài đăng ký",
-   "md": "Cần làm rõ",
-   "dn": "Đăng ký đủ hoặc ghi rõ phần 3,8 MM không thuộc TMH",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT Smart Tourism",
-   "nd": "Gói cước",
-   "dk": "Trống",
-   "p": "Hình thức (1), từ 2028 chuyển add-on",
-   "md": "Lưu ý",
-   "dn": "Điền cột gói cước trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iAlert",
-   "nd": "Trạng thái dòng trên sheet",
-   "dk": "Đang gạch ngang",
-   "p": "Đơn vị vẫn đăng ký",
-   "md": "Lệch",
-   "dn": "Ban CLSP/đơn vị bỏ gạch dòng iAlert trên sheet TMH",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iAlert",
-   "nd": "Đối tác tích hợp AI",
-   "dk": "Tự xây dựng; VNPT-AI để trống",
-   "p": "VNPT-AI (ưu tiên) hoặc đối tác cho Audio AI, Camera AI",
-   "md": "Lệch",
-   "dn": "Cập nhật cột Đối tác và Phần việc VNPT-AI trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iAlert",
-   "nd": "Phạm vi kỹ thuật",
-   "dk": "Audio AI trên thiết bị biên, không dùng camera, xử lý tại chỗ",
-   "p": "Audio AI + Camera AI + AI Fusion chạy tập trung trên GPU",
-   "md": "Lệch",
-   "dn": "Thống nhất phương án, sửa nội dung trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iAlert",
-   "nd": "Thời gian",
-   "dk": "03/2027 – 09/2027",
-   "p": "03/2027 – 12/2027",
-   "md": "Lệch",
-   "dn": "Thống nhất thời hạn, sửa sheet hoặc phiếu",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iAlert",
-   "nd": "PoC",
-   "dk": "PoC tại hộ gia đình (GĐ4)",
-   "p": "Chưa triển khai PoC thực tế",
-   "md": "Lệch",
-   "dn": "Bổ sung PoC vào phiếu hoặc bỏ trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iAlert",
-   "nd": "MM VNPT-IT theo giai đoạn",
-   "dk": "0,75 / 1,3 / 1,35 / 1,6 = 5,0; tách AI 3,5 MM",
-   "p": "Tổng 5,0; PM 0,4, BA 0,3, Dev 3,8, Test 0,5",
-   "md": "Lệch nhẹ",
-   "dn": "Tổng khớp; thống nhất cách chia vai trò",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iAlert",
-   "nd": "Chi phí khác",
-   "dk": "Trống",
-   "p": "6.000.000 đồng (thiết bị đeo, camera IP)",
-   "md": "Lệch",
-   "dn": "Điền chi phí khác trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iAlert",
-   "nd": "Gói cước",
-   "dk": "Trống",
-   "p": "Gói thiết bị + add-on AI, ban hành Q4/2027",
-   "md": "Lưu ý",
-   "dn": "Điền cột gói cước trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT Check",
-   "nd": "Danh sách đăng ký",
-   "dk": "Không có",
-   "p": "2 HM: Trợ lý AI CSKH 24/7 (9,8 MM), Chống giả mạo thông minh (8,9 MM)",
-   "md": "Cần làm rõ",
-   "dn": "Ban CLSP quyết định bổ sung vào sheet TMH hoặc không",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT Check",
-   "nd": "Hạ tầng",
-   "dk": "–",
-   "p": "GPU A100 80 GB (Dev/Test), A100 80 GB + A30 24 GB (Production)",
-   "md": "Cần làm rõ",
-   "dn": "Xác nhận nguồn GPU",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT Green",
-   "nd": "Danh sách đăng ký",
-   "dk": "Không có",
-   "p": "7 HM, 88,0 MM VNPT-IT",
-   "md": "Cần làm rõ",
-   "dn": "Ban CLSP quyết định bổ sung, đề nghị chọn HM ưu tiên",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT Green",
-   "nd": "Thời hạn",
-   "dk": "–",
-   "p": "Đợt 3 hoàn thành PoC 12/2027",
-   "md": "Cần sửa",
-   "dn": "Lùi về trước để kịp kiểm định, ra thị trường trong 2027",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT AIMS",
-   "nd": "Phiên bản",
-   "dk": "3.0.0",
-   "p": "VNPT AIMS.AI",
-   "md": "Cần sửa",
-   "dn": "Thống nhất tên phiên bản",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT AIMS",
-   "nd": "Hạ tầng",
-   "dk": "Dùng hạ tầng VNPT-AI",
-   "p": "Đề xuất thêm 01 GPU A30 cho TT NNS",
-   "md": "Cần làm rõ",
-   "dn": "Xác nhận nhu cầu GPU, bổ sung cấu hình",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT AIMS",
-   "nd": "Gói cước",
-   "dk": "–",
-   "p": "Hình thức (4): tính theo câu hỏi, theo giao dịch OCR; giá chưa có, dự kiến 06/2027",
-   "md": "Lưu ý",
-   "dn": "Điền cột gói cước trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT AIMS",
-   "nd": "MM VNPT-IT, thời hạn",
-   "dk": "14,0 MM; 05/2027",
-   "p": "14,0 MM (8,5 + 5,5); 03–05/2027",
-   "md": "Lưu ý",
-   "dn": "Khớp",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT Check",
-   "nd": "Chuyển dữ liệu bản 1.0",
-   "dk": "–",
-   "p": "Lý do chọn (v7.2): chuyển dữ liệu 1.0 sang 2.0; mục 2.2 (e), 2.3 HM1: khách hàng khởi tạo lại",
-   "md": "Cần sửa",
-   "dn": "Thống nhất một phương án trong toàn phiếu",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT eCabinet",
-   "nd": "Đối tác tích hợp AI",
-   "dk": "Tự xây dựng (phần việc ghi hợp tác đối tác ngoài)",
-   "p": "Mua hoặc hợp tác: TEFLI (license/thuê dịch vụ)",
-   "md": "Lệch",
-   "dn": "Sửa cột Đối tác tích hợp AI trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT eCabinet",
-   "nd": "Chi phí khác",
-   "dk": "Trống",
-   "p": "66.000.000 đồng thuê Cloud TEFLI 6 tháng; license On-premise chưa có giá",
-   "md": "Lệch",
-   "dn": "Điền chi phí khác trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT eCabinet",
-   "nd": "Hạ tầng",
-   "dk": "Dùng hạ tầng hiện có",
-   "p": "Dev/PoC dùng hạ tầng hiện có; Production On-premise, cấu hình chốt GĐ1",
-   "md": "Lưu ý",
-   "dn": "Bổ sung hạ tầng Production trên sheet khi chốt",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT eCabinet",
-   "nd": "Lợi ích, gói cước",
-   "dk": "Bổ sung tiện ích cho khách hàng",
-   "p": "Add-on AI, doanh thu 2027 300 triệu đồng",
-   "md": "Lưu ý",
-   "dn": "Cập nhật lợi ích, gói cước trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT ĐGCB",
-   "nd": "Thời gian",
-   "dk": "BT1 04–06/2027; BT2 07–09/2027",
-   "p": "BT1 02–06/2027; BT2 06–10/2027",
-   "md": "Lệch",
-   "dn": "Thống nhất thời gian giữa phiếu và sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT ĐGCB",
-   "nd": "PoC",
-   "dk": "≥3 đơn vị, ≥30 người dùng (BT1); ≥3 đơn vị (BT2)",
-   "p": "≥2 đơn vị, ≥50 người dùng (BT1); ≥2 đơn vị (BT2)",
-   "md": "Lệch",
-   "dn": "Thống nhất quy mô PoC",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT ĐGCB",
-   "nd": "Ngưỡng chấp nhận đề xuất (BT2)",
-   "dk": "≥80% đề xuất được chấp nhận hoặc chỉnh nhỏ",
-   "p": "50% (KR Chất lượng AI)",
-   "md": "Lệch",
-   "dn": "Thống nhất ngưỡng",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT ĐGCB",
-   "nd": "Lợi ích dự kiến 2027",
-   "dk": "0 triệu đồng",
-   "p": "Doanh thu 10 tỷ đồng (KR Kinh doanh)",
-   "md": "Lệch",
-   "dn": "Cập nhật lợi ích trên sheet, tách phần doanh thu do AI",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iOffice",
-   "nd": "Phiên bản",
-   "dk": "iOffice v5",
-   "p": "iOffice v6",
-   "md": "Lệch",
-   "dn": "Thống nhất phiên bản",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iOffice",
-   "nd": "Đối tác tích hợp AI (BT1)",
-   "dk": "Tự xây dựng",
-   "p": "2 hướng: tự xây dựng; hợp tác với \"Công ty AI\" (chưa rõ tên)",
-   "md": "Lệch",
-   "dn": "Thống nhất hình thức, ghi rõ tên đối tác",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iOffice",
-   "nd": "Chi phí khác",
-   "dk": "Trống",
-   "p": "35.239.200 đồng (Claude Max 31.500.000; LuatVietnam 3.739.200)",
-   "md": "Lệch",
-   "dn": "Điền chi phí khác trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iOffice",
-   "nd": "Thời gian",
-   "dk": "BT1 12/2026–06/2027; BT2 12/2026–03/2027; BT3 01–03/2027",
-   "p": "BT1 01–06/2027; BT2, BT3 01–03/2027; thêm PoC mở rộng và kênh bán 04–12/2027",
-   "md": "Lệch",
-   "dn": "Cập nhật mốc bắt đầu BT1, BT2 trên sheet thành 01/2027; sửa GĐ1 trong phiếu cho khớp",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iOffice",
-   "nd": "Lợi ích, gói cước",
-   "dk": "0 triệu đồng; chưa tính giá",
-   "p": "Gói AI theo sản lượng, doanh thu 2027 5 tỷ đồng",
-   "md": "Lệch",
-   "dn": "Cập nhật lợi ích, gói cước trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT VSR",
-   "nd": "Đối tác tích hợp AI",
-   "dk": "Tự thực hiện; VNPT-AI \"Không tham gia\"",
-   "p": "Tích hợp VNPT-AI (LLM/API)",
-   "md": "Lệch",
-   "dn": "Sửa cột Đối tác, Phần việc VNPT-AI trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT VSR",
-   "nd": "Phiên bản",
-   "dk": "2.2",
-   "p": "2.0",
-   "md": "Lệch",
-   "dn": "Thống nhất phiên bản",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT VSR",
-   "nd": "Chi phí khác",
-   "dk": "AI Clauder (220 USD)",
-   "p": "Token/API LLM, GPU: chưa có dự toán",
-   "md": "Lệch",
-   "dn": "Thống nhất nội dung, giá trị chi phí khác",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT VSR",
-   "nd": "Hạ tầng",
-   "dk": "GPU 1×A100",
-   "p": "Dev/Test, Production GPU A30; PoC chốt cùng VNPT-AI",
-   "md": "Lệch",
-   "dn": "Thống nhất cấu hình hạ tầng",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT VSR",
-   "nd": "Chỉ tiêu",
-   "dk": "70% khách hàng mới, 70% khách hàng cũ; doanh thu AI tăng 15%; độ chính xác 70%",
-   "p": "Trả lời đúng ≥85%, ≤30 giây; chỉ tiêu khách hàng, doanh thu chưa xác định",
-   "md": "Lệch",
-   "dn": "Thống nhất chỉ tiêu giữa phiếu và sheet",
-   "lan": 2
-  },
-  {
    "sp": "VNPT IOC",
    "nd": "Phiên bản",
    "dk": "2.8",
    "p": "VNPT IOC 2027",
-   "md": "Lệch",
-   "dn": "Ghi đúng số phiên bản",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT IOC",
-   "nd": "Số bài toán, MM VNPT-IT",
-   "dk": "1 bài toán, 4,0 MM",
-   "p": "1 bài toán, 4,0 MM (đã bỏ bài toán thứ 2 của phiếu lần 1)",
-   "md": "Khớp",
-   "dn": "Khớp",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận số phiên bản áp dụng, ghi thống nhất hai nơi",
    "lan": 2
   },
   {
    "sp": "VNPT IOC",
    "nd": "Hạ tầng",
-   "dk": "2 GPU H100 80GB",
-   "p": "Dùng API VNPT-AI (H100 chỉ khi chạy mô hình nội bộ)",
-   "md": "Lưu ý",
-   "dn": "Thống nhất phương án hạ tầng trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT IOC",
-   "nd": "Gói cước",
-   "dk": "–",
-   "p": "Add-on IOC AI Agent, ban hành Q3/2027, chưa có giá",
-   "md": "Lưu ý",
-   "dn": "Điền cột gói cước trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "vnEdu Hss",
-   "nd": "Số bài toán, MM, thời gian, chi phí khác",
-   "dk": "1 bài toán, 18 MM, 06–09/2027, PoC 10–12/2027, 7.800.000 đồng",
-   "p": "Như đăng ký",
-   "md": "Khớp",
-   "dn": "Khớp",
-   "lan": 2
-  },
-  {
-   "sp": "vnEdu Hss",
-   "nd": "Chỉ tiêu",
-   "dk": "Chất lượng mô hình ≥90% trên 100 mẫu",
-   "p": "Thêm KR thời gian soạn giảm ≥30%, 50 cơ sở PoC, giữ doanh thu 36.000 triệu đồng",
-   "md": "Lưu ý",
-   "dn": "Bổ sung chỉ tiêu trên sheet cho đồng bộ",
-   "lan": 2
-  },
-  {
-   "sp": "vnEdu LMS",
-   "nd": "Phạm vi cấp học",
-   "dk": "Toán THPT (danh mục bài học, trợ lý tạo bài giảng, câu hỏi theo khung THPT)",
-   "p": "Toán Tiểu học, THCS (lớp 1–9)",
-   "md": "Lệch",
-   "dn": "Thống nhất phạm vi cấp học, sửa sheet hoặc phiếu",
-   "lan": 2
-  },
-  {
-   "sp": "vnEdu LMS",
-   "nd": "Thời gian",
-   "dk": "01–11/2027; PoC 11–12/2027",
-   "p": "01–10/2027; PoC 09–12/2027",
-   "md": "Lệch nhẹ",
-   "dn": "Thống nhất mốc PoC",
-   "lan": 2
-  },
-  {
-   "sp": "vnEdu LMS",
-   "nd": "Phiên bản",
-   "dk": "Trống",
-   "p": "2.0",
-   "md": "Lưu ý",
-   "dn": "Điền phiên bản trên sheet",
-   "lan": 2
-  },
-  {
-   "sp": "vnEdu LMS",
-   "nd": "MM, chi phí khác, hạ tầng",
-   "dk": "24 MM; 7.800.000 đồng; 1×A100",
-   "p": "Như đăng ký",
-   "md": "Khớp",
-   "dn": "Khớp",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT Data Lakehouse",
-   "nd": "Số bài toán, MM VNPT-IT",
-   "dk": "2 bài toán, 9,0 MM (3,0 + 6,0)",
-   "p": "3 bài toán, 15,0 MM (thêm AI Agent chuyên ngành 6,0 MM, đến 12/2027)",
-   "md": "Lệch",
-   "dn": "Bỏ bài toán 3 hoặc đăng ký bổ sung",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT Data Lakehouse",
-   "nd": "Chỉ tiêu",
-   "dk": "90% KH mới; 80% KH cũ; doanh thu AI +20%; chất lượng AI 70%",
-   "p": "Như đăng ký, thêm KR chất lượng ≥85%, ≤30 giây",
-   "md": "Khớp",
-   "dn": "Khớp",
+   "dk": "2 GPU H100 80 GB",
+   "p": "Dùng API VNPT-AI, H100 chỉ khi chạy mô hình nội bộ",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận còn nhu cầu 2 GPU H100 hay không, cập nhật link",
    "lan": 2
   },
   {
    "sp": "vnPortal",
    "nd": "Số bài toán, MM VNPT-IT",
-   "dk": "1 bài toán, 8,5 MM, 10/2027",
-   "p": "2 bài toán, 9,0 MM (4,0 + 5,0), 06 và 09/2027",
-   "md": "Lệch",
-   "dn": "Thống nhất số bài toán, MM, thời hạn",
+   "dk": "1 bài toán, 8,5 MM",
+   "p": "2 bài toán, 9,0 MM (4,0 + 5,0)",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận tách 2 bài toán và mức 9,0 MM, cập nhật link",
+   "lan": 2
+  },
+  {
+   "sp": "vnPortal",
+   "nd": "Thời gian",
+   "dk": "03–10/2027",
+   "p": "Bài toán 1: 01–06/2027; bài toán 2: 03–09/2027",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất thời gian bắt đầu, hoàn thành",
    "lan": 2
   },
   {
@@ -2111,98 +1391,188 @@
    "nd": "Phiên bản",
    "dk": "4.7",
    "p": "v5",
-   "md": "Lệch",
+   "md": "Cần xác nhận lại",
    "dn": "Xác nhận phiên bản áp dụng",
    "lan": 2
   },
   {
    "sp": "vnPortal",
    "nd": "Chỉ tiêu",
-   "dk": "70% KH mới; 70% KH cũ; doanh thu AI +5%; chất lượng AI 70%",
-   "p": "90% KH mới; 80% KH cũ; doanh thu AI +20%; doanh thu 500 triệu đồng",
-   "md": "Lệch",
-   "dn": "Thống nhất chỉ tiêu giữa phiếu và sheet",
+   "dk": "70% khách hàng mới, 70% khách hàng cũ, doanh thu AI +5%",
+   "p": "90% khách hàng mới, 80% khách hàng cũ, doanh thu AI +20%",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất chỉ tiêu cam kết",
    "lan": 2
   },
   {
-   "sp": "VNPT Smart-IR",
+   "sp": "vnPortal",
+   "nd": "Hạ tầng",
+   "dk": "GPU 1×A100",
+   "p": "Không phát sinh",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận còn nhu cầu GPU hay không",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Data Lakehouse",
+   "nd": "Bài toán 3 \"Trợ lý AI chuyên ngành\"",
+   "dk": "Có trên link, 6,0 MM, 06–12/2027, chuyên quản \"Đồng ý\"",
+   "p": "Có, khớp link",
+   "md": "Lưu ý",
+   "dn": "Bản chốt 20/11/2026 mới có 2 bài toán, 9,0 MM: Ban CLSP cập nhật số tổng hợp",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT VSR",
    "nd": "Phiên bản",
-   "dk": "3.x.x",
-   "p": "3.x.x",
-   "md": "Khớp",
-   "dn": "Đã sửa (bản 14/12 ghi 2.0.1)",
+   "dk": "2.2",
+   "p": "2.0",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận phiên bản áp dụng",
    "lan": 2
   },
   {
-   "sp": "VNPT Smart-IR",
-   "nd": "Thời hạn",
-   "dk": "06/2027 (chuyên quản thống nhất 01–06/2027)",
-   "p": "Bài toán 1 06/2027; bài toán 2 09/2027",
-   "md": "Lệch",
-   "dn": "Đưa bài toán 2 về 06/2027 hoặc thống nhất lại với Ban CLSP",
+   "sp": "VNPT VSR",
+   "nd": "Đối tác tích hợp AI",
+   "dk": "Tự thực hiện; VNPT-AI \"Không tham gia\"",
+   "p": "Tích hợp VNPT-AI (LLM/API)",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận hình thức thực hiện",
    "lan": 2
   },
   {
-   "sp": "VNPT Smart-IR",
-   "nd": "Số bài toán, MM",
-   "dk": "1 hạng mục, 15,0 MM IT",
-   "p": "2 bài toán, 15,0 MM (5,5 + 9,5)",
-   "md": "Khớp",
-   "dn": "Khớp (nội dung 2 bài toán tương ứng mô tả trên sheet)",
+   "sp": "VNPT VSR",
+   "nd": "Chỉ tiêu",
+   "dk": "70% khách hàng mới, 70% khách hàng cũ, doanh thu AI +15%, độ chính xác 70%",
+   "p": "Trả lời đúng ≥85%; chỉ tiêu khách hàng, doanh thu ghi \"chưa xác định\"",
+   "md": "Cần xác nhận lại",
+   "dn": "Giữ chỉ tiêu khách hàng, doanh thu đã đăng ký hoặc đăng ký lại",
    "lan": 2
   },
   {
-   "sp": "VNPT Smart-IR",
+   "sp": "VNPT VSR",
    "nd": "Chi phí khác",
-   "dk": "7.800.000 đồng (license Claude)",
-   "p": "54.085.000 đồng (license Claude 7.785.000; OpenAI API 46.300.000)",
-   "md": "Lệch",
-   "dn": "Cập nhật sheet nếu đồng ý dùng OpenAI API; sửa dòng license thành 7.800.000 đồng",
+   "dk": "AI Claude 220 USD",
+   "p": "Token/API LLM, GPU; chưa có dự toán",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất nội dung và giá trị chi phí",
    "lan": 2
   },
   {
-   "sp": "VNPT Smart-IR",
-   "nd": "Nội dung bổ sung",
-   "dk": "Chuyên quản đề nghị bổ sung Dashboard cho kênh bán",
-   "p": "Chưa có",
-   "md": "Lệch",
-   "dn": "Bổ sung vào phiếu",
+   "sp": "VNPT VSR",
+   "nd": "Hạ tầng",
+   "dk": "GPU 1×A100",
+   "p": "GPU A30 (Dev/Test, Production)",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất cấu hình GPU",
    "lan": 2
   },
   {
-   "sp": "VNPT Smart-IR",
-   "nd": "Kết nối ra ngoài",
-   "dk": "Hạ tầng nội bộ, không kết nối ra ngoài",
-   "p": "2.5 gửi dữ liệu ra OpenAI API; 2.2 (c), 4.3 ghi không kết nối ra ngoài",
-   "md": "Lệch",
-   "dn": "Thống nhất nội dung trong phiếu và sheet",
+   "sp": "VNPT eDiG",
+   "nd": "MM theo bài toán",
+   "dk": "4 bài toán: 14,0 / 12,0 / 4,0 / 6,0 MM",
+   "p": "Gộp 1 dòng 36,0 MM",
+   "md": "Cần xác nhận lại",
+   "dn": "Tách MM theo 4 bài toán như link",
    "lan": 2
   },
   {
-   "sp": "VNPT Smart-IR",
-   "nd": "Nhân sự",
-   "dk": "Bùi Trung Kiên, Trần Hồng Giang (DEV); Phạm Hà Trang (PM/BA); Lương Thị Hồng Nhung (QC/Tester)",
-   "p": "Nguyễn Văn Tùng, Hoàng Minh Hải (DEV); Phạm Hà Trang (PM, BA, Test)",
-   "md": "Lưu ý",
-   "dn": "Tổng MM không đổi; cập nhật tên trên sheet",
+   "sp": "VNPT eDiG",
+   "nd": "Chỉ tiêu thời gian xử lý",
+   "dk": "Khoảng 8 giây/trang",
+   "p": "≤15 giây/trang",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất chỉ tiêu",
    "lan": 2
   },
   {
-   "sp": "VNPT Smart-IR",
-   "nd": "Bản chất",
-   "dk": "Chuyên quản Ban CLSP đánh giá \"Đồng ý\"",
-   "p": "Bài toán 1 không dùng AI; công cụ quản trị nội bộ, không hình thành gói cước",
-   "md": "Lưu ý",
-   "dn": "Ban CLSP đã đồng ý đưa vào TMH, ghi nhận để theo dõi",
+   "sp": "VNPT eDiG",
+   "nd": "Chi phí khác",
+   "dk": "10.600.000 đồng",
+   "p": "10.398.960 đồng",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất một con số",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eDiG",
+   "nd": "Gói cước",
+   "dk": "Tính năng bổ sung",
+   "p": "Tính phí theo trang qua API, gói on-premise",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận hình thức thu tiền, cập nhật link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT DMIT Platform",
+   "nd": "Số bài toán, MM VNPT-IT",
+   "dk": "3 hợp phần, 6,0 MM",
+   "p": "4 hạng mục, 7,5 MM (thêm hạng mục đọc báo cáo, hồ sơ giấy 1,5 MM)",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận hạng mục 4 và 1,5 MM tăng thêm, cập nhật link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT DMIT Platform",
+   "nd": "Phiên bản",
+   "dk": "v1.1",
+   "p": "1.0",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận phiên bản áp dụng",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart Tourism",
+   "nd": "Thời gian",
+   "dk": "01–03/2027",
+   "p": "01–04/2027, ra thị trường 08/2027",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất thời hạn hoàn thành",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart Tourism",
+   "nd": "MM VNPT-IT",
+   "dk": "9,2 MM",
+   "p": "9,2 MM, thêm khoảng 3,8 MM cho việc 05–08/2027",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận phần 3,8 MM có thuộc TMH hay không",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart Tourism",
+   "nd": "Đối tác tích hợp AI",
+   "dk": "VNPT-AI, đối tác nước ngoài",
+   "p": "VNPT-AI, không dùng AI nước ngoài",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận bỏ đối tác nước ngoài trên link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart Tourism",
+   "nd": "Chỉ tiêu",
+   "dk": "Gợi ý phù hợp ≥80%, giảm 50% thời gian lập lịch trình",
+   "p": "≥90% lịch trình hợp lệ, hài lòng ≥75%",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất bộ chỉ tiêu",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart Tourism",
+   "nd": "Hạ tầng",
+   "dk": "Dùng hạ tầng hiện có",
+   "p": "Cần GPU 48 GB (Dev/Test), 2×80 GB nếu tự vận hành mô hình",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận nhu cầu GPU",
    "lan": 2
   },
   {
    "sp": "VNPT Invoice",
    "nd": "Số bài toán, MM VNPT-IT",
-   "dk": "4 bài toán, 13,9 MM IT",
-   "p": "3 bài toán, 11,1 MM IT (bản 15/12)",
-   "md": "Lệch",
-   "dn": "Bổ sung bài toán Chatbot AI trên QTDV vào phiếu hoặc báo Ban CLSP nếu bỏ",
+   "dk": "4 bài toán, 13,9 MM",
+   "p": "3 bài toán, 11,1 MM; thiếu \"Tích hợp Chatbot AI trên QTDV\" (2,8 MM)",
+   "md": "Cần xác nhận lại",
+   "dn": "Bổ sung bài toán Chatbot QTDV vào phiếu hoặc xác nhận bỏ",
    "lan": 2
   },
   {
@@ -2210,116 +1580,368 @@
    "nd": "Phiên bản",
    "dk": "1.0",
    "p": "8.2",
-   "md": "Lệch",
-   "dn": "Thống nhất số phiên bản giữa phiếu và sheet",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT eTicket",
-   "nd": "Số bài toán, MM, thời gian",
-   "dk": "1 bài toán, 3,5 MM, 01–03/2027",
-   "p": "Như đăng ký; phiên bản 2.0 khớp",
-   "md": "Khớp",
-   "dn": "Khớp",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận phiên bản áp dụng",
    "lan": 2
   },
   {
    "sp": "VNPT eContract",
    "nd": "MM VNPT-IT",
    "dk": "8,7 MM (2,7 + 2,5 + 3,5)",
-   "p": "19,2 MM (4,9 + 6,4 + 7,9), khớp KH nguồn lực 2027 TT SI (bản v1.4)",
-   "md": "Cần sửa",
-   "dn": "Đơn vị đề nghị cập nhật đăng ký; Ban CLSP quyết định",
+   "p": "19,2 MM (4,9 + 6,4 + 7,9)",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận mức tăng 10,5 MM; đơn vị đã đề nghị Ban CLSP cập nhật",
    "lan": 2
   },
   {
    "sp": "VNPT eContract",
-   "nd": "Thời hạn",
-   "dk": "05; 07; 09/2027",
-   "p": "Ra thị trường 06; 06; 07/2027; GĐ5–GĐ6 đo hiệu quả, mở rộng đến 12/2027",
-   "md": "Cần sửa",
-   "dn": "Thống nhất mốc hoàn thành",
+   "nd": "Thời gian",
+   "dk": "Hoàn thành 03; 03; 06/2027",
+   "p": "Ra thị trường 06; 06; 07/2027, kế hoạch đến 12/2027",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất thời hạn hoàn thành",
    "lan": 2
   },
   {
    "sp": "VNPT eContract",
-   "nd": "Chỉ tiêu",
-   "dk": "Phát hiện sai thẩm quyền ký 100%",
-   "p": "≥70% (giải trình: 100% không kiểm chứng được ở PoC)",
-   "md": "Cần sửa",
-   "dn": "Ban CLSP quyết định giữ 100% hay cập nhật",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT eContract",
-   "nd": "Gói cước",
-   "dk": "Add-on AI Generator, ≥30 DN",
-   "p": "Add-on AI eContract 3.000 đồng/lượt × 300.000 lượt = 900 triệu đồng",
-   "md": "Lưu ý",
-   "dn": "Đã giải trình khớp doanh thu",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT eContract",
-   "nd": "Kết quả TMH 2026",
-   "dk": "2 HM eContract 2026 Hoàn thành 08/2026 (theo dõi TMH 2026)",
-   "p": "Phiếu ghi cả 2 HM \"chưa hoàn thành\"",
-   "md": "Cần làm rõ",
-   "dn": "Đối soát kết quả TMH 2026",
+   "nd": "Chỉ tiêu phát hiện sai thẩm quyền ký",
+   "dk": "100%",
+   "p": "≥70%",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận chỉ tiêu; đơn vị đã giải trình và đề nghị cập nhật",
    "lan": 2
   },
   {
    "sp": "VNPT HKD (NCPB)",
-   "nd": "Thời hạn",
-   "dk": "HM1, HM2 04/2027; HM3 02/2027; HM4 06/2027",
-   "p": "Như đăng ký (bản 14/12)",
-   "md": "Khớp",
-   "dn": "Khớp; HM3 4,3 MM dồn trong 01–02/2027",
+   "nd": "Thời hạn bài toán 1, 2",
+   "dk": "03/2027",
+   "p": "04/2027 (đúng theo bản chốt 20/11/2026)",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận mốc 04/2027, cập nhật link",
    "lan": 2
   },
   {
-   "sp": "VNPT HKD (NCPB)",
-   "nd": "Chỉ tiêu",
-   "dk": "HM2: 100% yêu cầu được kết nối tổng đài viên",
-   "p": "100% lượt chuyển hợp lệ được tiếp nhận",
-   "md": "Khớp",
-   "dn": "Khớp",
+   "sp": "VNPT AIMS",
+   "nd": "Phiên bản",
+   "dk": "3.0.0",
+   "p": "VNPT AIMS.AI",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận số phiên bản áp dụng",
    "lan": 2
   },
   {
-   "sp": "VNPT HKD (NCPB)",
-   "nd": "MM VNPT-IT",
-   "dk": "14,7 MM",
-   "p": "14,7 MM, khớp từng HM",
+   "sp": "VNPT AIMS",
+   "nd": "Hạ tầng",
+   "dk": "Dùng hạ tầng của đơn vị cung cấp giải pháp",
+   "p": "Đề xuất thêm 01 GPU A30 cho TT NNS",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận nhu cầu GPU",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu LMS",
+   "nd": "Phạm vi cấp học",
+   "dk": "Toán THPT",
+   "p": "Toán Tiểu học, THCS (lớp 1–9)",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận cấp học triển khai",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu LMS",
+   "nd": "Thời gian",
+   "dk": "Hoàn thành 11/2027, PoC 11–12/2027",
+   "p": "Hoàn thành 10/2027, PoC 09–12/2027",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất mốc hoàn thành và PoC",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu LMS",
+   "nd": "Phiên bản",
+   "dk": "Để trống",
+   "p": "2.0",
    "md": "Lưu ý",
-   "dn": "Thuộc KH NCPB, không cộng MM VNPT-IT vào TMH",
+   "dn": "Điền phiên bản trên link",
    "lan": 2
   },
   {
-   "sp": "VNPT BHXH",
-   "nd": "MM VNPT-IT",
-   "dk": "6,6 MM (3,3 + 3,3)",
-   "p": "6,6 MM (3,3 + 3,3)",
+   "sp": "VNPT Smart-IR",
+   "nd": "Thời hạn bài toán 2",
+   "dk": "06/2027",
+   "p": "09/2027",
+   "md": "Cần xác nhận lại",
+   "dn": "Đưa về 06/2027 hoặc xác nhận lại thời hạn với chuyên quản",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart-IR",
+   "nd": "Dashboard cho kênh bán",
+   "dk": "Chuyên quản Ban CLSP đề nghị bổ sung",
+   "p": "Chưa có",
+   "md": "Cần xác nhận lại",
+   "dn": "Bổ sung vào phiếu",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart-IR",
+   "nd": "Chi phí khác",
+   "dk": "7.800.000 đồng (license Claude)",
+   "p": "54.085.000 đồng (thêm OpenAI API 46.300.000 đồng)",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận chi phí tăng thêm, cập nhật link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart-IR",
+   "nd": "Kết nối ra ngoài",
+   "dk": "Hạ tầng nội bộ, không kết nối ra ngoài",
+   "p": "Gửi dữ liệu ra OpenAI API",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận phương án xử lý dữ liệu",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Smart-IR",
+   "nd": "Nhân sự",
+   "dk": "Bùi Trung Kiên, Trần Hồng Giang (Dev); Lương Thị Hồng Nhung (Test)",
+   "p": "Nguyễn Văn Tùng, Hoàng Minh Hải (Dev); Phạm Hà Trang (PM, BA, Test)",
    "md": "Lưu ý",
-   "dn": "Đã khớp (lần 1 phiếu ghi 5,6)",
+   "dn": "Tổng MM không đổi, cập nhật tên trên link",
    "lan": 2
   },
   {
-   "sp": "VNPT BHXH",
-   "nd": "Chỉ tiêu",
-   "dk": "HM2: 100% nghiệp vụ được đề xuất phù hợp",
-   "p": "100% đề xuất phù hợp, bao phủ ≥90% (bản 14/12)",
-   "md": "Khớp",
-   "dn": "Khớp",
+   "sp": "VNPT ĐGCB",
+   "nd": "Thời gian",
+   "dk": "Bài toán 1: 04–06/2027; bài toán 2: 07–09/2027",
+   "p": "Bài toán 1: 02–05/2027, ra thị trường 06/2027; bài toán 2: 06–09/2027, ra thị trường 10/2027",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất thời gian",
    "lan": 2
   },
   {
-   "sp": "VNPT BHXH",
-   "nd": "Đối tác AI",
+   "sp": "VNPT ĐGCB",
+   "nd": "Chỉ tiêu trích dẫn đúng (bài toán 1)",
+   "dk": "≥95%",
+   "p": "≥90%",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất chỉ tiêu",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT ĐGCB",
+   "nd": "Chỉ tiêu đề xuất được chấp nhận (bài toán 2)",
+   "dk": "≥80%",
+   "p": "50%",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất chỉ tiêu",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT ĐGCB",
+   "nd": "PoC",
+   "dk": "≥3 đơn vị mỗi bài toán",
+   "p": "≥2 đơn vị mỗi bài toán",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất quy mô PoC",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT ĐGCB",
+   "nd": "Ý kiến chuyên quản về MM",
+   "dk": "Chuyên quản đề nghị giảm MM còn 1–2",
+   "p": "Giữ 4,5 + 4,0 MM",
+   "md": "Cần xác nhận lại",
+   "dn": "Đơn vị xác nhận lại MM với chuyên quản",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT ĐGCB",
+   "nd": "Lợi ích dự kiến 2027",
+   "dk": "0 triệu đồng",
+   "p": "Doanh thu 10 tỷ đồng",
+   "md": "Lưu ý",
+   "dn": "Cập nhật lợi ích trên link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iOffice",
+   "nd": "Phiên bản",
+   "dk": "iOffice v5",
+   "p": "iOffice v6",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận phiên bản; chuyên quản ghi áp dụng cả v5 và v6",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iOffice",
+   "nd": "Thời gian bắt đầu bài toán 1, 2",
+   "dk": "12/2026",
+   "p": "01/2027",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận mốc bắt đầu, cập nhật link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iOffice",
+   "nd": "Đối tác tích hợp AI (bài toán 1)",
    "dk": "Tự xây dựng",
-   "p": "SI tự triển khai họ mô hình Qwen4 trên GPU dùng chung",
+   "p": "2 hướng: tự xây dựng hoặc hợp tác \"Công ty AI\"",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận hình thức và tên đối tác",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iOffice",
+   "nd": "Chi phí khác",
+   "dk": "Để trống",
+   "p": "35.239.200 đồng",
+   "md": "Cần xác nhận lại",
+   "dn": "Bổ sung chi phí trên link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iOffice",
+   "nd": "Lợi ích dự kiến 2027",
+   "dk": "0 triệu đồng, chưa tính giá",
+   "p": "Gói AI theo sản lượng, doanh thu 5 tỷ đồng",
    "md": "Lưu ý",
-   "dn": "Đã nêu mô hình; chốt biến thể sau kiểm thử",
+   "dn": "Cập nhật lợi ích trên link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iOffice",
+   "nd": "Số bài toán so với slide Miền SX",
+   "dk": "Slide tổng hợp: 7 bài toán",
+   "p": "3 bài toán",
+   "md": "Lưu ý",
+   "dn": "Ghi chú theo yêu cầu ngày 22/12/2026, không phải lệch so với link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eCabinet",
+   "nd": "Đối tác tích hợp AI",
+   "dk": "Cột đối tác ghi \"Tự xây dựng\", phần việc ghi hợp tác đối tác ngoài",
+   "p": "Mua hoặc hợp tác với TEFLI",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận đối tác, sửa cột đối tác trên link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eCabinet",
+   "nd": "Chi phí khác",
+   "dk": "Để trống",
+   "p": "66.000.000 đồng thuê Cloud TEFLI 6 tháng",
+   "md": "Cần xác nhận lại",
+   "dn": "Bổ sung chi phí trên link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT eCabinet",
+   "nd": "Hạ tầng",
+   "dk": "Dùng hạ tầng hiện có",
+   "p": "Production On-premise, cấu hình chốt ở GĐ1",
+   "md": "Lưu ý",
+   "dn": "Bổ sung hạ tầng Production trên link khi chốt",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "Trạng thái dòng đăng ký",
+   "dk": "Đang gạch ngang",
+   "p": "Đơn vị vẫn đăng ký, Ban CLSP đã đưa vào danh sách",
+   "md": "Cần xác nhận lại",
+   "dn": "Bỏ gạch dòng iAlert trên link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "Thời gian",
+   "dk": "03–09/2027",
+   "p": "03–12/2027",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất thời hạn",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "Đối tác tích hợp AI",
+   "dk": "Tự xây dựng",
+   "p": "VNPT-AI (ưu tiên) hoặc đối tác",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận hình thức thực hiện",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "Phạm vi kỹ thuật",
+   "dk": "Audio AI trên thiết bị biên, xử lý tại chỗ",
+   "p": "Audio AI và Camera AI chạy tập trung trên GPU",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất phương án kỹ thuật",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "PoC",
+   "dk": "PoC tại hộ gia đình",
+   "p": "Chưa triển khai PoC",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận có làm PoC hay không",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iAlert",
+   "nd": "Chi phí khác",
+   "dk": "Để trống",
+   "p": "6.000.000 đồng (thiết bị đeo, camera IP)",
+   "md": "Cần xác nhận lại",
+   "dn": "Bổ sung chi phí trên link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Check",
+   "nd": "Danh sách đăng ký",
+   "dk": "Đã có 2 dòng trên link, chưa có đánh giá của chuyên quản",
+   "p": "Khớp link",
+   "md": "Lưu ý",
+   "dn": "Chưa có trong bản chốt 20/11/2026: Ban CLSP quyết định bổ sung hay không",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Green",
+   "nd": "MM VNPT-IT",
+   "dk": "52,5 MM (Voice 7,3; Field 6,9; Doctor 8,8; Audit 7,4; Cert 6,9; Guard 8,9; Nutri 6,3)",
+   "p": "88,0 MM (Voice 11,5; Field 11,5; Doctor 14,0; Audit 12,0; Cert 14,0; Guard 13,5; Nutri 11,5)",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận mức tăng 35,5 MM",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Green",
+   "nd": "Thời gian",
+   "dk": "Voice, Audit, Guard 03–06/2027; Field, Doctor, Cert, Nutri 06–10/2027",
+   "p": "Guard, Nutri 03–06/2027; Voice, Field 06–09/2027; Doctor, Audit, Cert 09–12/2027",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất thời gian từng bài toán",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Green",
+   "nd": "Hạ tầng",
+   "dk": "Có cấu hình chi tiết",
+   "p": "RAM, CPU, ổ cứng, GPU Production ghi \"cần bổ sung\"",
+   "md": "Cần xác nhận lại",
+   "dn": "Đưa cấu hình trên link vào phiếu",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT Green",
+   "nd": "Danh sách đăng ký",
+   "dk": "Đã có 7 dòng trên link, chưa có đánh giá của chuyên quản",
+   "p": "7 bài toán",
+   "md": "Lưu ý",
+   "dn": "Chưa có trong bản chốt 20/11/2026: Ban CLSP quyết định bổ sung hay không",
    "lan": 2
   }
  ]
