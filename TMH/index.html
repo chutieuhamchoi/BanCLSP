@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<!-- Trang nay duoc dong bo tu dong sang repo public chutieuhamchoi/TMH2027 (xem .github/workflows/sync-tmh.yml). Sua du lieu tai BanCLSP/TMH. -->
 <html lang="vi">
 <head>
 <meta http-equiv="Cache-Control" content="no-cache">
@@ -135,7 +134,7 @@ const fold = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g,'').replac
 const fmt = v => v == null ? '–' : (Math.round(v*10)/10).toLocaleString('vi-VN');
 const uniq = a => [...new Set(a.filter(Boolean))].sort((x,y)=>x.localeCompare(y,'vi'));
 let HM = [], VB = {van_ban:[],dan_chieu:[]}, NAM = [], PH = null, DC = null;
-// Trang chỉ một năm (vd TMH2027 public): <html data-only="2027"> → ẩn tab, chỉ hiện năm đó
+// Trang chỉ một năm: <html data-only="2027"> → ẩn tab, chỉ hiện năm đó
 const ONLY = +document.documentElement.dataset.only || 0;
 const phieuOf = sp => PH ? PH.phieu.filter(p=>p.sp===sp) : [];
 const tt2Cls = t => ({'Đạt':'s-done','Yêu cầu hoàn thiện':'s-warn','Chưa cập nhật mẫu v1.2':'p-red','Chưa có phiếu':'s-wait','Ngoài đăng ký':'s-plan'}[t]||'s-wait');

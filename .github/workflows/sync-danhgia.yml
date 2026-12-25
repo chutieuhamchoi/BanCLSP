@@ -1,0 +1,33 @@
+# Cập nhật DanhGia2027/tmh.json (tab Thông minh hóa của trang Đánh giá 2027)
+# mỗi khi dữ liệu TMH/data thay đổi trên nhánh main.
+name: Dong bo tab TMH trang Danh gia 2027
+
+on:
+  push:
+    branches: [main]
+    paths: ['TMH/data/**', '.github/scripts/tong-hop-tmh.js', '.github/workflows/sync-danhgia.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-danhgia
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: node .github/scripts/tong-hop-tmh.js
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add DanhGia2027/tmh.json
+          if git diff --cached --quiet; then echo "Khong co thay doi."; exit 0; fi
+          git commit -m "Dong bo tab TMH trang Danh gia 2027"
+          git pull --rebase
+          git push
