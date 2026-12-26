@@ -1,6 +1,6 @@
 {
- "cap_nhat": "24/12/2026",
- "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: lấy phiếu theo mẫu v1.2 làm gốc, đối chiếu với link đăng ký gốc (cập nhật 24/12/2026). Đạt: khớp link. Yêu cầu hoàn thiện: có điểm lệch so với link, đơn vị cần đồng bộ, xác nhận lại. Bản mới nhất lấy từ thư mục Drive của từng đơn vị.",
+ "cap_nhat": "26/12/2026",
+ "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: lấy phiếu theo mẫu v1.2 làm gốc, đối chiếu với link đăng ký gốc (cập nhật 24/12/2026). Đạt: khớp link. Yêu cầu hoàn thiện: có điểm lệch so với link, đơn vị cần đồng bộ, xác nhận lại. Bản mới nhất lấy từ thư mục Drive của từng đơn vị. Ngày 26/12/2026 cập nhật phiếu vnEdu v1.8 (TT DES), gộp và thay hai phiếu vnEdu Hss, vnEdu LMS.",
  "thu_muc": {
   "MDS": "https://drive.google.com/drive/folders/1SiXUtW5SpRvDJb_y3NV7pZGyGhztN1lp",
   "SI": "https://drive.google.com/drive/folders/1Fy5Jusv-52k32bHYS_DHvRPQReKaIOZz",
@@ -224,12 +224,12 @@
    "ngay": "16/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.2_Ho_so_so_v3_(2).docx",
-    "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_v1.2_Ho_so_so_v3_%282%29.docx",
-    "ngay": "13/12/2026",
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_vnEdu_v1.8.docx",
+    "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_vnEdu_v1.8.docx",
+    "ngay": "23/12/2026",
     "mau": "v1.2",
-    "tt": "Đạt",
-    "gc": "Ông chủ gửi bản v3 sửa ngày 13/12/2026 (thay bản v3 cùng ngày). Khớp link đăng ký."
+    "tt": "Yêu cầu hoàn thiện",
+    "gc": "Một phiếu chung cho hệ sinh thái vnEdu, thay phiếu riêng trước đó."
    }
   },
   {
@@ -240,11 +240,12 @@
    "ngay": "16/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.5_vnEdu_LMS.docx",
-    "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_v1.5_vnEdu_LMS.docx",
-    "ngay": "12/12/2026",
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_vnEdu_v1.8.docx",
+    "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_vnEdu_v1.8.docx",
+    "ngay": "23/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện"
+    "tt": "Yêu cầu hoàn thiện",
+    "gc": "Một phiếu chung cho hệ sinh thái vnEdu, thay phiếu riêng trước đó."
    }
   },
   {

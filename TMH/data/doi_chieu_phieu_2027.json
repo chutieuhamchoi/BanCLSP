@@ -1,6 +1,6 @@
 {
- "cap_nhat": "24/12/2026",
- "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2. Ngày 18/12/2026 cập nhật bản gửi lại của TT SI: VNPT Invoice, VNPT eTicket (15/12), VNPT eContract v1.4 (14/12), VNPT HKD, VNPT BHXH (14/12). Ngày 22/12/2026 cập nhật phiếu VNPT iOffice v2.2 (TT DAS). Ngày 24/12/2026 cập nhật phiếu VNPT Smart-IR bản gửi lại (TT ATTT). Từ 24/12/2026, đánh giá lần 2 lấy phiếu theo mẫu v1.2 làm gốc và chỉ nêu điểm lệch so với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\" (tab TMH) để đơn vị đồng bộ, xác nhận lại; không xét lệch so với phiếu v1.1.",
+ "cap_nhat": "26/12/2026",
+ "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2. Ngày 18/12/2026 cập nhật bản gửi lại của TT SI: VNPT Invoice, VNPT eTicket (15/12), VNPT eContract v1.4 (14/12), VNPT HKD, VNPT BHXH (14/12). Ngày 22/12/2026 cập nhật phiếu VNPT iOffice v2.2 (TT DAS). Ngày 24/12/2026 cập nhật phiếu VNPT Smart-IR bản gửi lại (TT ATTT). Từ 24/12/2026, đánh giá lần 2 lấy phiếu theo mẫu v1.2 làm gốc và chỉ nêu điểm lệch so với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\" (tab TMH) để đơn vị đồng bộ, xác nhận lại; không xét lệch so với phiếu v1.1. Ngày 26/12/2026 cập nhật phiếu vnEdu v1.8 (TT DES), gộp và thay hai phiếu vnEdu Hss, vnEdu LMS.",
  "tong_hop": [
   {
    "sp": "VNPT IOC",
@@ -483,23 +483,26 @@
    "pdm": "Chu Lê Long",
    "gc": "Khớp",
    "l2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.2_Ho_so_so_v3_(2).docx",
-    "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_v1.2_Ho_so_so_v3_%282%29.docx",
-    "ngay": "13/12/2026 (bản v3 sửa)",
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_vnEdu_v1.8.docx",
+    "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_vnEdu_v1.8.docx",
+    "ngay": "23/12/2026 (gửi 26/12)",
     "mau": "v1.2",
-    "tt": "Đạt",
+    "tt": "Yêu cầu hoàn thiện",
     "hm_p": 1,
-    "mm_p": 18.0,
-    "han_p": "06–09/2027 (PoC 10–12/2027)",
+    "mm_p": 36.0,
+    "han_p": "03–09/2027 (soạn giáo án 03–08/2027; PoC 09–12/2027)",
     "pb_p": "1.0.1",
     "dat": [
-     "1 bài toán, 18,0 MM VNPT-IT",
-     "Thời gian 06–09/2027, PoC 50 cơ sở giáo dục 10–12/2027",
-     "Phiên bản 1.0.1",
-     "Chi phí khác 7.800.000 đồng",
-     "Tự phát triển"
+     "Có bài toán soạn giáo án như link",
+     "Chất lượng mô hình ≥90% trên tối thiểu 100 mẫu",
+     "Phiên bản 1.0.1"
     ],
-    "chua": []
+    "chua": [
+     "Phạm vi đăng ký. Link: 2 sản phẩm, 42,0 MM (Hss 18,0; LMS 24,0). Phiếu: gộp thành 1 phiếu hệ sinh thái vnEdu, 222,0 MM; ngoài Hss, LMS còn EDU AI Platform 102,0, Companion Connect 24,0, Advisor 12,0 MM chưa có trên link. Đề nghị: xác nhận phạm vi và mức tăng 180,0 MM, cập nhật link nếu được đồng ý.",
+     "Phạm vi, nguồn lực. Link: 1 bài toán soạn giáo án, 18,0 MM. Phiếu: TeachMate 36,0 MM: soạn giáo án 21,0; nhận xét hàng loạt, đồng bộ nền tảng quốc gia, thông báo lớp 15,0. Đề nghị: xác nhận bài toán bổ sung và mức tăng 18,0 MM.",
+     "Thời gian. Link: 06–09/2027, PoC 10–12/2027. Phiếu: Soạn giáo án 03–08/2027, PoC 09–12/2027. Đề nghị: thống nhất mốc bắt đầu, hoàn thành và PoC.",
+     "Quy mô PoC. Link: 50 cơ sở giáo dục. Phiếu: Trên 30 cơ sở, tính chung TeachMate và Companion. Đề nghị: xác nhận số cơ sở PoC riêng cho soạn giáo án."
+    ]
    }
   },
   {
@@ -517,24 +520,25 @@
    "pdm": "Nguyễn Thành Nam",
    "gc": "Phạm vi cấp học khác đăng ký; ngưỡng KPI 80%/90% chưa thống nhất",
    "l2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.5_vnEdu_LMS.docx",
-    "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_v1.5_vnEdu_LMS.docx",
-    "ngay": "12/12/2026",
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_vnEdu_v1.8.docx",
+    "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_vnEdu_v1.8.docx",
+    "ngay": "23/12/2026 (gửi 26/12)",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
     "hm_p": 1,
-    "mm_p": 24.0,
+    "mm_p": 48.0,
     "han_p": "01–10/2027 (PoC 09–12/2027)",
     "pb_p": "2.0",
     "dat": [
-     "1 bài toán, 24,0 MM VNPT-IT",
-     "Chi phí khác 7.800.000 đồng",
-     "PoC 20 cơ sở giáo dục",
-     "Tự phát triển"
+     "Có bài toán cá nhân hóa học Toán như link, 24,0 MM",
+     "Tự phát triển, phối hợp VNPT AI"
     ],
     "chua": [
-     "Phạm vi cấp học. Link: Toán THPT. Phiếu: Toán Tiểu học, THCS (lớp 1–9). Đề nghị: xác nhận cấp học triển khai.",
-     "Thời gian. Link: Hoàn thành 11/2027, PoC 11–12/2027. Phiếu: Hoàn thành 10/2027, PoC 09–12/2027. Đề nghị: thống nhất mốc hoàn thành và PoC."
+     "Phạm vi đăng ký. Link: 2 sản phẩm, 42,0 MM (Hss 18,0; LMS 24,0). Phiếu: gộp thành 1 phiếu hệ sinh thái vnEdu, 222,0 MM; ngoài Hss, LMS còn EDU AI Platform 102,0, Companion Connect 24,0, Advisor 12,0 MM chưa có trên link. Đề nghị: xác nhận phạm vi và mức tăng 180,0 MM, cập nhật link nếu được đồng ý.",
+     "Phạm vi, nguồn lực. Link: 1 bài toán học Toán, 24,0 MM. Phiếu: Companion LMS 48,0 MM: Toán 24,0; ngân hàng câu hỏi, sinh đề 12,0; gợi ý nội dung Hub, trợ lý Tiếng Anh 12,0. Đề nghị: xác nhận nội dung bổ sung và mức tăng 24,0 MM.",
+     "Phạm vi cấp học. Link: Toán THPT. Phiếu: Toán lớp 1–9 (Tiểu học, THCS). Đề nghị: xác nhận cấp học triển khai.",
+     "Thời gian. Link: Hoàn thành 11/2027, PoC 11–12/2027. Phiếu: Hoàn thành 10/2027, PoC 09–12/2027. Đề nghị: thống nhất mốc hoàn thành và PoC.",
+     "Quy mô PoC. Link: 20 cơ sở giáo dục. Phiếu: Trên 30 cơ sở, tính chung TeachMate và Companion. Đề nghị: xác nhận số cơ sở PoC riêng cho môn Toán."
     ]
    }
   },
@@ -1640,9 +1644,72 @@
   },
   {
    "sp": "vnEdu LMS",
+   "nd": "Phiên bản",
+   "dk": "Để trống",
+   "p": "2.0",
+   "md": "Lưu ý",
+   "dn": "Điền phiên bản trên link",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu Hss",
+   "nd": "Phạm vi đăng ký",
+   "dk": "2 sản phẩm Hss, LMS: 42,0 MM",
+   "p": "1 phiếu hệ sinh thái vnEdu: 222,0 MM, thêm EDU AI Platform, Companion Connect, Advisor (138,0 MM)",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận phạm vi và mức tăng 180,0 MM",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu Hss",
+   "nd": "Phạm vi, nguồn lực",
+   "dk": "1 bài toán soạn giáo án, 18,0 MM",
+   "p": "TeachMate 36,0 MM: soạn giáo án 21,0; nhận xét hàng loạt, đồng bộ nền tảng quốc gia, thông báo lớp 15,0",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận bài toán bổ sung và mức tăng 18,0 MM",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu Hss",
+   "nd": "Thời gian",
+   "dk": "06–09/2027, PoC 10–12/2027",
+   "p": "Soạn giáo án 03–08/2027, PoC 09–12/2027",
+   "md": "Cần xác nhận lại",
+   "dn": "Thống nhất mốc bắt đầu, hoàn thành và PoC",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu Hss",
+   "nd": "Quy mô PoC",
+   "dk": "50 cơ sở giáo dục",
+   "p": "Trên 30 cơ sở, tính chung TeachMate và Companion",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận số cơ sở PoC riêng cho soạn giáo án",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu LMS",
+   "nd": "Phạm vi đăng ký",
+   "dk": "2 sản phẩm Hss, LMS: 42,0 MM",
+   "p": "1 phiếu hệ sinh thái vnEdu: 222,0 MM, thêm EDU AI Platform, Companion Connect, Advisor (138,0 MM)",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận phạm vi và mức tăng 180,0 MM",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu LMS",
+   "nd": "Phạm vi, nguồn lực",
+   "dk": "1 bài toán học Toán, 24,0 MM",
+   "p": "Companion LMS 48,0 MM: Toán 24,0; ngân hàng câu hỏi, sinh đề 12,0; gợi ý nội dung Hub, trợ lý Tiếng Anh 12,0",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận nội dung bổ sung và mức tăng 24,0 MM",
+   "lan": 2
+  },
+  {
+   "sp": "vnEdu LMS",
    "nd": "Phạm vi cấp học",
    "dk": "Toán THPT",
-   "p": "Toán Tiểu học, THCS (lớp 1–9)",
+   "p": "Toán lớp 1–9 (Tiểu học, THCS)",
    "md": "Cần xác nhận lại",
    "dn": "Xác nhận cấp học triển khai",
    "lan": 2
@@ -1658,11 +1725,11 @@
   },
   {
    "sp": "vnEdu LMS",
-   "nd": "Phiên bản",
-   "dk": "Để trống",
-   "p": "2.0",
-   "md": "Lưu ý",
-   "dn": "Điền phiên bản trên link",
+   "nd": "Quy mô PoC",
+   "dk": "20 cơ sở giáo dục",
+   "p": "Trên 30 cơ sở, tính chung TeachMate và Companion",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận số cơ sở PoC riêng cho môn Toán",
    "lan": 2
   },
   {
