@@ -1,6 +1,6 @@
 {
- "cap_nhat": "26/12/2026",
- "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2. Ngày 18/12/2026 cập nhật bản gửi lại của TT SI: VNPT Invoice, VNPT eTicket (15/12), VNPT eContract v1.4 (14/12), VNPT HKD, VNPT BHXH (14/12). Ngày 22/12/2026 cập nhật phiếu VNPT iOffice v2.2 (TT DAS). Ngày 24/12/2026 cập nhật phiếu VNPT Smart-IR bản gửi lại (TT ATTT). Từ 24/12/2026, đánh giá lần 2 lấy phiếu theo mẫu v1.2 làm gốc và chỉ nêu điểm lệch so với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\" (tab TMH) để đơn vị đồng bộ, xác nhận lại; không xét lệch so với phiếu v1.1. Ngày 26/12/2026 cập nhật phiếu vnEdu v1.8 (TT DES), gộp và thay hai phiếu vnEdu Hss, vnEdu LMS.",
+ "cap_nhat": "28/12/2026",
+ "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2. Ngày 18/12/2026 cập nhật bản gửi lại của TT SI: VNPT Invoice, VNPT eTicket (15/12), VNPT eContract v1.4 (14/12), VNPT HKD, VNPT BHXH (14/12). Ngày 22/12/2026 cập nhật phiếu VNPT iOffice v2.2 (TT DAS). Ngày 24/12/2026 cập nhật phiếu VNPT Smart-IR bản gửi lại (TT ATTT). Từ 24/12/2026, đánh giá lần 2 lấy phiếu theo mẫu v1.2 làm gốc và chỉ nêu điểm lệch so với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\" (tab TMH) để đơn vị đồng bộ, xác nhận lại; không xét lệch so với phiếu v1.1. Ngày 26/12/2026 cập nhật phiếu vnEdu v1.8 (TT DES), gộp và thay hai phiếu vnEdu Hss, vnEdu LMS. Ngày 28/12/2026 đưa VNPT Check, VNPT Green vào tổng hợp (MM theo link đăng ký), tổng 22 sản phẩm.",
  "tong_hop": [
   {
    "sp": "VNPT IOC",
@@ -731,23 +731,23 @@
   {
    "sp": "VNPT Check",
    "dv": "NNS",
-   "kl": "Ngoài đăng ký",
-   "hm_dk": 0,
+   "kl": "Đăng ký bổ sung",
+   "hm_dk": 2,
    "hm_p": null,
-   "mm_dk": 0.0,
+   "mm_dk": 18.7,
    "mm_p": null,
-   "han_dk": "–",
+   "han_dk": "08; 10/2027",
    "han_p": "08; 10/2027",
-   "pb_dk": "–",
+   "pb_dk": "2.0.0",
    "pb_p": "2.0.0",
    "pdm": "Võ Quốc Trung",
-   "gc": "Phiếu v7.2 (10/12/2026, nhận 12/12), chưa có trong đăng ký chốt 20/11: 2 HM, 18,7 MM VNPT-IT",
+   "gc": "Phiếu v7.2 (10/12/2026, nhận 12/12): 2 HM, 18,7 MM VNPT-IT. Đăng ký sau bản chốt 20/11, đưa vào tổng hợp ngày 28/12/2026",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_Check_261210_v7.2.docx",
     "url": "https://drive.google.com/file/d/1UG0_erX14f5vfGlzSgVm2hNGGG-ENx0Z/view",
     "ngay": "12/12/2026 (v7.2)",
     "mau": "v1.2",
-    "tt": "Ngoài đăng ký",
+    "tt": "Đạt",
     "hm_p": 2,
     "mm_p": 18.7,
     "han_p": "08; 10/2027",
@@ -759,7 +759,6 @@
      "Tự xây dựng, VNPT-AI không tham gia"
     ],
     "chua": [],
-    "kq": "Đạt",
     "hm_dk": 2,
     "mm_dk": 18.7
    }
@@ -767,23 +766,23 @@
   {
    "sp": "VNPT Green",
    "dv": "NNS",
-   "kl": "Ngoài đăng ký",
-   "hm_dk": 0,
+   "kl": "Đăng ký bổ sung",
+   "hm_dk": 7,
    "hm_p": null,
-   "mm_dk": 0.0,
+   "mm_dk": 52.5,
    "mm_p": null,
-   "han_dk": "–",
+   "han_dk": "06; 10/2027",
    "han_p": "06; 09; 12/2027",
    "pb_dk": "–",
    "pb_p": "2.0.0",
    "pdm": "Võ Quốc Trung",
-   "gc": "Phiếu mới 10/12/2026, chưa có trong đăng ký chốt 20/11: 7 HM, 88,0 MM VNPT-IT",
+   "gc": "Phiếu 10/12/2026: 7 HM, 88,0 MM VNPT-IT; link 52,5 MM. Đăng ký sau bản chốt 20/11, đưa vào tổng hợp ngày 28/12/2026",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_Green_261210.docx",
     "url": "https://drive.google.com/file/d/118XmAJXQHBACqnmHs0Ug4X2Rv_o54W0L/view",
     "ngay": "10/12/2026",
     "mau": "v1.2",
-    "tt": "Ngoài đăng ký",
+    "tt": "Yêu cầu hoàn thiện",
     "hm_p": 7,
     "mm_p": 88.0,
     "han_p": "06; 09; 12/2027 (3 đợt)",
@@ -798,7 +797,6 @@
      "Thời gian. Link: Voice, Audit, Guard 03–06/2027; Field, Doctor, Cert, Nutri 06–10/2027. Phiếu: Guard, Nutri 03–06/2027; Voice, Field 06–09/2027; Doctor, Audit, Cert 09–12/2027. Đề nghị: thống nhất thời gian từng bài toán.",
      "Hạ tầng. Link: Có cấu hình chi tiết. Phiếu: RAM, CPU, ổ cứng, GPU Production ghi \"cần bổ sung\". Đề nghị: đưa cấu hình trên link vào phiếu."
     ],
-    "kq": "Yêu cầu hoàn thiện",
     "hm_dk": 7,
     "mm_dk": 52.5
    }
@@ -1972,7 +1970,7 @@
    "dk": "Đã có 2 dòng trên link, chưa có đánh giá của chuyên quản",
    "p": "Khớp link",
    "md": "Lưu ý",
-   "dn": "Chưa có trong bản chốt 20/11/2026: Ban CLSP quyết định bổ sung hay không",
+   "dn": "Đã đưa vào tổng hợp ngày 28/12/2026; cần bổ sung đánh giá của chuyên quản trên link",
    "lan": 2
   },
   {
@@ -2008,7 +2006,7 @@
    "dk": "Đã có 7 dòng trên link, chưa có đánh giá của chuyên quản",
    "p": "7 bài toán",
    "md": "Lưu ý",
-   "dn": "Chưa có trong bản chốt 20/11/2026: Ban CLSP quyết định bổ sung hay không",
+   "dn": "Đã đưa vào tổng hợp ngày 28/12/2026; cần bổ sung đánh giá của chuyên quản trên link",
    "lan": 2
   }
  ]

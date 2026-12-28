@@ -47,20 +47,22 @@
  {
   "nam": 2027,
   "trang_thai": "Kế hoạch đề xuất",
-  "tieu_de": "Kế hoạch TMH năm 2027 (đề xuất, chốt 20/11/2026)",
+  "tieu_de": "Kế hoạch TMH năm 2027 (đề xuất, cập nhật 28/12/2026)",
   "can_cu": [
    "VB 433/CV-CLSP (21/10/2026) – Tập đoàn triển khai đánh giá kế hoạch PTNC, TMH 2027",
    "Biểu mẫu đề xuất kế hoạch SPDV 2027 – Mẫu 5 Đề xuất Thông minh hóa"
   ],
   "bao_cao": "Biểu mẫu đề xuất kế hoạch SPDV 2027 FN v1.1 (sheet Đề xuất Thông minh hóa)",
   "diem_chinh": [
-   "19 SPDV, 36 hạng mục; 464,8 MM gồm VNPT-IT 227,6 và VNPT AI 237,2",
+   "Tổng hợp đến 28/12/2026: 22 SPDV, 46 hạng mục; 541,0 MM gồm VNPT-IT 303,8 và VNPT AI 237,2",
+   "Chốt 20/11/2026: 19 SPDV, 36 hạng mục; 464,8 MM gồm VNPT-IT 227,6 và VNPT AI 237,2",
    "Bổ sung 10/12/2026: VNPT iAlert (MDS), 1 hạng mục, 5,0 MM VNPT-IT; nâng lên 20 SPDV, 37 hạng mục, VNPT-IT 232,6 MM",
+   "Bổ sung 28/12/2026: VNPT Check (2 hạng mục, 18,7 MM VNPT-IT), VNPT Green (7 hạng mục, 52,5 MM VNPT-IT), đều của NNS, MM theo link đăng ký",
    "4 hạng mục VNPT HKD (38,7 MM) đề xuất trong kế hoạch nâng cấp phiên bản",
    "Chi phí khác 34 triệu đồng (eDiG, vnEdu HSS, vnEdu LMS, Smart-IR)"
   ],
   "mm": {
-   "it_dk": 232.6,
+   "it_dk": 303.8,
    "it_th": null,
    "ai_dk": 237.2,
    "ai_th": null,
