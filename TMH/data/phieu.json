@@ -70,7 +70,7 @@
     "ngay": "12/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 12/12/2026."
+    "gc": "Ông chủ gửi ngày 12/12/2026. Đơn vị phản hồi trên link: đề nghị vẫn thực hiện dù sản phẩm ở giai đoạn bão hòa, chi phí theo hợp đồng khách hàng/dự án."
    }
   },
   {
@@ -165,7 +165,7 @@
     "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). MM VNPT-IT 19,2 so với 8,7 trên link; lệch thời hạn, chỉ tiêu sai thẩm quyền ký."
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). MM VNPT-IT 19,2 so với 8,7 trên link; lệch thời hạn, chỉ tiêu sai thẩm quyền ký. Đơn vị phản hồi trên link cho 2 dòng đã gạch: một dòng chuyển sang NCTX, một dòng tính năng hiện tại đã đáp ứng."
    }
   },
   {
@@ -244,7 +244,8 @@
     "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_v1.5_vnEdu_LMS.docx",
     "ngay": "12/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện"
+    "tt": "Yêu cầu hoàn thiện",
+    "gc": "Link đã bổ sung phiên bản 2.0, điểm nghẽn, phương án, đối thủ, chi tiết nhân sự (30/12/2026)."
    }
   },
   {
