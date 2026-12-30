@@ -274,12 +274,12 @@
    "gc": "Nhận trực tiếp (bản PDF), chưa có trên thư mục Drive chung.",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_2027_SmartIR (1).docx",
-    "url": "phieu/2027/ATTT/Phieu_dang_ky_TMH_2027_SmartIR%20%281%29.docx",
-    "ngay": "24/12/2026",
+    "file": "Phieu_dang_ky_TMH_2027_SmartIR_gui_30_12.docx",
+    "url": "phieu/2027/ATTT/Phieu_dang_ky_TMH_2027_SmartIR_gui_30_12.docx",
+    "ngay": "30/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 24/12/2026 (thay bản 14/12). Lệch thời hạn bài toán 2 (09/2027 so với 06/2027), chi phí, kết nối ra ngoài; thiếu Dashboard cho kênh bán."
+    "tt": "Đạt",
+    "gc": "Ông chủ gửi ngày 30/12/2026, thay bản 24/12. Đã sửa cả 4 điểm lệch: thời hạn 06/2027, Dashboard cho kênh bán, chi phí 7,8 triệu đồng, không kết nối ra ngoài (mô hình tự host trên SecLAB)."
    }
   },
   {
