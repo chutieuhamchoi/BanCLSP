@@ -463,7 +463,9 @@ function drawDonViTH(){
 }
 
 /* ---------- Đối chiếu phiếu 2027 ---------- */
-const DCF = {q:'',dv:'',kl:'',md:'',sp:'',lan:'2',t2:'',nop:''};
+const DCF = {q:'',dv:'',kl:'',md:'',sp:'',lan:'2',t2:'',nop:'',cq:''};
+const CQ0 = 'Chưa có chuyên quản';
+const cqOf = t => uniq(HM.filter(i=>i.nam===2027&&i.sp===t.sp.replace(' (NCPB)','')).map(i=>i.cq)).join(', ')||CQ0;
 const NOP = ['Đã nộp phiếu lần 2','Đã nộp phiếu lần 1','Chưa nộp phiếu'];
 const nopOf = t => t.kl==='Ngoài đăng ký' ? '' : (t.l2&&t.l2.file&&t.l2.mau==='v1.2') ? NOP[0] : (t.kl==='Chưa có phiếu' ? NOP[2] : NOP[1]);
 const klCls = k => ({'Khớp':'s-done','Lệch nhẹ':'s-warn','Lệch':'p-red','Chưa có phiếu':'s-wait','Đăng ký bổ sung':'s-plan','Ngoài đăng ký':'s-plan'}[k]||'s-wait');
@@ -477,6 +479,7 @@ function renderDoiChieu(el){
    <div class="kpis">${kp.map(([v,l])=>`<div class="card kpi"><b>${v}</b><span>${l}</span></div>`).join('')}</div>
    <div class="filters"><input type="search" id="dq" placeholder="Tìm sản phẩm, nội dung… (gõ không dấu được)">
     <select id="ddv"><option value="">Đơn vị: tất cả</option>${uniq(T.map(t=>t.dv)).map(v=>`<option>${esc(v)}</option>`).join('')}</select>
+    <select id="dcq"><option value="">Chuyên quản: tất cả</option>${[...uniq(T.map(cqOf)).filter(v=>v!==CQ0),CQ0].map(v=>[v,T.filter(t=>cqOf(t)===v).length]).filter(([v,n])=>n).map(([v,n])=>`<option value="${esc(v)}">${esc(v)} · ${n}</option>`).join('')}</select>
     <select id="dnop" title="Lần 1: phiếu gửi đến 30/11/2026, chưa gửi bản mới. Lần 2: đã gửi phiếu mới theo mẫu v1.2"><option value="">Nộp phiếu: tất cả</option>${NOP.map(v=>[v,T.filter(t=>nopOf(t)===v).length]).filter(([v,n])=>n||v!==NOP[2]).map(([v,n])=>`<option value="${v}">${v}${v===NOP[1]?' (chưa nộp lần 2)':''} · ${n}</option>`).join('')}</select>
     <select id="dlan"><option value="">Lần đối chiếu: tất cả</option><option value="1">Lần 1 (30/11)</option><option value="2">Lần 2 (mẫu v1.2)</option></select>
     <select id="dmd"><option value="">Mức độ: tất cả</option>${['Bổ sung kế hoạch đăng ký','Cần xác nhận lại','Cần sửa','Cần làm rõ','Lưu ý'].map(v=>`<option>${v}</option>`).join('')}</select>
@@ -489,19 +492,20 @@ function renderDoiChieu(el){
    <details style="margin-top:18px"><summary><b>Lần 1 – tổng hợp theo sản phẩm</b> <span class="small muted">(phiếu đến 30/11/2026, chỉ để tham khảo; bấm vào dòng để xem chi tiết)</span></summary>
    <div class="filters"><select id="dkl"><option value="">Kết luận: tất cả</option>${['Khớp','Lệch nhẹ','Lệch','Chưa có phiếu','Đăng ký bổ sung'].map(v=>`<option>${v}</option>`).join('')}</select></div>
    <div class="card tbl"><table class="items"><thead><tr><th>Sản phẩm</th><th>Đơn vị</th><th>Kết luận</th><th class="c">Số HM<br><span class="small">ĐK / phiếu</span></th><th class="r">MM IT<br><span class="small">ĐK / phiếu</span></th><th>Hạn<br><span class="small">ĐK → phiếu</span></th><th>Phiên bản<br><span class="small">ĐK → phiếu</span></th><th>PdM (theo phiếu)</th><th>Ghi chú chính</th></tr></thead><tbody id="dtt"></tbody></table></div></details>`;
-  [['dq','q'],['ddv','dv'],['dkl','kl'],['dmd','md'],['dlan','lan'],['dt2','t2'],['dnop','nop']].forEach(([id,k])=>{$('#'+id).value=DCF[k]; $('#'+id).addEventListener('input',e=>{DCF[k]=e.target.value; DCF.sp=''; drawDC();});});
+  [['dq','q'],['ddv','dv'],['dcq','cq'],['dkl','kl'],['dmd','md'],['dlan','lan'],['dt2','t2'],['dnop','nop']].forEach(([id,k])=>{$('#'+id).value=DCF[k]; $('#'+id).addEventListener('input',e=>{DCF[k]=e.target.value; DCF.sp=''; drawDC();});});
   drawDC();
 }
 function drawDC(){
   const q = fold(DCF.q), T = DC.tong_hop;
-  const T2 = T.filter(t=>(!DCF.dv||t.dv===DCF.dv)&&(!DCF.nop||nopOf(t)===DCF.nop)&&(!DCF.kl||t.kl===DCF.kl)&&(!q||fold([t.sp,t.gc,t.pdm].join(' ')).includes(q)||DC.chi_tiet.some(c=>c.sp===t.sp&&fold([c.nd,c.dk,c.p,c.dn].join(' ')).includes(q))));
+  const T2 = T.filter(t=>(!DCF.dv||t.dv===DCF.dv)&&(!DCF.cq||cqOf(t)===DCF.cq)&&(!DCF.nop||nopOf(t)===DCF.nop)&&(!DCF.kl||t.kl===DCF.kl)&&(!q||fold([t.sp,t.gc,t.pdm].join(' ')).includes(q)||DC.chi_tiet.some(c=>c.sp===t.sp&&fold([c.nd,c.dk,c.p,c.dn].join(' ')).includes(q))));
   const sps = new Set(T2.map(t=>t.sp));
-  const T3 = T.filter(t=>(!DCF.dv||t.dv===DCF.dv)&&(!DCF.nop||nopOf(t)===DCF.nop)&&(!DCF.t2||(t.l2&&t.l2.tt)===DCF.t2)&&(!DCF.md||DC.chi_tiet.some(c=>c.sp===t.sp&&c.md===DCF.md&&(!DCF.lan||String(c.lan||1)===DCF.lan)))&&(!q||fold([t.sp,(t.l2&&[...(t.l2.dat||[]),...(t.l2.chua||[])].join(' '))||''].join(' ')).includes(q)));
+  const T3 = T.filter(t=>(!DCF.dv||t.dv===DCF.dv)&&(!DCF.cq||cqOf(t)===DCF.cq)&&(!DCF.nop||nopOf(t)===DCF.nop)&&(!DCF.t2||(t.l2&&t.l2.tt)===DCF.t2)&&(!DCF.md||DC.chi_tiet.some(c=>c.sp===t.sp&&c.md===DCF.md&&(!DCF.lan||String(c.lan||1)===DCF.lan)))&&(!q||fold([t.sp,(t.l2&&[...(t.l2.dat||[]),...(t.l2.chua||[])].join(' '))||''].join(' ')).includes(q)));
   const li = a => a&&a.length ? `<ul style="margin:0;padding-left:16px">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>` : '<span class="muted">–</span>';
   $('#d2cnt').textContent = `${T3.length} sản phẩm`;
   $('#d2t').innerHTML = T3.length ? T3.map(t=>{const l=t.l2||{}; const mp=l.mm_p??t.mm_p, hp=l.hm_p??t.hm_p, md=l.mm_dk??t.mm_dk, hd=l.hm_dk??t.hm_dk;
     const lk = l.file ? (l.url?`<a href="${esc(l.url)}" target="_blank" rel="noopener" title="${esc(l.file)}">📄 Mở phiếu</a>`:`<span title="${esc(l.file)}">📄 Phiếu (gửi trực tiếp)</span>`)+` <span class="sub" style="display:inline">${esc(l.ngay||'')} · ${esc(l.mau==='v1.2'?'mẫu v1.2':'mẫu cũ')}</span>` : '<span class="muted">Chưa có bản mới</span>';
     return `<tr><td><div><b>${esc(t.sp)}</b> <span class="chip">${esc(t.dv)}</span></div>
+    <div class="sub">Chuyên quản: ${esc(cqOf(t))}</div>
     <div style="margin:5px 0"><span class="pill ${tt2Cls(l.tt)}">${esc(l.tt||'')}</span></div>${l.kq?`<div class="sub" style="color:var(--amber)">Kết quả so với link đăng ký: ${esc(l.kq)} · chưa cộng vào tổng hợp</div>`:''}
     <div class="small">${lk}</div>
     <div class="sub">HM link/phiếu: ${hd} / ${hp!=null&&hp!==hd?`<b>${hp}</b>`:(hp??'–')} · MM IT: ${fmt(md)} / ${mp==null?'–':(mp!==md?`<b>${fmt(mp)}</b>`:fmt(mp))}</div></td>
