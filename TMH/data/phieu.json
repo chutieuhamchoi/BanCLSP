@@ -1,6 +1,6 @@
 {
  "cap_nhat": "30/12/2026",
- "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: lấy phiếu theo mẫu v1.2 làm gốc, đối chiếu với link đăng ký gốc (cập nhật 24/12/2026). Đạt: khớp link. Yêu cầu hoàn thiện: có điểm lệch so với link, đơn vị cần đồng bộ, xác nhận lại. Bản mới nhất lấy từ thư mục Drive của từng đơn vị. vnEdu Hss, vnEdu LMS đánh giá theo hai phiếu riêng (Hồ sơ số v3 ngày 13/12/2026, LMS v1.5 ngày 12/12/2026); không dùng phiếu vnEdu v1.8 vì phiếu này gộp cả TMH và PTM. Ngày 28/12/2026 bổ sung VNPT Check, VNPT Green (NNS) vào danh sách đăng ký TMH 2027, tổng 22 sản phẩm. Ngày 30/12/2026 rà lại toàn bộ 22 sản phẩm với link hiện tại; cập nhật phiếu ngày 14/12/2026 của TT MDS (VNPT eDiG v5, VNPT DMIT Platform v6.0, VNPT Smart Tourism, VNPT iAlert). MM theo link của VNPT DMIT Platform là 7,5 (bản tổng hợp 28/12 tính 6,0). Chiều 30/12/2026 đối chiếu lại theo link mới sửa: VNPT eDiG đã khớp, vnEdu LMS đã có phiên bản 2.0.",
+ "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: lấy phiếu theo mẫu v1.2 làm gốc, đối chiếu với link đăng ký gốc (cập nhật 24/12/2026). Đạt: khớp link. Yêu cầu hoàn thiện: có điểm lệch so với link, đơn vị cần đồng bộ, xác nhận lại. Bản mới nhất lấy từ thư mục Drive của từng đơn vị. vnEdu Hss, vnEdu LMS đánh giá theo hai phiếu riêng (Hồ sơ số v3 ngày 13/12/2026, LMS v1.6 nhận 30/12/2026); không dùng phiếu vnEdu v1.8 vì phiếu này gộp cả TMH và PTM. Ngày 28/12/2026 bổ sung VNPT Check, VNPT Green (NNS) vào danh sách đăng ký TMH 2027, tổng 22 sản phẩm. Ngày 30/12/2026 rà lại toàn bộ 22 sản phẩm với link hiện tại; cập nhật phiếu ngày 14/12/2026 của TT MDS (VNPT eDiG v5, VNPT DMIT Platform v6.0, VNPT Smart Tourism, VNPT iAlert). MM theo link của VNPT DMIT Platform là 7,5 (bản tổng hợp 28/12 tính 6,0). Chiều 30/12/2026 đối chiếu lại theo link mới sửa: VNPT eDiG đã khớp, vnEdu LMS đã có phiên bản 2.0.",
  "thu_muc": {
   "MDS": "https://drive.google.com/drive/folders/1SiXUtW5SpRvDJb_y3NV7pZGyGhztN1lp",
   "SI": "https://drive.google.com/drive/folders/1Fy5Jusv-52k32bHYS_DHvRPQReKaIOZz",
@@ -240,12 +240,12 @@
    "ngay": "16/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.5_vnEdu_LMS.docx",
-    "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_v1.5_vnEdu_LMS.docx",
-    "ngay": "12/12/2026",
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.6_vnEdu_LMS.docx",
+    "url": "phieu/2027/DES/Phieu_dang_ky_TMH_SPDV_2027_v1.6_vnEdu_LMS.docx",
+    "ngay": "30/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
-    "gc": "Link đã bổ sung phiên bản 2.0, điểm nghẽn, phương án, đối thủ, chi tiết nhân sự và sửa cấp học thành lớp 1–9 (30/12/2026)."
+    "tt": "Đạt",
+    "gc": "Ông chủ gửi ngày 30/12/2026 (bản v1.6, thay v1.5; ngày ghi trên phiếu vẫn là 12/12/2026). PoC và hình thức thực hiện đã sửa khớp link."
    }
   },
   {
