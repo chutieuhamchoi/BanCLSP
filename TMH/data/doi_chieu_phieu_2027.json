@@ -167,7 +167,7 @@
    "gc": "Tổng MM khớp; phiếu chưa tách đủ 4 hạng mục",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_eDiG_v5.docx",
-    "url": "https://drive.google.com/file/d/1ngjmiSwYti1rmL5CxOHRBsrMrlzoG47t/view",
+    "url": "phieu/2027/MDS/Phieu_dang_ky_TMH_SPDV_2027_eDiG_v5.docx",
     "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Đạt",
@@ -204,7 +204,7 @@
    "gc": "Phiên bản v1.0 so với v1.1; ngưỡng KPI trong phiếu chưa thống nhất",
    "l2": {
     "file": "Phieu_dang_ky_TMH_2027_VNPT_DMIT_Platform_v6.0_ban_nop.docx",
-    "url": "https://drive.google.com/file/d/1EX4kmkbBxJYClwZdrI9-jJm5PuZOTVlf/view",
+    "url": "phieu/2027/MDS/Phieu_dang_ky_TMH_2027_VNPT_DMIT_Platform_v6.0_ban_nop.docx",
     "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Đạt",
@@ -239,7 +239,7 @@
    "gc": "Kế hoạch kéo đến 08/2027, thêm 3,8 MM; chỉ tiêu và mô hình AI khác đăng ký",
    "l2": {
     "file": "11_VNPT_Smart_Tourism_PĐK_TMH_SPDV_2027_mau_v1.2_14122026.docx",
-    "url": "https://drive.google.com/file/d/1Q59WkPLVSyQrNexvkybH1zfoYKZePdNS/view",
+    "url": "phieu/2027/MDS/11_VNPT_Smart_Tourism_PDK_TMH_SPDV_2027_mau_v1.2_14122026.docx",
     "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
@@ -449,7 +449,7 @@
    "gc": "Khớp HM, MM IT (8,5 + 5,5), hạn, phiên bản; chi phí license/API chưa có giá trị",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_AIMS_261208.docx",
-    "url": "https://drive.google.com/file/d/1SwKcsBI8TrEe-y82YVg6tCEg5-NW_iEz/view",
+    "url": "phieu/2027/NNS/Phieu_dang_ky_TMH_SPDV_2027_VNPT_AIMS_261208.docx",
     "ngay": "08/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
@@ -706,7 +706,7 @@
    "gc": "Bổ sung 10/12/2026. Phiếu đổi phương án so với sheet: từ tự xây dựng Audio AI trên thiết bị biên, không dùng camera, sang tích hợp VNPT-AI/đối tác, thêm Camera AI chạy tập trung; kéo đến 12/2027; bỏ PoC. Dòng trên sheet đang gạch.",
    "l2": {
     "file": "VNPT iALert_TMH_SPDV_2027_v1.1_09122026.docx",
-    "url": "https://drive.google.com/file/d/1JKibONCwW9-o-H0tweol2udDcdUysVYZ/view",
+    "url": "phieu/2027/MDS/VNPT_iAlert_TMH_SPDV_2027_v1.1_09122026.docx",
     "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
@@ -744,7 +744,7 @@
    "gc": "Phiếu v7.2 (10/12/2026, nhận 12/12): 2 HM, 18,7 MM VNPT-IT. Đăng ký sau bản chốt 20/11, đưa vào tổng hợp ngày 28/12/2026",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_Check_261210_v7.2.docx",
-    "url": "https://drive.google.com/file/d/1UG0_erX14f5vfGlzSgVm2hNGGG-ENx0Z/view",
+    "url": "phieu/2027/NNS/Phieu_dang_ky_TMH_SPDV_2027_VNPT_Check_261210_v7.2.docx",
     "ngay": "12/12/2026 (v7.2)",
     "mau": "v1.2",
     "tt": "Đạt",
@@ -779,7 +779,7 @@
    "gc": "Phiếu 10/12/2026: 7 HM, 88,0 MM VNPT-IT; link 52,5 MM. Đăng ký sau bản chốt 20/11, đưa vào tổng hợp ngày 28/12/2026",
    "l2": {
     "file": "Phieu_dang_ky_TMH_SPDV_2027_VNPT_Green_261210.docx",
-    "url": "https://drive.google.com/file/d/118XmAJXQHBACqnmHs0Ug4X2Rv_o54W0L/view",
+    "url": "phieu/2027/NNS/Phieu_dang_ky_TMH_SPDV_2027_VNPT_Green_261210.docx",
     "ngay": "10/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
