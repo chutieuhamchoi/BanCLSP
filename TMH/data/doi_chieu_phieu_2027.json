@@ -1,6 +1,6 @@
 {
- "cap_nhat": "28/12/2026",
- "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2. Ngày 18/12/2026 cập nhật bản gửi lại của TT SI: VNPT Invoice, VNPT eTicket (15/12), VNPT eContract v1.4 (14/12), VNPT HKD, VNPT BHXH (14/12). Ngày 22/12/2026 cập nhật phiếu VNPT iOffice v2.2 (TT DAS). Ngày 24/12/2026 cập nhật phiếu VNPT Smart-IR bản gửi lại (TT ATTT). Từ 24/12/2026, đánh giá lần 2 lấy phiếu theo mẫu v1.2 làm gốc và chỉ nêu điểm lệch so với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\" (tab TMH) để đơn vị đồng bộ, xác nhận lại; không xét lệch so với phiếu v1.1. Ngày 26/12/2026 cập nhật phiếu vnEdu v1.8 (TT DES), gộp và thay hai phiếu vnEdu Hss, vnEdu LMS. Ngày 28/12/2026 đưa VNPT Check, VNPT Green vào tổng hợp (MM theo link đăng ký), tổng 22 sản phẩm.",
+ "cap_nhat": "30/12/2026",
+ "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2. Ngày 18/12/2026 cập nhật bản gửi lại của TT SI: VNPT Invoice, VNPT eTicket (15/12), VNPT eContract v1.4 (14/12), VNPT HKD, VNPT BHXH (14/12). Ngày 22/12/2026 cập nhật phiếu VNPT iOffice v2.2 (TT DAS). Ngày 24/12/2026 cập nhật phiếu VNPT Smart-IR bản gửi lại (TT ATTT). Từ 24/12/2026, đánh giá lần 2 lấy phiếu theo mẫu v1.2 làm gốc và chỉ nêu điểm lệch so với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\" (tab TMH) để đơn vị đồng bộ, xác nhận lại; không xét lệch so với phiếu v1.1. Ngày 26/12/2026 cập nhật phiếu vnEdu v1.8 (TT DES), gộp và thay hai phiếu vnEdu Hss, vnEdu LMS. Ngày 28/12/2026 đưa VNPT Check, VNPT Green vào tổng hợp (MM theo link đăng ký), tổng 22 sản phẩm. Ngày 30/12/2026 rà lại toàn bộ 22 sản phẩm với link hiện tại; cập nhật phiếu ngày 14/12/2026 của TT MDS (VNPT eDiG v5, VNPT DMIT Platform v6.0, VNPT Smart Tourism, VNPT iAlert). MM theo link của VNPT DMIT Platform là 7,5 (bản tổng hợp 28/12 tính 6,0).",
  "tong_hop": [
   {
    "sp": "VNPT IOC",
@@ -163,9 +163,9 @@
    "pdm": "Hồ Chí Thanh",
    "gc": "Tổng MM khớp; phiếu chưa tách đủ 4 hạng mục",
    "l2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_2027_eDiG_v4.docx",
-    "url": "https://drive.google.com/file/d/1Im51sQ8pIYVn72TMrtzNtKnqqVtj32Qx/view",
-    "ngay": "10/12/2026",
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_eDiG_v5.docx",
+    "url": "https://drive.google.com/file/d/1ngjmiSwYti1rmL5CxOHRBsrMrlzoG47t/view",
+    "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
     "hm_p": 4,
@@ -173,16 +173,17 @@
     "han_p": "01–09/2027",
     "pb_p": "3.2.0",
     "dat": [
-     "36,0 MM VNPT-IT, 4 bài toán",
+     "Tổng 36,0 MM VNPT-IT, 4 bài toán",
      "Thời gian 01–09/2027",
      "Phiên bản 3.2.0",
+     "Tốc độ xử lý ≤15 giây/trang",
      "Tự phát triển, VNPT-AI không tham gia"
     ],
     "chua": [
-     "MM theo bài toán. Link: 4 bài toán: 14,0 / 12,0 / 4,0 / 6,0 MM. Phiếu: Gộp 1 dòng 36,0 MM. Đề nghị: tách MM theo 4 bài toán như link.",
-     "Chỉ tiêu thời gian xử lý. Link: Khoảng 8 giây/trang. Phiếu: ≤15 giây/trang. Đề nghị: thống nhất chỉ tiêu.",
+     "MM theo bài toán. Link: 14,0 / 12,0 / 4,0 / 6,0 MM. Phiếu: 12,2 / 10,6 / 7,3 / 5,9 MM (tổng vẫn 36,0). Đề nghị: thống nhất MM từng bài toán.",
      "Chi phí khác. Link: 10.600.000 đồng. Phiếu: 10.398.960 đồng. Đề nghị: thống nhất một con số.",
-     "Gói cước. Link: Tính năng bổ sung. Phiếu: Tính phí theo trang qua API, gói on-premise. Đề nghị: xác nhận hình thức thu tiền, cập nhật link."
+     "Gói cước. Link: Tính năng bổ sung. Phiếu: Có thu tiền theo trang (3.750–6.000 đồng/trang), doanh thu kỳ vọng 3,5 tỷ đồng. Đề nghị: xác nhận hình thức thu tiền, cập nhật link.",
+     "Hạ tầng. Link: Có cấu hình Production (32 vCPU, RAM 96 GB, GPU 80 GB). Phiếu: Chỉ có Dev, PoC (24 vCPU, RAM 64 GB, GPU 48 GB). Đề nghị: thống nhất nhu cầu hạ tầng Production."
     ]
    }
   },
@@ -201,24 +202,24 @@
    "pdm": "Nguyễn Trung Nam",
    "gc": "Phiên bản v1.0 so với v1.1; ngưỡng KPI trong phiếu chưa thống nhất",
    "l2": {
-    "file": "Phieu_dang_ky_TMH_2027_VNPT_DMIT_Platform_v5.0.docx",
-    "url": "https://drive.google.com/file/d/1JQXD1-FWj4NQTWYqAsTkvBWjSRHViaat/view",
-    "ngay": "10/12/2026",
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_DMIT_Platform_v6.0_ban_nop.docx",
+    "url": "https://drive.google.com/file/d/1EX4kmkbBxJYClwZdrI9-jJm5PuZOTVlf/view",
+    "ngay": "14/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
+    "tt": "Đạt",
     "hm_p": 4,
     "mm_p": 7.5,
-    "han_p": "10/2027",
-    "pb_p": "1.0",
+    "han_p": "08–10/2027",
+    "pb_p": "v1.0",
     "dat": [
-     "Thời hạn 10/2027",
-     "Đối tác VNPT-AI",
-     "3 hợp phần đăng ký đều có trong phiếu (6,0 MM)"
+     "7 kịch bản (UC1–UC7), 7,5 MM VNPT-IT; link đã cập nhật từ 6,0 lên 7,5 MM",
+     "Thời gian 08–10/2027",
+     "Phiên bản v1.0",
+     "Đối tác VNPT-AI, dùng hạ tầng hiện có"
     ],
-    "chua": [
-     "Số bài toán, MM VNPT-IT. Link: 3 hợp phần, 6,0 MM. Phiếu: 4 hạng mục, 7,5 MM (thêm hạng mục đọc báo cáo, hồ sơ giấy 1,5 MM). Đề nghị: xác nhận hạng mục 4 và 1,5 MM tăng thêm, cập nhật link.",
-     "Phiên bản. Link: v1.1. Phiếu: 1.0. Đề nghị: xác nhận phiên bản áp dụng."
-    ]
+    "chua": [],
+    "hm_dk": 4,
+    "mm_dk": 7.5
    }
   },
   {
@@ -236,9 +237,9 @@
    "pdm": "Trần Quốc Nam",
    "gc": "Kế hoạch kéo đến 08/2027, thêm 3,8 MM; chỉ tiêu và mô hình AI khác đăng ký",
    "l2": {
-    "file": "11_VNPT_Smart_Tourism_PĐK_TMH_SPDV_2027_mau_v1.2.docx",
-    "url": "https://drive.google.com/file/d/1WBb8XRCtfG1K4F7oxhxTmAAJr9-hWR7c/view",
-    "ngay": "10/12/2026",
+    "file": "11_VNPT_Smart_Tourism_PĐK_TMH_SPDV_2027_mau_v1.2_14122026.docx",
+    "url": "https://drive.google.com/file/d/1Q59WkPLVSyQrNexvkybH1zfoYKZePdNS/view",
+    "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
     "hm_p": 1,
@@ -706,8 +707,8 @@
    "gc": "Bổ sung 10/12/2026. Phiếu đổi phương án so với sheet: từ tự xây dựng Audio AI trên thiết bị biên, không dùng camera, sang tích hợp VNPT-AI/đối tác, thêm Camera AI chạy tập trung; kéo đến 12/2027; bỏ PoC. Dòng trên sheet đang gạch.",
    "l2": {
     "file": "VNPT iALert_TMH_SPDV_2027_v1.1_09122026.docx",
-    "url": "https://drive.google.com/file/d/1AaWy-hSOLsvSdYjrr9PEYQgxd60lMXdN/view",
-    "ngay": "09/12/2026",
+    "url": "https://drive.google.com/file/d/1JKibONCwW9-o-H0tweol2udDcdUysVYZ/view",
+    "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
     "hm_p": 1,
@@ -722,7 +723,7 @@
      "Trạng thái dòng đăng ký. Link: Đang gạch ngang. Phiếu: Đơn vị vẫn đăng ký, Ban CLSP đã đưa vào danh sách. Đề nghị: bỏ gạch dòng iAlert trên link.",
      "Thời gian. Link: 03–09/2027. Phiếu: 03–12/2027. Đề nghị: thống nhất thời hạn.",
      "Đối tác tích hợp AI. Link: Tự xây dựng. Phiếu: VNPT-AI (ưu tiên) hoặc đối tác. Đề nghị: xác nhận hình thức thực hiện.",
-     "Phạm vi kỹ thuật. Link: Audio AI trên thiết bị biên, xử lý tại chỗ. Phiếu: Audio AI và Camera AI chạy tập trung trên GPU. Đề nghị: thống nhất phương án kỹ thuật.",
+     "Phạm vi kỹ thuật. Link: Tên, nội dung đã thêm Camera AI và 3 kịch bản, nhưng cột Phần việc của VNPT-IT còn ghi \"không dùng camera\", xử lý tại chỗ. Phiếu: Audio AI và Camera AI chạy tập trung trên GPU. Đề nghị: sửa cột Phần việc của VNPT-IT trên link cho khớp.",
      "PoC. Link: PoC tại hộ gia đình. Phiếu: Chưa triển khai PoC. Đề nghị: xác nhận có làm PoC hay không.",
      "Chi phí khác. Link: Để trống. Phiếu: 6.000.000 đồng (thiết bị đeo, camera IP). Đề nghị: bổ sung chi phí trên link."
     ]
@@ -1472,19 +1473,10 @@
   {
    "sp": "VNPT eDiG",
    "nd": "MM theo bài toán",
-   "dk": "4 bài toán: 14,0 / 12,0 / 4,0 / 6,0 MM",
-   "p": "Gộp 1 dòng 36,0 MM",
+   "dk": "14,0 / 12,0 / 4,0 / 6,0 MM",
+   "p": "12,2 / 10,6 / 7,3 / 5,9 MM (tổng vẫn 36,0)",
    "md": "Cần xác nhận lại",
-   "dn": "Tách MM theo 4 bài toán như link",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT eDiG",
-   "nd": "Chỉ tiêu thời gian xử lý",
-   "dk": "Khoảng 8 giây/trang",
-   "p": "≤15 giây/trang",
-   "md": "Cần xác nhận lại",
-   "dn": "Thống nhất chỉ tiêu",
+   "dn": "Thống nhất MM từng bài toán",
    "lan": 2
   },
   {
@@ -1500,27 +1492,45 @@
    "sp": "VNPT eDiG",
    "nd": "Gói cước",
    "dk": "Tính năng bổ sung",
-   "p": "Tính phí theo trang qua API, gói on-premise",
+   "p": "Có thu tiền theo trang (3.750–6.000 đồng/trang), doanh thu kỳ vọng 3,5 tỷ đồng",
    "md": "Cần xác nhận lại",
    "dn": "Xác nhận hình thức thu tiền, cập nhật link",
    "lan": 2
   },
   {
-   "sp": "VNPT DMIT Platform",
-   "nd": "Số bài toán, MM VNPT-IT",
-   "dk": "3 hợp phần, 6,0 MM",
-   "p": "4 hạng mục, 7,5 MM (thêm hạng mục đọc báo cáo, hồ sơ giấy 1,5 MM)",
+   "sp": "VNPT eDiG",
+   "nd": "Hạ tầng",
+   "dk": "Có cấu hình Production (32 vCPU, RAM 96 GB, GPU 80 GB)",
+   "p": "Chỉ có Dev, PoC (24 vCPU, RAM 64 GB, GPU 48 GB)",
    "md": "Cần xác nhận lại",
-   "dn": "Xác nhận hạng mục 4 và 1,5 MM tăng thêm, cập nhật link",
+   "dn": "Thống nhất nhu cầu hạ tầng Production",
    "lan": 2
   },
   {
    "sp": "VNPT DMIT Platform",
-   "nd": "Phiên bản",
-   "dk": "v1.1",
-   "p": "1.0",
-   "md": "Cần xác nhận lại",
-   "dn": "Xác nhận phiên bản áp dụng",
+   "nd": "Dòng chi tiết kịch bản",
+   "dk": "Tổng quan ghi 7 kịch bản nhưng chỉ có dòng UC1–UC3",
+   "p": "Đủ UC1–UC7",
+   "md": "Lưu ý",
+   "dn": "Bổ sung dòng UC4–UC7 trên link",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT DMIT Platform",
+   "nd": "1,5 MM của UC7",
+   "dk": "Đã cộng vào 7,5 MM, kèm ghi chú \"nếu cần giữ 6,0 MM thì bỏ UC7\"",
+   "p": "7,5 MM, gồm UC7 1,5 MM",
+   "md": "Lưu ý",
+   "dn": "Ban CLSP xác nhận giữ UC7",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT DMIT Platform",
+   "nd": "Chỉ tiêu UC2",
+   "dk": "Phát hiện đúng ≥80% trên ≥100 tình huống lịch sử",
+   "p": "Chỉ ghi ≥70% cảnh báo được xác nhận đúng",
+   "md": "Lưu ý",
+   "dn": "Bổ sung chỉ tiêu vào phiếu",
    "lan": 2
   },
   {
@@ -1940,10 +1950,10 @@
   {
    "sp": "VNPT iAlert",
    "nd": "Phạm vi kỹ thuật",
-   "dk": "Audio AI trên thiết bị biên, xử lý tại chỗ",
+   "dk": "Tên, nội dung đã thêm Camera AI và 3 kịch bản, nhưng cột Phần việc của VNPT-IT còn ghi \"không dùng camera\", xử lý tại chỗ",
    "p": "Audio AI và Camera AI chạy tập trung trên GPU",
    "md": "Cần xác nhận lại",
-   "dn": "Thống nhất phương án kỹ thuật",
+   "dn": "Sửa cột Phần việc của VNPT-IT trên link cho khớp",
    "lan": 2
   },
   {

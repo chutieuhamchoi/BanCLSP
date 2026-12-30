@@ -1,6 +1,6 @@
 {
- "cap_nhat": "28/12/2026",
- "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: lấy phiếu theo mẫu v1.2 làm gốc, đối chiếu với link đăng ký gốc (cập nhật 24/12/2026). Đạt: khớp link. Yêu cầu hoàn thiện: có điểm lệch so với link, đơn vị cần đồng bộ, xác nhận lại. Bản mới nhất lấy từ thư mục Drive của từng đơn vị. Ngày 26/12/2026 cập nhật phiếu vnEdu v1.8 (TT DES), gộp và thay hai phiếu vnEdu Hss, vnEdu LMS. Ngày 28/12/2026 bổ sung VNPT Check, VNPT Green (NNS) vào danh sách đăng ký TMH 2027, tổng 22 sản phẩm.",
+ "cap_nhat": "30/12/2026",
+ "ghi_chu": "Trạng thái phiếu lần 1: theo phiếu đơn vị gửi đến 30/11/2026. Trạng thái phiếu lần 2: lấy phiếu theo mẫu v1.2 làm gốc, đối chiếu với link đăng ký gốc (cập nhật 24/12/2026). Đạt: khớp link. Yêu cầu hoàn thiện: có điểm lệch so với link, đơn vị cần đồng bộ, xác nhận lại. Bản mới nhất lấy từ thư mục Drive của từng đơn vị. Ngày 26/12/2026 cập nhật phiếu vnEdu v1.8 (TT DES), gộp và thay hai phiếu vnEdu Hss, vnEdu LMS. Ngày 28/12/2026 bổ sung VNPT Check, VNPT Green (NNS) vào danh sách đăng ký TMH 2027, tổng 22 sản phẩm. Ngày 30/12/2026 rà lại toàn bộ 22 sản phẩm với link hiện tại; cập nhật phiếu ngày 14/12/2026 của TT MDS (VNPT eDiG v5, VNPT DMIT Platform v6.0, VNPT Smart Tourism, VNPT iAlert). MM theo link của VNPT DMIT Platform là 7,5 (bản tổng hợp 28/12 tính 6,0).",
  "thu_muc": {
   "MDS": "https://drive.google.com/drive/folders/1SiXUtW5SpRvDJb_y3NV7pZGyGhztN1lp",
   "SI": "https://drive.google.com/drive/folders/1Fy5Jusv-52k32bHYS_DHvRPQReKaIOZz",
@@ -81,9 +81,9 @@
    "ngay": "13/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_2027_eDiG_v4.docx",
-    "url": "https://drive.google.com/file/d/1Im51sQ8pIYVn72TMrtzNtKnqqVtj32Qx/view",
-    "ngay": "10/12/2026",
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_eDiG_v5.docx",
+    "url": "https://drive.google.com/file/d/1ngjmiSwYti1rmL5CxOHRBsrMrlzoG47t/view",
+    "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện"
    }
@@ -96,11 +96,11 @@
    "ngay": "15/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_2027_VNPT_DMIT_Platform_v5.0.docx",
-    "url": "https://drive.google.com/file/d/1JQXD1-FWj4NQTWYqAsTkvBWjSRHViaat/view",
-    "ngay": "10/12/2026",
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_DMIT_Platform_v6.0_ban_nop.docx",
+    "url": "https://drive.google.com/file/d/1EX4kmkbBxJYClwZdrI9-jJm5PuZOTVlf/view",
+    "ngay": "14/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện"
+    "tt": "Đạt"
    }
   },
   {
@@ -111,9 +111,9 @@
    "ngay": "14/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "11_VNPT_Smart_Tourism_PĐK_TMH_SPDV_2027_mau_v1.2.docx",
-    "url": "https://drive.google.com/file/d/1WBb8XRCtfG1K4F7oxhxTmAAJr9-hWR7c/view",
-    "ngay": "10/12/2026",
+    "file": "11_VNPT_Smart_Tourism_PĐK_TMH_SPDV_2027_mau_v1.2_14122026.docx",
+    "url": "https://drive.google.com/file/d/1Q59WkPLVSyQrNexvkybH1zfoYKZePdNS/view",
+    "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện"
    }
@@ -316,8 +316,8 @@
    "tt1": "Có phiếu",
    "lan2": {
     "file": "VNPT iALert_TMH_SPDV_2027_v1.1_09122026.docx",
-    "url": "https://drive.google.com/file/d/1AaWy-hSOLsvSdYjrr9PEYQgxd60lMXdN/view",
-    "ngay": "09/12/2026",
+    "url": "https://drive.google.com/file/d/1JKibONCwW9-o-H0tweol2udDcdUysVYZ/view",
+    "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện"
    }
