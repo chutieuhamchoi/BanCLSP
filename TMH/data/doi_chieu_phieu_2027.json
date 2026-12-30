@@ -597,7 +597,7 @@
     "url": "phieu/2027/DAS/Phieu_dang_ky_TMH_SPDV_2027_VNPT_DGCB_v2.1_gui_30_12.docx",
     "ngay": "30/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
+    "tt": "Đạt",
     "hm_p": 2,
     "mm_p": 8.5,
     "han_p": "BT1 02–06/2027; BT2 06–10/2027",
@@ -612,9 +612,7 @@
      "Hạ tầng Dev/Test, PoC",
      "Hình thành gói cước, không phát sinh chi phí khác"
     ],
-    "chua": [
-     "Ý kiến chuyên quản về MM. Link: Chuyên quản đề nghị giảm MM còn 1–2. Phiếu: Giữ 4,5 + 4,0 MM. Đề nghị: đơn vị xác nhận lại MM với chuyên quản."
-    ]
+    "chua": []
    }
   },
   {
@@ -1656,15 +1654,6 @@
    "p": "03/2027",
    "md": "Lưu ý",
    "dn": "Sửa ô lý do trên link thành 03–06/2027",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT ĐGCB",
-   "nd": "Ý kiến chuyên quản về MM",
-   "dk": "Chuyên quản đề nghị giảm MM còn 1–2",
-   "p": "Giữ 4,5 + 4,0 MM",
-   "md": "Cần xác nhận lại",
-   "dn": "Đơn vị xác nhận lại MM với chuyên quản",
    "lan": 2
   },
   {
