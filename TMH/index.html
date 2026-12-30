@@ -467,7 +467,7 @@ const DCF = {q:'',dv:'',kl:'',md:'',sp:'',lan:'2',t2:'',nop:''};
 const NOP = ['Đã nộp phiếu lần 2','Đã nộp phiếu lần 1','Chưa nộp phiếu'];
 const nopOf = t => t.kl==='Ngoài đăng ký' ? '' : (t.l2&&t.l2.file&&t.l2.mau==='v1.2') ? NOP[0] : (t.kl==='Chưa có phiếu' ? NOP[2] : NOP[1]);
 const klCls = k => ({'Khớp':'s-done','Lệch nhẹ':'s-warn','Lệch':'p-red','Chưa có phiếu':'s-wait','Đăng ký bổ sung':'s-plan','Ngoài đăng ký':'s-plan'}[k]||'s-wait');
-const mdCls = k => ({'Cần xác nhận lại':'p-red','Cần sửa':'p-red','Cần làm rõ':'s-warn','Lưu ý':'s-wait'}[k]||'s-wait');
+const mdCls = k => ({'Cần xác nhận lại':'p-red','Cần sửa':'p-red','Cần làm rõ':'s-warn','Lưu ý':'s-wait','Bổ sung kế hoạch đăng ký':'s-plan'}[k]||'s-wait');
 function renderDoiChieu(el){
   const T = DC.tong_hop, C = DC.chi_tiet;
   const DK = T.filter(t=>t.l2&&t.l2.tt!=='Ngoài đăng ký'), cnt = k => DK.filter(t=>t.l2.tt===k).length;
@@ -479,7 +479,7 @@ function renderDoiChieu(el){
     <select id="ddv"><option value="">Đơn vị: tất cả</option>${uniq(T.map(t=>t.dv)).map(v=>`<option>${esc(v)}</option>`).join('')}</select>
     <select id="dnop" title="Lần 1: phiếu gửi đến 30/11/2026, chưa gửi bản mới. Lần 2: đã gửi phiếu mới theo mẫu v1.2"><option value="">Nộp phiếu: tất cả</option>${NOP.map(v=>[v,T.filter(t=>nopOf(t)===v).length]).filter(([v,n])=>n||v!==NOP[2]).map(([v,n])=>`<option value="${v}">${v}${v===NOP[1]?' (chưa nộp lần 2)':''} · ${n}</option>`).join('')}</select>
     <select id="dlan"><option value="">Lần đối chiếu: tất cả</option><option value="1">Lần 1 (30/11)</option><option value="2">Lần 2 (mẫu v1.2)</option></select>
-    <select id="dmd"><option value="">Mức độ: tất cả</option>${['Cần xác nhận lại','Cần sửa','Cần làm rõ','Lưu ý'].map(v=>`<option>${v}</option>`).join('')}</select>
+    <select id="dmd"><option value="">Mức độ: tất cả</option>${['Bổ sung kế hoạch đăng ký','Cần xác nhận lại','Cần sửa','Cần làm rõ','Lưu ý'].map(v=>`<option>${v}</option>`).join('')}</select>
     <span class="cnt" id="dcnt"></span></div>
    <h2 style="margin-top:4px">Lần 2 – phiếu mẫu v1.2 so với link đăng ký gốc <span class="small muted">(link: Nhu cầu NCPT từ TTGP, tab TMH; chỉ nêu điểm lệch để đơn vị đồng bộ, xác nhận lại)</span></h2>
    <div class="filters"><select id="dt2"><option value="">Trạng thái lần 2: tất cả</option>${['Đạt','Yêu cầu hoàn thiện','Chưa cập nhật mẫu v1.2'].map(v=>`<option>${v}</option>`).join('')}</select><span class="cnt" id="d2cnt"></span></div>
@@ -496,7 +496,7 @@ function drawDC(){
   const q = fold(DCF.q), T = DC.tong_hop;
   const T2 = T.filter(t=>(!DCF.dv||t.dv===DCF.dv)&&(!DCF.nop||nopOf(t)===DCF.nop)&&(!DCF.kl||t.kl===DCF.kl)&&(!q||fold([t.sp,t.gc,t.pdm].join(' ')).includes(q)||DC.chi_tiet.some(c=>c.sp===t.sp&&fold([c.nd,c.dk,c.p,c.dn].join(' ')).includes(q))));
   const sps = new Set(T2.map(t=>t.sp));
-  const T3 = T.filter(t=>(!DCF.dv||t.dv===DCF.dv)&&(!DCF.nop||nopOf(t)===DCF.nop)&&(!DCF.t2||(t.l2&&t.l2.tt)===DCF.t2)&&(!q||fold([t.sp,(t.l2&&[...(t.l2.dat||[]),...(t.l2.chua||[])].join(' '))||''].join(' ')).includes(q)));
+  const T3 = T.filter(t=>(!DCF.dv||t.dv===DCF.dv)&&(!DCF.nop||nopOf(t)===DCF.nop)&&(!DCF.t2||(t.l2&&t.l2.tt)===DCF.t2)&&(!DCF.md||DC.chi_tiet.some(c=>c.sp===t.sp&&c.md===DCF.md&&(!DCF.lan||String(c.lan||1)===DCF.lan)))&&(!q||fold([t.sp,(t.l2&&[...(t.l2.dat||[]),...(t.l2.chua||[])].join(' '))||''].join(' ')).includes(q)));
   const li = a => a&&a.length ? `<ul style="margin:0;padding-left:16px">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>` : '<span class="muted">–</span>';
   $('#d2cnt').textContent = `${T3.length} sản phẩm`;
   $('#d2t').innerHTML = T3.length ? T3.map(t=>{const l=t.l2||{}; const mp=l.mm_p??t.mm_p, hp=l.hm_p??t.hm_p, md=l.mm_dk??t.mm_dk, hd=l.hm_dk??t.hm_dk;
@@ -507,7 +507,7 @@ function drawDC(){
     <div class="sub">HM link/phiếu: ${hd} / ${hp!=null&&hp!==hd?`<b>${hp}</b>`:(hp??'–')} · MM IT: ${fmt(md)} / ${mp==null?'–':(mp!==md?`<b>${fmt(mp)}</b>`:fmt(mp))}</div></td>
     <td class="small">${li(l.dat)}</td><td class="small">${l.chua&&l.chua.length?li(l.chua):'<span class="muted">Không lệch so với link đăng ký</span>'}</td></tr>`;}).join('') : '<tr><td colspan="3" class="empty">Không có sản phẩm phù hợp.</td></tr>';
   const C2 = DC.chi_tiet.filter(c=>sps.has(c.sp)&&(!DCF.lan||String(c.lan||1)===DCF.lan)&&(!DCF.sp||c.sp===DCF.sp)&&(!DCF.md||c.md===DCF.md)&&(!q||fold([c.sp,c.nd,c.dk,c.p,c.dn].join(' ')).includes(q)||fold(c.sp).includes(q)));
-  $('#dcnt').textContent = `${T2.length} sản phẩm · ${C2.length} điểm`;
+  $('#dcnt').textContent = `${DCF.md?new Set(C2.map(c=>c.sp)).size:T2.length} sản phẩm · ${C2.length} điểm`;
   const pair = (a,b) => a===b ? esc(a) : `${esc(a)} → <b>${esc(b)}</b>`;
   $('#dtt').innerHTML = T2.length ? T2.map(t=>`<tr onclick="DCF.sp=DCF.sp==='${esc(t.sp)}'?'':'${esc(t.sp)}';DCF.lan=DCF.sp?'1':'2';$('#dlan').value=DCF.lan;drawDC();document.getElementById('dsp').scrollIntoView({behavior:'smooth'})" style="${DCF.sp===t.sp?'background:var(--brand-soft)':''}">
     <td><b>${esc(t.sp)}</b></td><td>${esc(t.dv)}</td><td><span class="pill ${klCls(t.kl)}">${esc(t.kl)}</span></td>
