@@ -33,12 +33,12 @@
    "ngay": "17/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.2_fn_vnPortal.docx",
-    "url": "phieu/2027/DGS/Phieu_dang_ky_TMH_SPDV_2027_v1.2_fn_vnPortal.docx",
+    "file": "Phieu_dang_ky_TMH_SPDV_2027_v1.2_fn_3_vnPortal.docx",
+    "url": "phieu/2027/DGS/Phieu_dang_ky_TMH_SPDV_2027_v1.2_fn_3_vnPortal.docx",
     "ngay": "30/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 30/12/2026, thay bản 13/12. Đã sửa phiên bản về 4.7.0; đổi từ gói add-on sang tính năng bổ sung không thu tiền riêng."
+    "gc": "Ông chủ gửi chiều 30/12/2026, thay hai bản trước. Phiên bản 4.7.0 và 8,5 MM đã khớp link; đổi từ gói add-on sang tính năng bổ sung không thu tiền riêng."
    }
   },
   {
@@ -245,7 +245,7 @@
     "ngay": "12/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Link đã bổ sung phiên bản 2.0, điểm nghẽn, phương án, đối thủ, chi tiết nhân sự (30/12/2026)."
+    "gc": "Link đã bổ sung phiên bản 2.0, điểm nghẽn, phương án, đối thủ, chi tiết nhân sự và sửa cấp học thành lớp 1–9 (30/12/2026)."
    }
   },
   {
