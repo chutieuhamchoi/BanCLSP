@@ -108,8 +108,18 @@ tr.pl td{background:#fafbfc}
 .subtabs a:hover{color:var(--ink)}.subtabs a.on{color:var(--brand);border-bottom-color:var(--brand);font-weight:600}.p-tt{background:var(--purple-soft);color:var(--purple)}.p-pl{background:var(--gray-soft);color:var(--muted)}
 .so{font-weight:600;white-space:nowrap}.sub{color:var(--muted);font-size:12.5px;margin-top:2px}
 footer{max-width:1240px;margin:0 auto;padding:0 20px 30px;color:var(--muted);font-size:12.5px}
-@media(max-width:900px){.yrs{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(3,1fr)}details.info .cols{grid-template-columns:1fr}}
-@media(max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}.prod>summary{grid-template-columns:1fr}.prod>summary .meta{justify-content:flex-start}}
+/* Biểu đồ trạng thái phiếu */
+.ttc2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 14px;align-items:start}
+.tth{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline}
+.ttl{display:flex;gap:4px 14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:6px 0 8px}
+.ttl i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+.ttc2 .tr{display:grid;grid-template-columns:minmax(0,170px) 1fr 58px;gap:10px;align-items:center;width:100%;font:inherit;font-size:13px;color:var(--ink);text-align:left;border:0;background:none;padding:4px 6px;border-radius:8px;cursor:pointer}
+.ttc2 .tr[data-k=dv]{grid-template-columns:56px 1fr 58px}
+.ttc2 .tr:hover{background:var(--soft)}.ttc2 .tr.on{background:var(--brand-soft);font-weight:600}
+.tb>span{display:flex;gap:2px}.tb i{font-style:normal;font-size:12px;font-weight:600;line-height:20px;height:20px;text-align:center;min-width:16px}
+.tb i:last-child{border-radius:0 4px 4px 0}.tv{font-size:12.5px;color:var(--muted);text-align:right;white-space:nowrap}
+@media(max-width:900px){.ttc2{grid-template-columns:minmax(0,1fr)}.yrs{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(3,1fr)}details.info .cols{grid-template-columns:1fr}}
+@media(max-width:560px){.ttc2 .tr{grid-template-columns:minmax(0,120px) 1fr 52px;gap:8px}.kpis{grid-template-columns:repeat(2,1fr)}.prod>summary{grid-template-columns:1fr}.prod>summary .meta{justify-content:flex-start}}
 </style>
 </head>
 <body>
@@ -470,13 +480,23 @@ const NOP = ['Đã nộp phiếu lần 2','Đã nộp phiếu lần 1','Chưa n�
 const nopOf = t => t.kl==='Ngoài đăng ký' ? '' : (t.l2&&t.l2.file&&t.l2.mau==='v1.2') ? NOP[0] : (t.kl==='Chưa có phiếu' ? NOP[2] : NOP[1]);
 const klCls = k => ({'Khớp':'s-done','Lệch nhẹ':'s-warn','Lệch':'p-red','Chưa có phiếu':'s-wait','Đăng ký bổ sung':'s-plan','Ngoài đăng ký':'s-plan'}[k]||'s-wait');
 const mdCls = k => ({'Cần xác nhận lại':'p-red','Cần sửa':'p-red','Cần làm rõ':'s-warn','Lưu ý':'s-wait','Bổ sung kế hoạch đăng ký':'s-plan'}[k]||'s-wait');
+const TTS = [['Đạt','#1d7a46','#fff'],['Yêu cầu hoàn thiện','#e5a93b','#1b2430'],['Chưa cập nhật mẫu v1.2','#b3261e','#fff'],['Chưa có phiếu','#8b96a5','#1b2430']];
+const ttOf = t => (t.l2&&t.l2.tt)||'Chưa có phiếu';
+function ttChart(T,title,key,k){ // biểu đồ thanh xếp chồng: số sản phẩm theo trạng thái phiếu lần 2
+  const G = {}; T.forEach(t=>{const g=key(t); (G[g]=G[g]||[]).push(t);});
+  const max = Math.max(...Object.values(G).map(a=>a.length)), use = TTS.filter(([s],i)=>i<2||T.some(t=>ttOf(t)===s));
+  const rows = Object.entries(G).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'vi'));
+  return `<div class="card pad"><div class="tth"><b>${title}</b><span class="small muted">số sản phẩm · bấm vào dòng để lọc</span></div>
+   <div class="ttl">${use.map(([s,c])=>`<span><i style="background:${c}"></i>${s} · ${T.filter(t=>ttOf(t)===s).length}</span>`).join('')}</div>
+   ${rows.map(([g,a])=>`<button type="button" class="tr" data-k="${k}" data-v="${esc(g)}"><span class="tn">${esc(g)}</span><span class="tb"><span style="width:${a.length/max*100}%">${use.map(([s,c,ink])=>{const l=a.filter(t=>ttOf(t)===s); return l.length?`<i style="flex:${l.length};background:${c};color:${ink}" title="${esc(g+' – '+s+': '+l.map(t=>t.sp).join(', '))}">${l.length}</i>`:'';}).join('')}</span></span><span class="tv">${a.filter(t=>ttOf(t)==='Đạt').length}/${a.length} đạt</span></button>`).join('')}</div>`;
+}
 function renderDoiChieu(el){
   const T = DC.tong_hop, C = DC.chi_tiet;
   const DK = T.filter(t=>t.l2&&t.l2.tt!=='Ngoài đăng ký'), cnt = k => DK.filter(t=>t.l2.tt===k).length;
   const dkP = DK.reduce((a,t)=>a+(t.l2.mm_dk??t.mm_dk??0),0), mmP = DK.reduce((a,t)=>a+(t.l2.mm_p??0),0);
   const kp = [[cnt('Đạt'),'đạt (khớp link đăng ký)'],[cnt('Yêu cầu hoàn thiện'),'yêu cầu hoàn thiện'],[DK.reduce((a,t)=>a+(t.l2.chua||[]).length,0),'điểm lệch cần xác nhận lại'],[fmt(dkP),'MM IT theo link'],[fmt(mmP),'MM IT theo phiếu'],[(mmP>=dkP?'+':'')+fmt(mmP-dkP),'MM IT phiếu so với link']];
-  el.innerHTML = `<div class="small muted" style="margin-top:10px">${esc(DC.nguon)} Cập nhật ${esc(DC.cap_nhat)}.</div>
-   <div class="kpis">${kp.map(([v,l])=>`<div class="card kpi"><b>${v}</b><span>${l}</span></div>`).join('')}</div>
+  el.innerHTML = `<div class="kpis">${kp.map(([v,l])=>`<div class="card kpi"><b>${v}</b><span>${l}</span></div>`).join('')}</div>
+   <div class="ttc2" id="dchart">${ttChart(T,'Trạng thái phiếu theo đơn vị',t=>t.dv,'dv')}${ttChart(T,'Trạng thái phiếu theo chuyên quản',cqOf,'cq')}</div>
    <div class="filters"><input type="search" id="dq" placeholder="Tìm sản phẩm, nội dung… (gõ không dấu được)">
     <select id="ddv"><option value="">Đơn vị: tất cả</option>${uniq(T.map(t=>t.dv)).map(v=>`<option>${esc(v)}</option>`).join('')}</select>
     <select id="dcq"><option value="">Chuyên quản: tất cả</option>${[...uniq(T.map(cqOf)).filter(v=>v!==CQ0),CQ0].map(v=>[v,T.filter(t=>cqOf(t)===v).length]).filter(([v,n])=>n).map(([v,n])=>`<option value="${esc(v)}">${esc(v)} · ${n}</option>`).join('')}</select>
@@ -491,7 +511,9 @@ function renderDoiChieu(el){
    <div class="card tbl"><table><thead><tr><th>Sản phẩm</th><th class="c">Lần</th><th>Nội dung</th><th style="width:26%">Theo đăng ký</th><th style="width:26%">Theo phiếu</th><th>Mức độ</th><th>Đề nghị</th></tr></thead><tbody id="dct"></tbody></table></div>
    <details style="margin-top:18px"><summary><b>Lần 1 – tổng hợp theo sản phẩm</b> <span class="small muted">(phiếu đến 30/11/2026, chỉ để tham khảo; bấm vào dòng để xem chi tiết)</span></summary>
    <div class="filters"><select id="dkl"><option value="">Kết luận: tất cả</option>${['Khớp','Lệch nhẹ','Lệch','Chưa có phiếu','Đăng ký bổ sung'].map(v=>`<option>${v}</option>`).join('')}</select></div>
-   <div class="card tbl"><table class="items"><thead><tr><th>Sản phẩm</th><th>Đơn vị</th><th>Kết luận</th><th class="c">Số HM<br><span class="small">ĐK / phiếu</span></th><th class="r">MM IT<br><span class="small">ĐK / phiếu</span></th><th>Hạn<br><span class="small">ĐK → phiếu</span></th><th>Phiên bản<br><span class="small">ĐK → phiếu</span></th><th>PdM (theo phiếu)</th><th>Ghi chú chính</th></tr></thead><tbody id="dtt"></tbody></table></div></details>`;
+   <div class="card tbl"><table class="items"><thead><tr><th>Sản phẩm</th><th>Đơn vị</th><th>Kết luận</th><th class="c">Số HM<br><span class="small">ĐK / phiếu</span></th><th class="r">MM IT<br><span class="small">ĐK / phiếu</span></th><th>Hạn<br><span class="small">ĐK → phiếu</span></th><th>Phiên bản<br><span class="small">ĐK → phiếu</span></th><th>PdM (theo phiếu)</th><th>Ghi chú chính</th></tr></thead><tbody id="dtt"></tbody></table></div></details>
+   <div class="small muted" style="margin-top:24px;padding-top:12px;border-top:1px solid var(--line)">${esc(DC.nguon)} Cập nhật ${esc(DC.cap_nhat)}.</div>`;
+  document.querySelectorAll('#dchart .tr').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.k, v=b.dataset.v; DCF[k]=DCF[k]===v?'':v; DCF[k==='dv'?'cq':'dv']=''; DCF.sp=''; $('#ddv').value=DCF.dv; $('#dcq').value=DCF.cq; drawDC();}));
   [['dq','q'],['ddv','dv'],['dcq','cq'],['dkl','kl'],['dmd','md'],['dlan','lan'],['dt2','t2'],['dnop','nop']].forEach(([id,k])=>{$('#'+id).value=DCF[k]; $('#'+id).addEventListener('input',e=>{DCF[k]=e.target.value; DCF.sp=''; drawDC();});});
   drawDC();
 }
@@ -500,6 +522,7 @@ function drawDC(){
   const T2 = T.filter(t=>(!DCF.dv||t.dv===DCF.dv)&&(!DCF.cq||cqOf(t)===DCF.cq)&&(!DCF.nop||nopOf(t)===DCF.nop)&&(!DCF.kl||t.kl===DCF.kl)&&(!q||fold([t.sp,t.gc,t.pdm].join(' ')).includes(q)||DC.chi_tiet.some(c=>c.sp===t.sp&&fold([c.nd,c.dk,c.p,c.dn].join(' ')).includes(q))));
   const sps = new Set(T2.map(t=>t.sp));
   const T3 = T.filter(t=>(!DCF.dv||t.dv===DCF.dv)&&(!DCF.cq||cqOf(t)===DCF.cq)&&(!DCF.nop||nopOf(t)===DCF.nop)&&(!DCF.t2||(t.l2&&t.l2.tt)===DCF.t2)&&(!DCF.md||DC.chi_tiet.some(c=>c.sp===t.sp&&c.md===DCF.md&&(!DCF.lan||String(c.lan||1)===DCF.lan)))&&(!q||fold([t.sp,(t.l2&&[...(t.l2.dat||[]),...(t.l2.chua||[])].join(' '))||''].join(' ')).includes(q)));
+  document.querySelectorAll('#dchart .tr').forEach(b=>{const on=DCF[b.dataset.k]===b.dataset.v; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on);});
   const li = a => a&&a.length ? `<ul style="margin:0;padding-left:16px">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>` : '<span class="muted">–</span>';
   $('#d2cnt').textContent = `${T3.length} sản phẩm`;
   $('#d2t').innerHTML = T3.length ? T3.map(t=>{const l=t.l2||{}; const mp=l.mm_p??t.mm_p, hp=l.hm_p??t.hm_p, md=l.mm_dk??t.mm_dk, hd=l.hm_dk??t.hm_dk;
