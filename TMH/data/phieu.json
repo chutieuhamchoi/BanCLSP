@@ -160,12 +160,12 @@
    "ngay": "16/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_2027_VNPT_eContract_LineCA_v1.4_1412.docx",
-    "url": "phieu/2027/SI/Phieu_dang_ky_TMH_2027_VNPT_eContract_LineCA_v1.4_1412.docx",
-    "ngay": "14/12/2026",
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_eContract_LineCA_v1.4_gui_30_12.docx",
+    "url": "phieu/2027/SI/Phieu_dang_ky_TMH_2027_VNPT_eContract_LineCA_v1.4_gui_30_12.docx",
+    "ngay": "30/12/2026",
     "mau": "v1.2",
     "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). MM VNPT-IT 19,2 so với 8,7 trên link; lệch thời hạn, chỉ tiêu sai thẩm quyền ký. Đơn vị phản hồi trên link cho 2 dòng đã gạch: một dòng chuyển sang NCTX, một dòng tính năng hiện tại đã đáp ứng."
+    "gc": "Ông chủ gửi ngày 30/12/2026, thay bản 14/12 (cùng ghi v1.4). MM VNPT-IT đã giảm từ 19,2 về 8,7, khớp link; còn lệch thời hạn, chỉ tiêu sai thẩm quyền ký. Đơn vị phản hồi trên link cho 2 dòng đã gạch: một dòng chuyển sang NCTX, một dòng tính năng hiện tại đã đáp ứng."
    }
   },
   {
