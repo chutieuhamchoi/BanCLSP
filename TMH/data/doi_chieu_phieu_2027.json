@@ -1500,9 +1500,9 @@
   },
   {
    "sp": "VNPT eContract",
-   "nd": "Nguồn lực tăng so với bản đăng ký 20/11/2026",
-   "dk": "12,5 MM (trước là 8,7 MM)",
-   "p": "Bảng 4.2 ghi 12,5 MM, bổ sung PM, BA; mục 4.1 vẫn ghi 8,7 MM",
+   "nd": "Số MM ghi ở mục 4.1",
+   "dk": "12,5 MM",
+   "p": "Bảng 4.2 ghi 12,5 MM, mục 4.1 vẫn ghi 8,7 MM",
    "md": "Lưu ý",
    "dn": "Sửa mục 4.1 thành 12,5 MM",
    "lan": 2
