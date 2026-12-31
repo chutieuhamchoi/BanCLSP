@@ -126,7 +126,7 @@
    "file": "Phieu_dang_ky_TMH_2027_Line_Invoice_14_11.docx",
    "url": "https://drive.google.com/file/d/1_Pxba4KPPRElMsZxyn0_BQykPyf7JHAq/view",
    "ngay": "16/11/2026",
-   "gc": "Phiếu chung Line Hóa đơn điện tử: có 3/4 hạng mục Invoice (hạng mục 1–3) và hạng mục eTicket (hạng mục 4). Chưa có hạng mục \"Tích hợp Chatbot AI trên QTDV để hướng dẫn thao tác cho nhân viên VNPT\" (IT 2,8 MM; AI 12,0 MM).",
+   "gc": "Phiếu chung Line Hóa đơn điện tử: có 3 hạng mục Invoice (hạng mục 1–3) và hạng mục eTicket (hạng mục 4). Hạng mục Chatbot AI trên QTDV đã bỏ khỏi link ngày 31/12/2026.",
    "tt1": "Có phiếu",
    "lan2": {
     "file": "Phieu_dang_ky_TMH_2027_VNPT_Invoice_v1.2_15_12.docx",
@@ -183,7 +183,7 @@
     "ngay": "14/12/2026",
     "mau": "v1.2",
     "tt": "Đạt",
-    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Bài toán 1, 2 hạn 04/2027 so với 03/2027 trên link."
+    "gc": "Ông chủ gửi ngày 18/12/2026 (TT SI gửi lại cả 5 phiếu). Link đã sửa hạn bài toán 1, 2 thành 04/2027, khớp phiếu."
    }
   },
   {
