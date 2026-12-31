@@ -3008,7 +3008,7 @@
   "nhom": "",
   "loai": "Đề xuất",
   "nd": "Nâng cấp tính năng AI\nChưa có tính năng: Nhận diện giọng nói của một số Lãnh đạo cấp cao để ra thông báo kết luận chỉ đạo",
-  "mt": "Bổ sung chức năng nhận diện giọng nói của một số Lãnh đạo cấp cao",
+  "mt": "(1) Chất lượng mô hình (≥ 100 mẫu âm thanh họp thực tế): nhận đúng người nói ≥ 90%; tỷ lệ lỗi từ (WER) ≤ 10%; đủ ý chỉ đạo (Recall) ≥ 85%.\n(2) PoC: 01–02 khách hàng (ưu tiên VP UBND TP.HCM), 05 Lãnh đạo, 05 thư ký, ≥ 20 cuộc họp.\n(3) Hiệu quả: thời gian biên tập dự thảo từ 50 phút (ước tính, đo chuẩn 01/2027) xuống ≤ 20 phút/cuộc họp; ≥ 60% cuộc họp dùng AI; ≥ 02 cơ quan ký mới hoặc gia hạn có tính năng AI (07–12/2027).\n(4) Tài liệu: URD, PRD/SRS, HDSD, tài liệu tích hợp, báo cáo DPIA, báo cáo ATTT.\n(5) Tài liệu bán hàng và thông báo kênh bán: 06/2027.",
   "han": "06/2027",
   "pct": null,
   "tt": "Đề xuất",

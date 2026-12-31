@@ -350,12 +350,12 @@
    "ngay": "30/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_SPDV_ECABINET_2027_v1.4_gui_31_12.docx",
-    "url": "phieu/2027/DAS/Phieu_dang_ky_TMH_SPDV_ECABINET_2027_v1.4_gui_31_12.docx",
+    "file": "Phieu_dang_ky_TMH_SPDV_ECABINET_2027_v1.5.docx",
+    "url": "phieu/2027/DAS/Phieu_dang_ky_TMH_SPDV_ECABINET_2027_v1.5.docx",
     "ngay": "10/12/2026 (gửi 31/12)",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
-    "gc": "Bản gửi ngày 31/12/2026, tên file ghi v1.4, nội dung mới hơn bản v2.1."
+    "tt": "Đạt",
+    "gc": "Bản v1.5 gửi ngày 31/12/2026, thay v1.4 cùng ngày. Đã bỏ chi phí On-premise tạm tính và hạ tầng Production, khớp link."
    }
   },
   {
