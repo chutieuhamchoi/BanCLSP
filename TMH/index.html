@@ -494,7 +494,7 @@ function renderDoiChieu(el){
   const T = DC.tong_hop, C = DC.chi_tiet;
   const DK = T.filter(t=>t.l2&&t.l2.tt!=='Ngoài đăng ký'), cnt = k => DK.filter(t=>t.l2.tt===k).length;
   const dkP = DK.reduce((a,t)=>a+(t.l2.mm_dk??t.mm_dk??0),0), mmP = DK.reduce((a,t)=>a+(t.l2.mm_p??0),0);
-  const kp = [[cnt('Đạt'),'đạt (khớp link đăng ký)'],[cnt('Yêu cầu hoàn thiện'),'yêu cầu hoàn thiện'],[DK.reduce((a,t)=>a+(t.l2.chua||[]).length,0),'điểm lệch cần xác nhận lại'],[fmt(dkP),'MM IT theo link'],[fmt(mmP),'MM IT theo phiếu'],[(mmP>=dkP?'+':'')+fmt(mmP-dkP),'MM IT phiếu so với link']];
+  const kp = [[cnt('Đạt'),'đạt (khớp link đăng ký)'],[cnt('Yêu cầu hoàn thiện'),'yêu cầu hoàn thiện'],...(cnt('Chưa cập nhật mẫu v1.2')?[[cnt('Chưa cập nhật mẫu v1.2'),'chưa cập nhật mẫu v1.2']]:[]),[DK.reduce((a,t)=>a+(t.l2.chua||[]).filter(x=>!x.startsWith('Mẫu phiếu.')).length,0),'điểm lệch cần xác nhận lại'],[fmt(dkP),'MM IT theo link'],[fmt(mmP),'MM IT theo phiếu'],[(mmP>=dkP?'+':'')+fmt(mmP-dkP),'MM IT phiếu so với link']];
   el.innerHTML = `<div class="kpis">${kp.map(([v,l])=>`<div class="card kpi"><b>${v}</b><span>${l}</span></div>`).join('')}</div>
    <div class="ttc2" id="dchart">${ttChart(T,'Trạng thái phiếu theo đơn vị',t=>t.dv,'dv')}${ttChart(T,'Trạng thái phiếu theo chuyên quản',cqOf,'cq')}</div>
    <div class="filters"><input type="search" id="dq" placeholder="Tìm sản phẩm, nội dung… (gõ không dấu được)">
