@@ -1,6 +1,6 @@
 {
  "cap_nhat": "30/12/2026",
- "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2. Ngày 18/12/2026 cập nhật bản gửi lại của TT SI: VNPT Invoice, VNPT eTicket (15/12), VNPT eContract v1.4 (14/12), VNPT HKD, VNPT BHXH (14/12). Ngày 22/12/2026 cập nhật phiếu VNPT iOffice v2.2 (TT DAS). Ngày 24/12/2026 cập nhật phiếu VNPT Smart-IR bản gửi lại (TT ATTT). Từ 24/12/2026, đánh giá lần 2 lấy phiếu theo mẫu v1.2 làm gốc và chỉ nêu điểm lệch so với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\" (tab TMH) để đơn vị đồng bộ, xác nhận lại; không xét lệch so với phiếu v1.1. vnEdu Hss, vnEdu LMS đánh giá theo hai phiếu riêng (Hồ sơ số v3 ngày 13/12/2026, LMS v1.6 nhận 30/12/2026); không dùng phiếu vnEdu v1.8 vì phiếu này gộp cả TMH và PTM. Ngày 28/12/2026 đưa VNPT Check, VNPT Green vào tổng hợp (MM theo link đăng ký), tổng 22 sản phẩm. Ngày 30/12/2026 rà lại toàn bộ 22 sản phẩm với link hiện tại; cập nhật phiếu ngày 14/12/2026 của TT MDS (VNPT eDiG v5, VNPT DMIT Platform v6.0, VNPT Smart Tourism, VNPT iAlert). MM theo link của VNPT DMIT Platform là 7,5 (bản tổng hợp 28/12 tính 6,0). Chiều 30/12/2026 đối chiếu lại theo link mới sửa: VNPT eDiG đã khớp, vnEdu LMS đã có phiên bản 2.0. Rà thêm một lượt cuối chiều 30/12/2026: link không đổi thêm; vnEdu LMS thêm 1 điểm lệch về hình thức thực hiện; đã ghi nhận phản hồi của đơn vị trên link (VNPT VSR, VNPT eContract). Ngày 30/12/2026 thay phiếu vnPortal bằng bản mới của TT DGS (phiên bản đã khớp link). Cuối ngày 30/12/2026 cập nhật theo link mới sửa: VNPT Green 86,5 MM (trước 52,5) và thời gian đã khớp phiếu, vnEdu LMS đã sửa cấp học thành lớp 1–9; thay phiếu vnPortal bản sửa tiếp (8,5 MM). Ngày 30/12/2026 thay phiếu vnEdu LMS bằng bản v1.6 (thời gian PoC và hình thức thực hiện đã khớp link). Ngày 30/12/2026 thay phiếu VNPT eContract bằng bản mới của TT SI (8,7 MM, khớp link); link VNPT VSR đã sửa phiên bản thành 2.0, khớp phiếu. Tối 30/12/2026 thay phiếu VNPT Smart-IR bằng bản mới của TT ATTT (đã khớp link); link VNPT VSR sửa GPU thành A30, bỏ chỉ tiêu doanh thu AI và chi phí Claude. Tối 30/12/2026 rà lại cả 22 sản phẩm theo link sửa lúc 19h03: các điểm lệch còn lại đều chưa được sửa trên link; thay phiếu VNPT eDiG bằng bản v6. Khoảng 21h30 ngày 30/12/2026 thay phiếu VNPT Smart Tourism bằng bản đã bỏ 3,8 MM bổ sung. Khoảng 22h30 ngày 30/12/2026 thay phiếu VNPT ĐGCB; link VNPT ĐGCB đã sửa theo phiếu, link VNPT Smart Tourism đã bổ sung hạ tầng khớp phiếu. Sáng 31/12/2026 rà lại TT MDS: link VNPT Smart Tourism đã sửa thời gian, đối tác và chỉ tiêu, khớp phiếu; link VNPT AIMS (TT NNS) đã bổ sung 01 GPU A30, khớp phiếu. Ngày 31/12/2026 thay phiếu VNPT VSR, VNPT IOC bằng bản mới của TT DGS; link VNPT IOC đã sửa phiên bản thành 3.0, bỏ 2 GPU H100, bộ câu hỏi kiểm thử còn 50; link VNPT eContract sửa chỉ tiêu cảnh báo sai thẩm quyền ký từ 100% xuống 90%, thời gian hoàn thành hai bài toán đầu từ 03 sang 05/2027. Phiếu VNPT iAlert gửi lại ngày 31/12/2026 trùng bản đang có, dòng iAlert trên link chưa sửa. Ngày 31/12/2026 thay phiếu VNPT Green bằng bản ngày 30/12 của TT NNS (86,5 MM, khớp link). Rà lại VNPT iAlert sau đó cùng ngày: link đã bỏ gạch dòng iAlert, các nội dung khác của dòng chưa đổi. Ngày 31/12/2026 thay phiếu VNPT eContract bằng bản mới của TT SI (KR5 90%, sửa thời gian); link VNPT eContract sửa thời gian bài toán 2, 3; link VNPT iAlert sửa đối tác thành VNPT-AI, bỏ \"không dùng camera\", bổ sung chi phí 6.000.000 đồng. Rà lại TT NNS ngày 31/12/2026: link VNPT AIMS sửa phiên bản thành VNPT AIMS.AI, khớp phiếu; link VNPT eContract sửa hoàn thành bài toán 1 thành 06/2027, khớp phiếu. Ngày 31/12/2026 thay phiếu VNPT IOC bằng bản theo mẫu v1.2 của TT DGS (phiên bản 3.0, bộ 50 câu hỏi), khớp link. Rà lại lúc 10h ngày 31/12/2026: link VNPT HKD sửa hạn bài toán 2 thành 04/2027; link VNPT iAlert tách 5 giai đoạn, kéo đến 12/2027, thêm 3,0 MM; link VNPT eContract tách giai đoạn, bài toán 1, 2 thành 01–10/2027; link vnPortal bổ sung trợ lý tìm kiếm và cấu hình hạ tầng. Ngày 31/12/2026 thay phiếu VNPT iAlert bằng bản mới của TT MDS (8,0 MM, 5 giai đoạn, có PoC), khớp link. Ngày 31/12/2026 thay phiếu vnPortal bằng bản mới của TT DGS (bắt đầu 03/2027, GPU A100 cho Dev/Test, bài toán 2 sửa tổng 4,5 MM). Ngày 31/12/2026 thay phiếu VNPT Green bằng bản 31/12 của TT NNS (hạ tầng kê theo từng bài toán), khớp link. Rà lại lúc 10h15 ngày 31/12/2026: link VNPT HKD sửa hạn bài toán 1 thành 04/2027, khớp phiếu; link VNPT eContract sửa bài toán 3 thành 02–11/2027. Ngày 31/12/2026 thay phiếu vnPortal lần hai (gói cước add-on AI riêng); link vnPortal sửa mục tiêu thành doanh thu mới ≥2.000 triệu đồng, khớp phiếu. Ngày 31/12/2026 thay phiếu VNPT eContract lần hai; link VNPT eContract tăng từ 8,7 lên 12,5 MM, phiếu khớp link. Ngày 31/12/2026 thay phiếu vnPortal lần ba; link vnPortal sửa hoàn thành 09/2027, hạ tầng chỉ còn Dev/Test GPU 1×A30, phiếu khớp link. Ngày 31/12/2026 thay phiếu VNPT iOffice bằng bản v2.3 (6 bài toán, link có 3). Rà lại chiều 31/12/2026: link VNPT Invoice gạch bài toán Chatbot AI trên QTDV (2,8 MM), còn 3 bài toán, 11,1 MM, khớp phiếu. Lúc 14h10 ngày 31/12/2026 link VNPT Invoice sửa phiên bản thành 8.2, khớp phiếu. Chiều 31/12/2026 link VNPT eCabinet bổ sung đối tác TEFLI và chi phí 66.000.000 đồng, khớp phiếu. Ngày 31/12/2026 thay phiếu VNPT eCabinet bằng bản v1.4 gửi cùng ngày (nội dung mới hơn v2.1). Chiều 31/12/2026 thay phiếu VNPT eCabinet bằng bản v1.5, khớp link. Ngày 31/12/2026 thay phiếu VNPT iOffice bằng bản v2.4 (13 bài toán, link có 3).",
+ "nguon": "Thông tin đăng ký: Mẫu 5, Phụ lục 05 chốt 20/11/2026 (tab Hạng mục đăng ký). Phiếu: 19 phiếu đăng ký đơn vị gửi, đọc ngày 30/11/2026 (VNPT AIMS bổ sung tối 30/11). MM theo phiếu chỉ tính nguồn lực VNPT-IT. Lần 2 (10/12/2026): đánh giá theo Mẫu Phiếu v1.2 và đối chiếu với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\", tab TMH (bỏ dòng gạch, trừ VNPT iAlert bổ sung ngày 10/12/2026). Ngày 11/12/2026 bổ sung phiếu mẫu v1.2 của VNPT eContract, VNPT HKD, VNPT BHXH (đối chiếu với đăng ký chốt 20/11/2026). Bổ sung phiếu mới (ngoài danh sách đăng ký) của VNPT Check, VNPT Green (TT Nông nghiệp số, ngày 10/12/2026). Bổ sung phiếu mẫu v1.2 của VNPT AIMS (08/12/2026). Ngày 12/12/2026 cập nhật phiếu VNPT Check v7.2. Ngày 18/12/2026 cập nhật bản gửi lại của TT SI: VNPT Invoice, VNPT eTicket (15/12), VNPT eContract v1.4 (14/12), VNPT HKD, VNPT BHXH (14/12). Ngày 22/12/2026 cập nhật phiếu VNPT iOffice v2.2 (TT DAS). Ngày 24/12/2026 cập nhật phiếu VNPT Smart-IR bản gửi lại (TT ATTT). Từ 24/12/2026, đánh giá lần 2 lấy phiếu theo mẫu v1.2 làm gốc và chỉ nêu điểm lệch so với link đăng ký gốc \"Nhu cầu NCPT từ TTGP\" (tab TMH) để đơn vị đồng bộ, xác nhận lại; không xét lệch so với phiếu v1.1. vnEdu Hss, vnEdu LMS đánh giá theo hai phiếu riêng (Hồ sơ số v3 ngày 13/12/2026, LMS v1.6 nhận 30/12/2026); không dùng phiếu vnEdu v1.8 vì phiếu này gộp cả TMH và PTM. Ngày 28/12/2026 đưa VNPT Check, VNPT Green vào tổng hợp (MM theo link đăng ký), tổng 22 sản phẩm. Ngày 30/12/2026 rà lại toàn bộ 22 sản phẩm với link hiện tại; cập nhật phiếu ngày 14/12/2026 của TT MDS (VNPT eDiG v5, VNPT DMIT Platform v6.0, VNPT Smart Tourism, VNPT iAlert). MM theo link của VNPT DMIT Platform là 7,5 (bản tổng hợp 28/12 tính 6,0). Chiều 30/12/2026 đối chiếu lại theo link mới sửa: VNPT eDiG đã khớp, vnEdu LMS đã có phiên bản 2.0. Rà thêm một lượt cuối chiều 30/12/2026: link không đổi thêm; vnEdu LMS thêm 1 điểm lệch về hình thức thực hiện; đã ghi nhận phản hồi của đơn vị trên link (VNPT VSR, VNPT eContract). Ngày 30/12/2026 thay phiếu vnPortal bằng bản mới của TT DGS (phiên bản đã khớp link). Cuối ngày 30/12/2026 cập nhật theo link mới sửa: VNPT Green 86,5 MM (trước 52,5) và thời gian đã khớp phiếu, vnEdu LMS đã sửa cấp học thành lớp 1–9; thay phiếu vnPortal bản sửa tiếp (8,5 MM). Ngày 30/12/2026 thay phiếu vnEdu LMS bằng bản v1.6 (thời gian PoC và hình thức thực hiện đã khớp link). Ngày 30/12/2026 thay phiếu VNPT eContract bằng bản mới của TT SI (8,7 MM, khớp link); link VNPT VSR đã sửa phiên bản thành 2.0, khớp phiếu. Tối 30/12/2026 thay phiếu VNPT Smart-IR bằng bản mới của TT ATTT (đã khớp link); link VNPT VSR sửa GPU thành A30, bỏ chỉ tiêu doanh thu AI và chi phí Claude. Tối 30/12/2026 rà lại cả 22 sản phẩm theo link sửa lúc 19h03: các điểm lệch còn lại đều chưa được sửa trên link; thay phiếu VNPT eDiG bằng bản v6. Khoảng 21h30 ngày 30/12/2026 thay phiếu VNPT Smart Tourism bằng bản đã bỏ 3,8 MM bổ sung. Khoảng 22h30 ngày 30/12/2026 thay phiếu VNPT ĐGCB; link VNPT ĐGCB đã sửa theo phiếu, link VNPT Smart Tourism đã bổ sung hạ tầng khớp phiếu. Sáng 31/12/2026 rà lại TT MDS: link VNPT Smart Tourism đã sửa thời gian, đối tác và chỉ tiêu, khớp phiếu; link VNPT AIMS (TT NNS) đã bổ sung 01 GPU A30, khớp phiếu. Ngày 31/12/2026 thay phiếu VNPT VSR, VNPT IOC bằng bản mới của TT DGS; link VNPT IOC đã sửa phiên bản thành 3.0, bỏ 2 GPU H100, bộ câu hỏi kiểm thử còn 50; link VNPT eContract sửa chỉ tiêu cảnh báo sai thẩm quyền ký từ 100% xuống 90%, thời gian hoàn thành hai bài toán đầu từ 03 sang 05/2027. Phiếu VNPT iAlert gửi lại ngày 31/12/2026 trùng bản đang có, dòng iAlert trên link chưa sửa. Ngày 31/12/2026 thay phiếu VNPT Green bằng bản ngày 30/12 của TT NNS (86,5 MM, khớp link). Rà lại VNPT iAlert sau đó cùng ngày: link đã bỏ gạch dòng iAlert, các nội dung khác của dòng chưa đổi. Ngày 31/12/2026 thay phiếu VNPT eContract bằng bản mới của TT SI (KR5 90%, sửa thời gian); link VNPT eContract sửa thời gian bài toán 2, 3; link VNPT iAlert sửa đối tác thành VNPT-AI, bỏ \"không dùng camera\", bổ sung chi phí 6.000.000 đồng. Rà lại TT NNS ngày 31/12/2026: link VNPT AIMS sửa phiên bản thành VNPT AIMS.AI, khớp phiếu; link VNPT eContract sửa hoàn thành bài toán 1 thành 06/2027, khớp phiếu. Ngày 31/12/2026 thay phiếu VNPT IOC bằng bản theo mẫu v1.2 của TT DGS (phiên bản 3.0, bộ 50 câu hỏi), khớp link. Rà lại lúc 10h ngày 31/12/2026: link VNPT HKD sửa hạn bài toán 2 thành 04/2027; link VNPT iAlert tách 5 giai đoạn, kéo đến 12/2027, thêm 3,0 MM; link VNPT eContract tách giai đoạn, bài toán 1, 2 thành 01–10/2027; link vnPortal bổ sung trợ lý tìm kiếm và cấu hình hạ tầng. Ngày 31/12/2026 thay phiếu VNPT iAlert bằng bản mới của TT MDS (8,0 MM, 5 giai đoạn, có PoC), khớp link. Ngày 31/12/2026 thay phiếu vnPortal bằng bản mới của TT DGS (bắt đầu 03/2027, GPU A100 cho Dev/Test, bài toán 2 sửa tổng 4,5 MM). Ngày 31/12/2026 thay phiếu VNPT Green bằng bản 31/12 của TT NNS (hạ tầng kê theo từng bài toán), khớp link. Rà lại lúc 10h15 ngày 31/12/2026: link VNPT HKD sửa hạn bài toán 1 thành 04/2027, khớp phiếu; link VNPT eContract sửa bài toán 3 thành 02–11/2027. Ngày 31/12/2026 thay phiếu vnPortal lần hai (gói cước add-on AI riêng); link vnPortal sửa mục tiêu thành doanh thu mới ≥2.000 triệu đồng, khớp phiếu. Ngày 31/12/2026 thay phiếu VNPT eContract lần hai; link VNPT eContract tăng từ 8,7 lên 12,5 MM, phiếu khớp link. Ngày 31/12/2026 thay phiếu vnPortal lần ba; link vnPortal sửa hoàn thành 09/2027, hạ tầng chỉ còn Dev/Test GPU 1×A30, phiếu khớp link. Ngày 31/12/2026 thay phiếu VNPT iOffice bằng bản v2.3 (6 bài toán, link có 3). Rà lại chiều 31/12/2026: link VNPT Invoice gạch bài toán Chatbot AI trên QTDV (2,8 MM), còn 3 bài toán, 11,1 MM, khớp phiếu. Lúc 14h10 ngày 31/12/2026 link VNPT Invoice sửa phiên bản thành 8.2, khớp phiếu. Chiều 31/12/2026 link VNPT eCabinet bổ sung đối tác TEFLI và chi phí 66.000.000 đồng, khớp phiếu. Ngày 31/12/2026 thay phiếu VNPT eCabinet bằng bản v1.4 gửi cùng ngày (nội dung mới hơn v2.1). Chiều 31/12/2026 thay phiếu VNPT eCabinet bằng bản v1.5, khớp link. Ngày 31/12/2026 thay phiếu VNPT iOffice bằng bản v2.4 (13 bài toán, link có 3). Rà lại 20h45 ngày 31/12/2026: link VNPT iOffice bổ sung đủ 13 bài toán (67,2 MM), link VNPT eCabinet đổi thời gian thành 04–12/2027.",
  "tong_hop": [
   {
    "sp": "VNPT IOC",
@@ -633,19 +633,19 @@
     "han_p": "06; 03; 02; 03; 03; 03; 06; 03; 03; 04; 04; 05; 05/2027 (PoC mở rộng đến 12/2027)",
     "pb_p": "v6",
     "dat": [
-     "Thời gian bài toán 1 (12/2026–06/2027), bài toán 2 (12/2026–03/2027)",
-     "Bài toán 2 hợp tác đối tác ngoài, VNPT-IT tích hợp",
+     "13 bài toán, 67,2 MM VNPT-IT, khớp từng bài toán và nhân sự",
+     "Thời gian cả 13 bài toán: 12/2026–06/2027",
+     "Ngưỡng chất lượng bài toán 3–13",
+     "Đối tác: bài toán 1 tự xây dựng hoặc hợp tác công ty AI, bài toán 2 đối tác ngoài, bài toán 3–13 VNPT-AI",
      "Hạ tầng bài toán 1: 48 GB GPU, 32 vCPU, 64 GB RAM",
-     "Có hình thành gói cước"
+     "Có hình thành gói cước (bài toán 1–3)"
     ],
     "chua": [
-     "10 bài toán mới. Link: 3 bài toán, 21,0 MM; 3 dòng iOffice thêm mới chưa có nội dung. Phiếu: 13 bài toán, 67,2 MM. Bài toán 4–13 chưa có trên link, 45,0 MM: so sánh phiên bản 4,8; kiểm tra nhất quán 4,8; chuẩn hóa thể thức 4,8; phát hiện thông tin nhạy cảm 4,0; dịch Anh – Việt 2,6; tổng hợp lịch sử xử lý 5,6; tạo lịch họp 4,4; tóm tắt tài liệu họp 2,6; đưa văn bản vào hồ sơ lưu trữ 5,8; nhận diện file cần ký số 5,6. Đề nghị: bổ sung nội dung, thời gian, MM của 10 bài toán trên link.",
-     "Nguồn lực bài toán 1, 2. Link: 10,0 và 6,0 MM. Phiếu: 8,4 và 9,6 MM. Đề nghị: thống nhất MM hai nơi.",
-     "Bài toán 3. Link: Bóc tách nhiệm vụ và gợi ý phân giao xử lý; 5,0 MM; 01–03/2027; tự xây dựng. Phiếu: Chỉ còn nhận diện hạn xử lý của văn bản đến; 4,2 MM; 01–02/2027; tích hợp VNPT-AI. Đề nghị: xác nhận còn làm phần bóc tách nhiệm vụ, gợi ý phân giao hay không, ghi thống nhất hai nơi.",
      "Phiên bản. Link: iOffice v5; Ban KDGP đề nghị áp dụng cả v5 và v6. Phiếu: iOffice v6. Đề nghị: xác nhận phiên bản; chuyên quản ghi áp dụng cả v5 và v6.",
-     "Đối tác tích hợp AI (bài toán 1). Link: Tự xây dựng. Phiếu: 2 hướng: tự xây dựng hoặc hợp tác \"công ty AI\". Đề nghị: xác nhận hình thức và tên đối tác.",
      "Chi phí khác. Link: Để trống. Phiếu: 35.239.200 đồng. Đề nghị: bổ sung chi phí trên link."
-    ]
+    ],
+    "hm_dk": 13,
+    "mm_dk": 67.2
    }
   },
   {
@@ -667,14 +667,13 @@
     "url": "phieu/2027/DAS/Phieu_dang_ky_TMH_SPDV_ECABINET_2027_v1.5.docx",
     "ngay": "10/12/2026 (gửi 31/12)",
     "mau": "v1.2",
-    "tt": "Đạt",
+    "tt": "Yêu cầu hoàn thiện",
     "hm_p": 1,
     "mm_p": 3.0,
     "han_p": "01–06/2027",
     "pb_p": "2.0",
     "dat": [
      "1 bài toán, 3,0 MM VNPT-IT",
-     "Thời gian 01–06/2027",
      "Phiên bản 2.0",
      "Đối tác TEFLI (hợp tác đối tác ngoài)",
      "Chi phí khác 66.000.000 đồng, thuê Cloud TEFLI 6 tháng (01–06/2027)",
@@ -683,7 +682,9 @@
      "Chất lượng: đúng người nói ≥90%, lỗi từ ≤10%, đủ ý chỉ đạo ≥85%",
      "PoC 01–02 khách hàng, ≥20 cuộc họp"
     ],
-    "chua": []
+    "chua": [
+     "Thời gian thực hiện. Link: 04–12/2027 (phần chi phí thuê Cloud vẫn ghi 01–06/2027). Phiếu: 01–06/2027. Đề nghị: xác nhận thời gian, sửa thống nhất phiếu, cột thời gian và chi phí trên link."
+    ]
    }
   },
   {
@@ -1349,6 +1350,15 @@
    "lan": 1
   },
   {
+   "sp": "VNPT eCabinet",
+   "nd": "Thời gian thực hiện",
+   "dk": "04–12/2027 (phần chi phí thuê Cloud vẫn ghi 01–06/2027)",
+   "p": "01–06/2027",
+   "md": "Cần xác nhận lại",
+   "dn": "Xác nhận thời gian, sửa thống nhất phiếu, cột thời gian và chi phí trên link",
+   "lan": 2
+  },
+  {
    "sp": "VNPT IOC",
    "nd": "Nguồn lực hạ tầng",
    "dk": "Để trống",
@@ -1557,47 +1567,11 @@
   },
   {
    "sp": "VNPT iOffice",
-   "nd": "10 bài toán mới",
-   "dk": "3 bài toán, 21,0 MM; 3 dòng iOffice thêm mới chưa có nội dung",
-   "p": "13 bài toán, 67,2 MM. Bài toán 4–13 chưa có trên link, 45,0 MM: so sánh phiên bản 4,8; kiểm tra nhất quán 4,8; chuẩn hóa thể thức 4,8; phát hiện thông tin nhạy cảm 4,0; dịch Anh – Việt 2,6; tổng hợp lịch sử xử lý 5,6; tạo lịch họp 4,4; tóm tắt tài liệu họp 2,6; đưa văn bản vào hồ sơ lưu trữ 5,8; nhận diện file cần ký số 5,6",
-   "md": "Bổ sung kế hoạch đăng ký",
-   "dn": "Bổ sung nội dung, thời gian, MM của 10 bài toán trên link",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iOffice",
-   "nd": "Nguồn lực bài toán 1, 2",
-   "dk": "10,0 và 6,0 MM",
-   "p": "8,4 và 9,6 MM",
-   "md": "Cần xác nhận lại",
-   "dn": "Thống nhất MM hai nơi",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iOffice",
-   "nd": "Bài toán 3",
-   "dk": "Bóc tách nhiệm vụ và gợi ý phân giao xử lý; 5,0 MM; 01–03/2027; tự xây dựng",
-   "p": "Chỉ còn nhận diện hạn xử lý của văn bản đến; 4,2 MM; 01–02/2027; tích hợp VNPT-AI",
-   "md": "Cần xác nhận lại",
-   "dn": "Xác nhận còn làm phần bóc tách nhiệm vụ, gợi ý phân giao hay không, ghi thống nhất hai nơi",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iOffice",
    "nd": "Phiên bản",
    "dk": "iOffice v5; Ban KDGP đề nghị áp dụng cả v5 và v6",
    "p": "iOffice v6",
    "md": "Cần xác nhận lại",
    "dn": "Xác nhận phiên bản; chuyên quản ghi áp dụng cả v5 và v6",
-   "lan": 2
-  },
-  {
-   "sp": "VNPT iOffice",
-   "nd": "Đối tác tích hợp AI (bài toán 1)",
-   "dk": "Tự xây dựng",
-   "p": "2 hướng: tự xây dựng hoặc hợp tác \"công ty AI\"",
-   "md": "Cần xác nhận lại",
-   "dn": "Xác nhận hình thức và tên đối tác",
    "lan": 2
   },
   {
@@ -1643,6 +1617,15 @@
    "p": "Mục 3.2 chỉ ghi ví dụ (tỉnh An Giang, nội bộ VNPT-IT), chưa nêu số đơn vị, người dùng",
    "md": "Lưu ý",
    "dn": "Ghi rõ địa bàn, quy mô PoC",
+   "lan": 2
+  },
+  {
+   "sp": "VNPT iOffice",
+   "nd": "Thông tin bài toán 4–13 trên link",
+   "dk": "Chưa ghi hạ tầng, gói cước, phạm vi giao; chưa có ý kiến chuyên quản",
+   "p": "Gọi API VNPT AI, không cần hạ tầng riêng; gói AI bổ sung",
+   "md": "Lưu ý",
+   "dn": "Bổ sung các cột còn trống, chuyên quản cho ý kiến 10 bài toán mới (45,0 MM)",
    "lan": 2
   },
   {
