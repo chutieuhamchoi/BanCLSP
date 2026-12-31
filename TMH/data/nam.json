@@ -54,17 +54,17 @@
   ],
   "bao_cao": "Biểu mẫu đề xuất kế hoạch SPDV 2027 FN v1.1 (sheet Đề xuất Thông minh hóa)",
   "diem_chinh": [
-   "Tổng hợp đến 31/12/2026 theo link đăng ký: 22 SPDV, 46 hạng mục; 574,5 MM gồm VNPT-IT 349,3 và VNPT AI 225,2",
-   "Thay đổi so với 28/12/2026 (VNPT-IT tăng 45,5 MM): VNPT Green +34,0; Data Lakehouse +6,0 (thêm 1 hạng mục); eContract +3,8; iAlert +3,0; DMIT +1,5; Invoice -2,8 (bỏ hạng mục Chatbot AI trên QTDV, giảm 12,0 MM VNPT AI)",
+   "Tổng hợp đến 31/12/2026 theo link đăng ký: 22 SPDV, 56 hạng mục; 620,7 MM gồm VNPT-IT 395,5 và VNPT AI 225,2",
+   "Thay đổi so với 28/12/2026 (VNPT-IT tăng 91,7 MM): iOffice +46,2 (từ 3 lên 13 hạng mục); VNPT Green +34,0; Data Lakehouse +6,0 (thêm 1 hạng mục); eContract +3,8; iAlert +3,0; DMIT +1,5; Invoice -2,8 (bỏ hạng mục Chatbot AI trên QTDV, giảm 12,0 MM VNPT AI)",
    "Tổng hợp đến 28/12/2026: 22 SPDV, 46 hạng mục; VNPT-IT 303,8 MM, VNPT AI 237,2 MM",
    "Chốt 20/11/2026: 19 SPDV, 36 hạng mục; 464,8 MM gồm VNPT-IT 227,6 và VNPT AI 237,2",
    "Bổ sung 10/12/2026: VNPT iAlert (MDS), 1 hạng mục, 5,0 MM VNPT-IT; nâng lên 20 SPDV, 37 hạng mục, VNPT-IT 232,6 MM",
    "Bổ sung 28/12/2026: VNPT Check (2 hạng mục, 18,7 MM VNPT-IT), VNPT Green (7 hạng mục, 52,5 MM VNPT-IT), đều của NNS, MM theo link đăng ký",
    "4 hạng mục VNPT HKD (38,7 MM) đề xuất trong kế hoạch nâng cấp phiên bản",
-   "Chi phí khác theo link: 105,8 triệu đồng (eCabinet 66,0; eDiG 10,4; vnEdu HSS, vnEdu LMS, Smart-IR mỗi sản phẩm 7,8; iAlert 6,0)"
+   "Chi phí khác theo link: 141,0 triệu đồng (eCabinet 66,0; iOffice 35,2; eDiG 10,4; vnEdu HSS, vnEdu LMS, Smart-IR mỗi sản phẩm 7,8; iAlert 6,0)"
   ],
   "mm": {
-   "it_dk": 349.3,
+   "it_dk": 395.5,
    "it_th": null,
    "ai_dk": 225.2,
    "ai_th": null,
