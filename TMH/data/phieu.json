@@ -162,12 +162,12 @@
    "ngay": "16/11/2026",
    "tt1": "Có phiếu",
    "lan2": {
-    "file": "Phieu_dang_ky_TMH_2027_VNPT_eContract_LineCA_v1.4_gui_31_12.docx",
-    "url": "phieu/2027/SI/Phieu_dang_ky_TMH_2027_VNPT_eContract_LineCA_v1.4_gui_31_12.docx",
+    "file": "Phieu_dang_ky_TMH_2027_VNPT_eContract_LineCA_v1.4_gui_31_12_lan2.docx",
+    "url": "phieu/2027/SI/Phieu_dang_ky_TMH_2027_VNPT_eContract_LineCA_v1.4_gui_31_12_lan2.docx",
     "ngay": "31/12/2026",
     "mau": "v1.2",
-    "tt": "Yêu cầu hoàn thiện",
-    "gc": "Ông chủ gửi ngày 31/12/2026, thay bản gửi 30/12 (tên file gốc vẫn ghi v1.4_1412). Đã sửa KR5 thành ≥90% và cột thời gian của 3 bài toán."
+    "tt": "Đạt",
+    "gc": "Ông chủ gửi ngày 31/12/2026 (bản thứ hai trong ngày, tên file gốc vẫn ghi v1.4_1412). Đã sửa thời gian 3 bài toán và nguồn lực 12,5 MM, khớp link."
    }
   },
   {
